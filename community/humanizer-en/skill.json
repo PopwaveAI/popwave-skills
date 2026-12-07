@@ -1,0 +1,97 @@
+{
+  "id": "humanizer-en",
+  "version": "0.1.0",
+  "displayName": "去 AI 味（英文）",
+  "summary": "把英文 AI 腔改回自然、具体的人话。",
+  "description": "当用户要改英文 AI 味、翻译腔、排比堆砌、空洞总结或营销腔时使用。保留原意与事实，只改表达；正文为英文，卡面与详情为中文。",
+  "author": "blader（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "英文内容",
+    "去AI味",
+    "改写",
+    "润色",
+    "humanizer"
+  ],
+  "activation": {
+    "slashCommands": [
+      "humanizer-en"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "market": {
+    "outcome": "把英文 AI 腔改回自然、具体的人话。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "英文内容",
+      "去AI味",
+      "改写",
+      "润色",
+      "humanizer"
+    ],
+    "useCases": [
+      {
+        "title": "英文去 AI 味",
+        "input": "Rewrite this AI-sounding paragraph so it reads like a person wrote it.",
+        "output": "自然英文，事实、数字与作者声音不变"
+      },
+      {
+        "title": "识别 AI 腔",
+        "input": "Mark the AI tells in this text and show the fix for each.",
+        "output": "逐条问题句与改法对照"
+      },
+      {
+        "title": "保留作者声音",
+        "input": "Keep my voice but remove the chatbot tone from this draft.",
+        "output": "保留个人语气的改写稿"
+      }
+    ],
+    "notFor": [
+      "中文文本去 AI 味",
+      "从零写新文章",
+      "中英互译"
+    ],
+    "author": {
+      "name": "blader",
+      "url": "https://github.com/blader"
+    },
+    "source": {
+      "repo": "https://github.com/blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "path": "SKILL.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.en",
+    "related": [
+      "humanizer-zh",
+      "webnovel-craft-pack"
+    ]
+  }
+}

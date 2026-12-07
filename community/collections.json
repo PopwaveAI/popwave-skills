@@ -32,5 +32,15 @@
       "visual-image-generator"
     ],
     "featured": 30
+  },
+  {
+    "id": "official-writing",
+    "title": "我要写公文/材料",
+    "description": "按公文类型起草通知、报告、请示与讲话稿，再用去 AI 味把表达改自然。",
+    "skills": [
+      "official-document",
+      "humanizer-zh"
+    ],
+    "featured": 40
   }
 ]

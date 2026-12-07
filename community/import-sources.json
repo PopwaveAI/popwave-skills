@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "webnovel-craft-pack",
+      "status": "applied",
+      "repo": "tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "target": "webnovel-craft-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "paths": [
+        "skills/dialogue/SKILL.md",
+        "skills/emotion/SKILL.md",
+        "skills/human/SKILL.md",
+        "skills/aidetect/SKILL.md",
+        "skills/annotate/SKILL.md"
+      ],
+      "notes": "Phase 0 试点场景包；五个 workflow + 引用文件，纯提示词。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "humanizer-en",
+      "status": "applied",
+      "repo": "blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "target": "humanizer-en",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "renameTo": "humanizer-en",
+      "paths": [
+        "SKILL.md"
+      ],
+      "skill": {
+        "id": "humanizer-en",
+        "version": "0.1.0",
+        "displayName": "去 AI 味（英文）",
+        "summary": "把英文 AI 腔改回自然、具体的人话。",
+        "description": "当用户要改英文 AI 味、翻译腔、排比堆砌、空洞总结或营销腔时使用。保留原意与事实，只改表达；正文为英文，卡面与详情为中文。",
+        "author": "blader（MIT）",
+        "license": "MIT",
+        "entry": "SKILL.md",
+        "tags": [
+          "英文内容",
+          "去AI味",
+          "改写",
+          "润色",
+          "humanizer"
+        ],
+        "activation": {
+          "slashCommands": [
+            "humanizer-en"
+          ],
+          "default": false
+        },
+        "permissions": {
+          "readProjectFiles": true,
+          "writeProjectFiles": true,
+          "network": false,
+          "shell": false
+        },
+        "market": {
+          "outcome": "把英文 AI 腔改回自然、具体的人话。",
+          "category": {
+            "domain": "写作",
+            "stage": "去AI味",
+            "genres": [
+              "通用"
+            ],
+            "platforms": [
+              "通用"
+            ],
+            "artifact": "改写",
+            "type": "单卡"
+          },
+          "tags": [
+            "英文内容",
+            "去AI味",
+            "改写",
+            "润色",
+            "humanizer"
+          ],
+          "useCases": [
+            {
+              "title": "英文去 AI 味",
+              "input": "Rewrite this AI-sounding paragraph so it reads like a person wrote it.",
+              "output": "自然英文，事实、数字与作者声音不变"
+            },
+            {
+              "title": "识别 AI 腔",
+              "input": "Mark the AI tells in this text and show the fix for each.",
+              "output": "逐条问题句与改法对照"
+            },
+            {
+              "title": "保留作者声音",
+              "input": "Keep my voice but remove the chatbot tone from this draft.",
+              "output": "保留个人语气的改写稿"
+            }
+          ],
+          "notFor": [
+            "中文文本去 AI 味",
+            "从零写新文章",
+            "中英互译"
+          ],
+          "author": {
+            "name": "blader",
+            "url": "https://github.com/blader"
+          },
+          "source": {
+            "repo": "https://github.com/blader/humanizer",
+            "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+            "path": "SKILL.md"
+          },
+          "compatibility": {
+            "hosts": [
+              "desktop",
+              "web"
+            ],
+            "network": false,
+            "shell": false,
+            "dependencies": []
+          },
+          "updatedAt": "2026-12-08",
+          "capabilityKey": "writing.humanize.en",
+          "related": [
+            "humanizer-zh",
+            "webnovel-craft-pack"
+          ]
+        }
+      },
+      "notes": "英文单卡，正文保留英文，卡面/详情中文，打「英文内容」标签。",
+      "lastSync": "2026-12-07"
+    },
+    {
+      "id": "official-document",
+      "status": "applied",
+      "repo": "Liuxiangjian-ai/official-document-skill",
+      "commit": "cbe5f8cd8aa79c8d977ff858994780f306cebb66",
+      "target": "official-document",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "renameTo": "official-document",
+      "paths": [
+        "SKILL.md"
+      ],
+      "skill": {
+        "id": "official-document",
+        "version": "0.1.0",
+        "displayName": "公文写作",
+        "summary": "通知、报告、请示、讲话稿等公文起草与润色。",
+        "description": "当用户要写通知、通报、报告、请示、批复、函、纪要、讲话稿、工作总结或调研报告时使用。按公文类型、行文关系和格式要求产出可交付稿。",
+        "author": "Liuxiangjian-ai（MIT）",
+        "license": "MIT",
+        "entry": "SKILL.md",
+        "tags": [
+          "公文",
+          "通知",
+          "报告",
+          "请示",
+          "讲话稿",
+          "机关写作"
+        ],
+        "activation": {
+          "slashCommands": [
+            "official-document"
+          ],
+          "default": false
+        },
+        "permissions": {
+          "readProjectFiles": true,
+          "writeProjectFiles": true,
+          "network": false,
+          "shell": false
+        },
+        "market": {
+          "outcome": "按公文类型与行文关系产出可交付稿。",
+          "category": {
+            "domain": "写作",
+            "stage": "起草",
+            "genres": [
+              "通用"
+            ],
+            "platforms": [
+              "通用"
+            ],
+            "artifact": "成稿",
+            "type": "单卡"
+          },
+          "tags": [
+            "公文",
+            "通知",
+            "报告",
+            "请示",
+            "讲话稿",
+            "机关写作"
+          ],
+          "useCases": [
+            {
+              "title": "写通知",
+              "input": "写一份关于开展年度安全检查的通知",
+              "output": "结构规范、可直接修改的通知稿"
+            },
+            {
+              "title": "改讲话稿",
+              "input": "把这批材料改成局长在动员会上的讲话",
+              "output": "口语化、有层次的讲话稿"
+            },
+            {
+              "title": "公文润色",
+              "input": "把这段总结改得更像机关公文",
+              "output": "保留事实、去掉 AI 腔的规范表达"
+            }
+          ],
+          "notFor": [
+            "商业广告文案",
+            "小说创作",
+            "替代单位发文审核"
+          ],
+          "author": {
+            "name": "Liuxiangjian-ai",
+            "url": "https://github.com/Liuxiangjian-ai"
+          },
+          "source": {
+            "repo": "https://github.com/Liuxiangjian-ai/official-document-skill",
+            "commit": "cbe5f8cd8aa79c8d977ff858994780f306cebb66",
+            "path": "SKILL.md"
+          },
+          "compatibility": {
+            "hosts": [
+              "desktop",
+              "web"
+            ],
+            "network": false,
+            "shell": false,
+            "dependencies": []
+          },
+          "updatedAt": "2026-12-08",
+          "capabilityKey": "writing.official-document",
+          "related": [
+            "humanizer-zh"
+          ]
+        }
+      },
+      "notes": "中文公文单卡；上游 SKILL.md 自带完整方法与文种清单。",
+      "lastSync": "2026-12-07"
+    }
+  ]
+}

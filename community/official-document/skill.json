@@ -1,0 +1,98 @@
+{
+  "id": "official-document",
+  "version": "0.1.0",
+  "displayName": "公文写作",
+  "summary": "通知、报告、请示、讲话稿等公文起草与润色。",
+  "description": "当用户要写通知、通报、报告、请示、批复、函、纪要、讲话稿、工作总结或调研报告时使用。按公文类型、行文关系和格式要求产出可交付稿。",
+  "author": "Liuxiangjian-ai（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "公文",
+    "通知",
+    "报告",
+    "请示",
+    "讲话稿",
+    "机关写作"
+  ],
+  "activation": {
+    "slashCommands": [
+      "official-document"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "market": {
+    "outcome": "按公文类型与行文关系产出可交付稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "公文",
+      "通知",
+      "报告",
+      "请示",
+      "讲话稿",
+      "机关写作"
+    ],
+    "useCases": [
+      {
+        "title": "写通知",
+        "input": "写一份关于开展年度安全检查的通知",
+        "output": "结构规范、可直接修改的通知稿"
+      },
+      {
+        "title": "改讲话稿",
+        "input": "把这批材料改成局长在动员会上的讲话",
+        "output": "口语化、有层次的讲话稿"
+      },
+      {
+        "title": "公文润色",
+        "input": "把这段总结改得更像机关公文",
+        "output": "保留事实、去掉 AI 腔的规范表达"
+      }
+    ],
+    "notFor": [
+      "商业广告文案",
+      "小说创作",
+      "替代单位发文审核"
+    ],
+    "author": {
+      "name": "Liuxiangjian-ai",
+      "url": "https://github.com/Liuxiangjian-ai"
+    },
+    "source": {
+      "repo": "https://github.com/Liuxiangjian-ai/official-document-skill",
+      "commit": "cbe5f8cd8aa79c8d977ff858994780f306cebb66",
+      "path": "SKILL.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.official-document",
+    "related": [
+      "humanizer-zh"
+    ]
+  }
+}

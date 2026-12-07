@@ -1,6 +1,7 @@
 dist/
 node_modules/
 .DS_Store
+.import-cache/
 
 # 下架的skill（本地保留，不再跟踪）
 skills/pop-ai-reduce/
