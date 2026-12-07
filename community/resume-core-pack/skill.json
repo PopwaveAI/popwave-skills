@@ -1,0 +1,102 @@
+{
+  "id": "resume-core-pack",
+  "version": "0.1.0",
+  "displayName": "简历写作包",
+  "summary": "把经历写成能过 ATS 的简历。",
+  "description": "当用户要写或改简历、做 ATS 优化、量化经历、按岗位定制、写信封求职信或冷邮件、分析 JD 时使用。",
+  "author": "Paramchoudhary（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "简历",
+    "ATS",
+    "求职",
+    "求职信",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "resume-core-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出能过 ATS、能讲清价值的简历材料。",
+    "category": {
+      "domain": "写作",
+      "stage": "求职",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "简历",
+      "ATS",
+      "求职",
+      "求职信",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "ATS 优化",
+        "input": "把我的简历按这个 JD 做 ATS 优化",
+        "output": "关键词、结构与格式修改建议"
+      },
+      {
+        "title": "量化经历",
+        "input": "把这些职责改成有数字的成就",
+        "output": "带指标与影响的简历条目"
+      },
+      {
+        "title": "定制简历",
+        "input": "按这个岗位定制我的简历",
+        "output": "针对岗位的简历版本与改动说明"
+      }
+    ],
+    "notFor": [
+      "编造经历或学历",
+      "自动投递",
+      "中文公文"
+    ],
+    "author": {
+      "name": "Paramchoudhary",
+      "url": "https://github.com/Paramchoudhary"
+    },
+    "source": {
+      "repo": "https://github.com/Paramchoudhary/ResumeSkills",
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "career.resume.core",
+    "bundle": "resume-core-pack",
+    "related": [
+      "career-pack",
+      "linkedin-writing-pack"
+    ]
+  }
+}

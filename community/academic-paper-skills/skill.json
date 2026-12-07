@@ -1,0 +1,103 @@
+{
+  "id": "academic-paper-skills",
+  "version": "0.1.0",
+  "displayName": "学术论文规划与写作",
+  "summary": "先做论文策略，再逐节写成稿。",
+  "description": "当用户要从选题、检索策略、论文结构开始规划，再逐节写作、修改并按质量检查点自检时使用。",
+  "author": "lishix520（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "学术",
+    "论文",
+    "策略",
+    "写作",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "academic-paper-skills"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出论文策略、结构与章节稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "学术",
+      "论文",
+      "策略",
+      "写作",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "论文规划",
+        "input": "帮我把这个研究方向变成论文计划",
+        "output": "研究问题、检索策略、结构与时间线"
+      },
+      {
+        "title": "逐节写作",
+        "input": "按这个计划写引言和方法",
+        "output": "符合质量检查点的章节稿"
+      },
+      {
+        "title": "质量自检",
+        "input": "按论文标准检查这版稿",
+        "output": "问题清单与修改建议"
+      }
+    ],
+    "notFor": [
+      "实验数据分析",
+      "代写数据或结论",
+      "非学术文案"
+    ],
+    "author": {
+      "name": "lishix520",
+      "url": "https://github.com/lishix520"
+    },
+    "source": {
+      "repo": "https://github.com/lishix520/academic-paper-skills",
+      "commit": "c325557646e9418939ccc7b99171b149ad6314f1",
+      "path": "strategist/,composer/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.academic.paper-skills",
+    "bundle": "academic-paper-skills",
+    "related": [
+      "academic-writing-pack",
+      "best-paper-writing",
+      "academic-humanizer"
+    ]
+  }
+}

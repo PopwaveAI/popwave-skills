@@ -1,0 +1,100 @@
+{
+  "id": "ste80-humanizer",
+  "version": "0.1.0",
+  "displayName": "STE80 简化技术英语",
+  "summary": "把英文技术文改成 STE80 风格的人话。",
+  "description": "当用户要把英文技术文档、README、说明或邮件改写成简化技术英语（STE80）风格，去掉 AI 腔并保持可执行时使用。",
+  "author": "Dodaios（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "技术写作",
+    "STE80",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "ste80-humanizer"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按 STE80 规则产出简明、可执行的英文。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "技术写作",
+      "STE80",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "README 改写",
+        "input": "把这份 README 改成 STE80 风格",
+        "output": "短句、主动语态的英文 README"
+      },
+      {
+        "title": "技术说明",
+        "input": "把这段说明改得非母语读者也能懂",
+        "output": "符合 STE80 规则的说明"
+      },
+      {
+        "title": "去 AI 腔",
+        "input": "把这段英文的 AI 腔去掉",
+        "output": "保留事实的简化改写"
+      }
+    ],
+    "notFor": [
+      "中文写作",
+      "文学创作",
+      "学术论文"
+    ],
+    "author": {
+      "name": "Dodaios",
+      "url": "https://github.com/Dodaios"
+    },
+    "source": {
+      "repo": "https://github.com/Dodaios/ste80-humanizer",
+      "commit": "dc94757522792c4af70371a81a01465a6079ec28",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.tech.ste80",
+    "bundle": "ste80-humanizer",
+    "related": [
+      "avoid-ai-writing",
+      "tech-writing-cn"
+    ]
+  }
+}

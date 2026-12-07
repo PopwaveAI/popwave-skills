@@ -859,6 +859,287 @@
       ],
       "notes": "上游含检测脚本与评测资料，本包只保留提示词与模式库；模式库 162KB，Web 端用 webInclude 只收 SKILL.md。",
       "lastSync": "2026-12-08"
+    },
+    {
+      "id": "lieflat-less-ai-tone",
+      "status": "applied",
+      "repo": "larashero3-dotcom/lieflat-less-ai-tone",
+      "commit": "fe77df00a27cf94428632ad449a4aecdcb83db41",
+      "target": "lieflat-less-ai-tone",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/lieflat-tone/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "DETECT.md",
+        "RESEARCH.md",
+        "references/",
+        "examples/agent-memory-case/README.md"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；未引入脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "shuorenhua",
+      "status": "applied",
+      "repo": "MrGeDiao/shuorenhua",
+      "commit": "4eb81b4c0b74fbfe3017ab6b471d200022bf4c82",
+      "target": "shuorenhua",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/shuorenhua/LICENSE",
+      "paths": [
+        "skills/shuorenhua/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "writing-dna",
+      "status": "applied",
+      "repo": "larashero3-dotcom/writing-dna-skill",
+      "commit": "1335568bfd1141fc8447caaa812e6119e2d2fbbf",
+      "target": "writing-dna",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/writing-dna/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/",
+        "templates/author-corpus/"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；只保留英文模板与主流程，未引入中文同名模板。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "ste80-humanizer",
+      "status": "applied",
+      "repo": "Dodaios/ste80-humanizer",
+      "commit": "dc94757522792c4af70371a81a01465a6079ec28",
+      "target": "ste80-humanizer",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/ste80/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "tech-doc-style-cn",
+      "status": "applied",
+      "repo": "Fenng/Tech-Doc-Style-Chinese",
+      "commit": "b119d01c9bb7cd132b3c62fafdff34227c4410d1",
+      "target": "tech-doc-style-cn",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/tech-doc-cn/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "short-drama",
+      "status": "applied",
+      "repo": "0xsline/short-drama",
+      "commit": "8979a428c31a865421d661bdb606e24314b683a0",
+      "target": "short-drama",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/short-drama/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "xhs-visual-director",
+      "status": "applied",
+      "repo": "ziguishian/xhs-visual-director-skill",
+      "commit": "5c730c688f2c7e64f798d611608997ffba43813d",
+      "target": "xhs-visual-director",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/xhs-visual/LICENSE",
+      "paths": [
+        "skill/SKILL.md",
+        "templates/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "academic-paper-skills",
+      "status": "applied",
+      "repo": "lishix520/academic-paper-skills",
+      "commit": "c325557646e9418939ccc7b99171b149ad6314f1",
+      "target": "academic-paper-skills",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/academic-paper/LICENSE",
+      "paths": [
+        "strategist/",
+        "composer/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "best-paper-writing",
+      "status": "applied",
+      "repo": "gulucaptain/Best-Paper-Writing-Skill",
+      "commit": "f10ba78efb1f9b6c79799acd884e73ef4d4e1145",
+      "target": "best-paper-writing",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/best-paper/LICENSE",
+      "paths": [
+        "skills/bestpaper-writing/"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留 NOTICE 与 LICENSE；未引入 evals。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "linkedin-writing-pack",
+      "status": "applied",
+      "repo": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe79180737d242ff80a5da205eda6a",
+      "target": "linkedin-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/linkedin/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "youtube-writing-pack",
+      "status": "applied",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "target": "youtube-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/youtube/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "instagram-writing-pack",
+      "status": "applied",
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+      "target": "instagram-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/instagram/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "resume-core-pack",
+      "status": "applied",
+      "repo": "Paramchoudhary/ResumeSkills",
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "target": "resume-core-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/resume/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "career-pack",
+      "status": "applied",
+      "repo": "Paramchoudhary/ResumeSkills",
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "target": "career-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/resume/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "seo-ops-pack",
+      "status": "applied",
+      "repo": "Illyism/seo-skills",
+      "commit": "8611e46c9252823953d743c0ba5dc55e9d8c4649",
+      "target": "seo-ops-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/seo/LICENSE.md",
+      "paths": [
+        "seo/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "screenwriting-core-pack",
+      "status": "applied",
+      "repo": "jtydhr88/screenwriting-skills",
+      "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "target": "screenwriting-core-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/screenwriting/LICENSE",
+      "paths": [
+        "plugins/screenwriting/skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "screenwriting-series-pack",
+      "status": "applied",
+      "repo": "jtydhr88/screenwriting-skills",
+      "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "target": "screenwriting-series-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/screenwriting/LICENSE",
+      "paths": [
+        "plugins/screenwriting/skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "screenwriting-heritage-pack",
+      "status": "applied",
+      "repo": "jtydhr88/screenwriting-skills",
+      "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "target": "screenwriting-heritage-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/screenwriting/LICENSE",
+      "paths": [
+        "plugins/screenwriting/skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
     }
   ]
 }

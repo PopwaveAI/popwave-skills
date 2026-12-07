@@ -1,0 +1,102 @@
+{
+  "id": "linkedin-writing-pack",
+  "version": "0.1.0",
+  "displayName": "LinkedIn 写作包",
+  "summary": "发帖、评论、私信与主页一起做。",
+  "description": "当用户要运营 LinkedIn：写帖子、轮播、评论、回复、私信、主页、周计划、内容复用或做账号审计时使用。",
+  "author": "Jakeschincariol（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "LinkedIn",
+    "社媒",
+    "发帖",
+    "私信",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "linkedin-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出 LinkedIn 内容与运营动作。",
+    "category": {
+      "domain": "写作",
+      "stage": "社媒",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "LinkedIn"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "LinkedIn",
+      "社媒",
+      "发帖",
+      "私信",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写帖子",
+        "input": "把这个项目写成一条 LinkedIn 帖子",
+        "output": "有钩子、有细节的帖子"
+      },
+      {
+        "title": "评论私信",
+        "input": "给这条行业帖写一条有信息量的评论",
+        "output": "不空泛的评论或私信"
+      },
+      {
+        "title": "主页优化",
+        "input": "优化我的 LinkedIn 主页",
+        "output": "标题、简介与关键词建议"
+      }
+    ],
+    "notFor": [
+      "自动登录或代发",
+      "Instagram/YouTube 内容",
+      "中文公文"
+    ],
+    "author": {
+      "name": "Jakeschincariol",
+      "url": "https://github.com/Jakeschincariol"
+    },
+    "source": {
+      "repo": "https://github.com/Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe79180737d242ff80a5da205eda6a",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "social.linkedin",
+    "bundle": "linkedin-writing-pack",
+    "related": [
+      "instagram-writing-pack",
+      "marketing-copy-pack"
+    ]
+  }
+}

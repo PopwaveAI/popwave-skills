@@ -1,0 +1,102 @@
+{
+  "id": "instagram-writing-pack",
+  "version": "0.1.0",
+  "displayName": "Instagram 写作包",
+  "summary": "写图文、Reel、Story 与评论私信。",
+  "description": "当用户要运营 Instagram：写图文、轮播、Reel、Story、标题、评论、回复、私信、主页、周计划、内容复用或做账号审计时使用。",
+  "author": "Jakeschincariol（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "Instagram",
+    "社媒",
+    "Reel",
+    "图文",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "instagram-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出 IG 内容与运营动作。",
+    "category": {
+      "domain": "写作",
+      "stage": "社媒",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "Instagram",
+      "社媒",
+      "Reel",
+      "图文",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写图文",
+        "input": "给这个主题写一条 IG 图文",
+        "output": "钩子、正文、标签与配图建议"
+      },
+      {
+        "title": "写 Reel",
+        "input": "把这段内容改成 30 秒 Reel 脚本",
+        "output": "开头、分镜与字幕文案"
+      },
+      {
+        "title": "主页优化",
+        "input": "优化我的 IG 主页",
+        "output": "简介、置顶与关键词建议"
+      }
+    ],
+    "notFor": [
+      "自动登录或代发",
+      "LinkedIn/YouTube 内容",
+      "中文公文"
+    ],
+    "author": {
+      "name": "Jakeschincariol",
+      "url": "https://github.com/Jakeschincariol"
+    },
+    "source": {
+      "repo": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "social.instagram",
+    "bundle": "instagram-writing-pack",
+    "related": [
+      "linkedin-writing-pack",
+      "xhs-visual-director"
+    ]
+  }
+}

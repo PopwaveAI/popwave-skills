@@ -1,0 +1,102 @@
+{
+  "id": "career-pack",
+  "version": "0.1.0",
+  "displayName": "求职全流程包",
+  "summary": "从面试到谈薪的求职材料。",
+  "description": "当用户要准备面试、比较 offer、谈薪、优化 LinkedIn 主页、写作品集案例、整理推荐人、填申请表、转行或写学术 CV 时使用。",
+  "author": "Paramchoudhary（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "求职",
+    "面试",
+    "谈薪",
+    "作品集",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "career-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出面试、谈薪与求职材料。",
+    "category": {
+      "domain": "写作",
+      "stage": "求职",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "求职",
+      "面试",
+      "谈薪",
+      "作品集",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "面试准备",
+        "input": "按这份简历和 JD 准备面试",
+        "output": "STAR 故事、问题清单与追问"
+      },
+      {
+        "title": "offer 比较",
+        "input": "比较这两个 offer 的总包",
+        "output": "总薪酬、风险与选择建议"
+      },
+      {
+        "title": "谈薪",
+        "input": "帮我准备这次谈薪",
+        "output": "市场数据、策略与话术"
+      }
+    ],
+    "notFor": [
+      "编造经历",
+      "自动投递",
+      "中文公文"
+    ],
+    "author": {
+      "name": "Paramchoudhary",
+      "url": "https://github.com/Paramchoudhary"
+    },
+    "source": {
+      "repo": "https://github.com/Paramchoudhary/ResumeSkills",
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "career.jobsearch",
+    "bundle": "career-pack",
+    "related": [
+      "resume-core-pack",
+      "linkedin-writing-pack"
+    ]
+  }
+}

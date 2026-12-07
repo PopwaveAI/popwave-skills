@@ -1,0 +1,109 @@
+{
+  "id": "screenwriting-series-pack",
+  "version": "0.1.0",
+  "displayName": "剧集编剧包",
+  "summary": "做剧集圣经、群像与编剧室。",
+  "description": "当用户要开发剧集，需要人物小传、剧集引擎、系列结构、编剧室流程、案例研究或行业实践时使用。",
+  "author": "jtydhr88（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "剧集",
+    "编剧",
+    "圣经",
+    "群像",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "screenwriting-series-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/sw-series-engine-bible/SKILL.md",
+    "workflows/sw-series-structure/SKILL.md",
+    "workflows/sw-character-bio/SKILL.md",
+    "workflows/sw-writers-room/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出剧集圣经、人物与系列结构。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "剧本",
+      "type": "pack"
+    },
+    "tags": [
+      "剧集",
+      "编剧",
+      "圣经",
+      "群像",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "剧集圣经",
+        "input": "给这个剧做一份剧集圣经",
+        "output": "世界观、人物、引擎与分集规划"
+      },
+      {
+        "title": "系列结构",
+        "input": "把这一季拆成 10 集",
+        "output": "季弧、集弧与每集钩子"
+      },
+      {
+        "title": "编剧室",
+        "input": "模拟一次编剧室讨论",
+        "output": "角色分工、分歧与决策"
+      }
+    ],
+    "notFor": [
+      "单部电影剧本",
+      "中文短剧",
+      "自动生成视频"
+    ],
+    "author": {
+      "name": "jtydhr88",
+      "url": "https://github.com/jtydhr88"
+    },
+    "source": {
+      "repo": "https://github.com/jtydhr88/screenwriting-skills",
+      "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "path": "plugins/screenwriting/skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "screenwriting.series",
+    "bundle": "screenwriting-series-pack",
+    "related": [
+      "screenwriting-core-pack",
+      "screenwriting-heritage-pack"
+    ]
+  }
+}

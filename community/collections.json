@@ -64,7 +64,9 @@
       "anti-defensive-writing",
       "humanities-writing",
       "humanizer-zh",
-      "great-writer"
+      "great-writer",
+      "academic-paper-skills",
+      "best-paper-writing"
     ],
     "featured": 50
   },
@@ -82,7 +84,8 @@
       "marketing-audit-pack",
       "ai-copywriter",
       "avoid-ai-writing",
-      "ecommerce-visual-copy"
+      "ecommerce-visual-copy",
+      "seo-ops-pack"
     ],
     "featured": 60
   },
@@ -95,7 +98,9 @@
       "wechat-mp-post",
       "andy-writing-pack",
       "mohen",
-      "human-pen"
+      "human-pen",
+      "lieflat-less-ai-tone",
+      "shuorenhua"
     ],
     "featured": 70
   },
@@ -108,7 +113,8 @@
       "xhs-collage-notes",
       "sfumato-xhs",
       "human-pen",
-      "mohen"
+      "mohen",
+      "xhs-visual-director"
     ],
     "featured": 80
   },
@@ -122,8 +128,57 @@
       "great-writer",
       "human-pen",
       "sepia",
-      "avoid-ai-writing"
+      "avoid-ai-writing",
+      "tech-doc-style-cn",
+      "ste80-humanizer"
     ],
     "featured": 90
+  },
+  {
+    "id": "screenwriting",
+    "title": "我要写剧本",
+    "description": "短剧、电影、剧集与传统戏剧技法，按交付物取用。",
+    "skills": [
+      "short-drama",
+      "screenwriting-core-pack",
+      "screenwriting-series-pack",
+      "screenwriting-heritage-pack"
+    ],
+    "featured": 91
+  },
+  {
+    "id": "social-media",
+    "title": "我要做海外社媒",
+    "description": "LinkedIn、YouTube、Instagram 的内容、互动与主页运营。",
+    "skills": [
+      "linkedin-writing-pack",
+      "youtube-writing-pack",
+      "instagram-writing-pack"
+    ],
+    "featured": 92
+  },
+  {
+    "id": "job-search",
+    "title": "我要找工作",
+    "description": "简历、面试、谈薪与 LinkedIn 主页，一套求职材料。",
+    "skills": [
+      "resume-core-pack",
+      "career-pack",
+      "linkedin-writing-pack"
+    ],
+    "featured": 93
+  },
+  {
+    "id": "writing-style",
+    "title": "我要调整写作风格",
+    "description": "学作者风格、去 AI 味、说人话，按场景改写。",
+    "skills": [
+      "writing-dna",
+      "lieflat-less-ai-tone",
+      "shuorenhua",
+      "human-pen",
+      "sepia"
+    ],
+    "featured": 94
   }
 ]

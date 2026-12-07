@@ -1,0 +1,104 @@
+{
+  "id": "short-drama",
+  "version": "0.1.0",
+  "displayName": "短剧剧本创作",
+  "summary": "从选题到分集写出可拍的短剧剧本。",
+  "description": "当用户要写竖屏短剧、分集剧本、短剧大纲，设计钩子、付费点、反派与节奏，或做短剧合规自检时使用。",
+  "author": "0xsline（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "短剧",
+    "剧本",
+    "分集",
+    "钩子",
+    "付费点"
+  ],
+  "activation": {
+    "slashCommands": [
+      "short-drama"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按短剧节奏产出分集剧本与自检清单。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "抖音",
+        "快手",
+        "通用"
+      ],
+      "artifact": "剧本",
+      "type": "单卡"
+    },
+    "tags": [
+      "短剧",
+      "剧本",
+      "分集",
+      "钩子",
+      "付费点"
+    ],
+    "useCases": [
+      {
+        "title": "写分集",
+        "input": "写一个 80 集竖屏短剧的前 3 集",
+        "output": "带钩子与卡点的分集剧本"
+      },
+      {
+        "title": "设计付费点",
+        "input": "给这部剧设计 3 个付费卡点",
+        "output": "卡点位置、情绪与钩子方案"
+      },
+      {
+        "title": "合规自检",
+        "input": "检查这集剧本有没有违规内容",
+        "output": "问题清单与改法"
+      }
+    ],
+    "notFor": [
+      "长篇小说",
+      "影视文学剧本",
+      "英文剧本"
+    ],
+    "author": {
+      "name": "0xsline",
+      "url": "https://github.com/0xsline"
+    },
+    "source": {
+      "repo": "https://github.com/0xsline/short-drama",
+      "commit": "8979a428c31a865421d661bdb606e24314b683a0",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.screen.short-drama",
+    "bundle": "short-drama",
+    "related": [
+      "screenwriting-core-pack",
+      "webnovel-advanced-pack"
+    ]
+  }
+}

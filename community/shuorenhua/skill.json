@@ -1,0 +1,101 @@
+{
+  "id": "shuorenhua",
+  "version": "0.1.0",
+  "displayName": "说人话",
+  "summary": "把 AI 稿改成可直接发布的人话。",
+  "description": "当用户要把中文 AI 稿改成说人话、可直接发布的版本，覆盖公众号、商务沟通与日常写作，要求保留事实与场景时使用。",
+  "author": "MrGeDiao（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "中文",
+    "改写",
+    "自媒体"
+  ],
+  "activation": {
+    "slashCommands": [
+      "shuorenhua"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "改完可直接发布的中文稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "中文",
+      "改写",
+      "自媒体"
+    ],
+    "useCases": [
+      {
+        "title": "公众号",
+        "input": "把这篇 AI 稿改得像人写的",
+        "output": "保留事实的公众号改写稿"
+      },
+      {
+        "title": "商务沟通",
+        "input": "把这封合作邮件改得自然一点",
+        "output": "不端着的商务邮件"
+      },
+      {
+        "title": "通用改写",
+        "input": "这段话太 AI 了，帮我说人话",
+        "output": "口语化改写与改动说明"
+      }
+    ],
+    "notFor": [
+      "英文写作",
+      "学术论文",
+      "洗稿或编造"
+    ],
+    "author": {
+      "name": "MrGeDiao",
+      "url": "https://github.com/MrGeDiao"
+    },
+    "source": {
+      "repo": "https://github.com/MrGeDiao/shuorenhua",
+      "commit": "4eb81b4c0b74fbfe3017ab6b471d200022bf4c82",
+      "path": "skills/shuorenhua/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.shuorenhua",
+    "bundle": "shuorenhua",
+    "related": [
+      "human-pen",
+      "lieflat-less-ai-tone",
+      "mohen"
+    ]
+  }
+}

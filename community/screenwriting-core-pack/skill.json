@@ -1,0 +1,111 @@
+{
+  "id": "screenwriting-core-pack",
+  "version": "0.1.0",
+  "displayName": "编剧核心包",
+  "summary": "从前提、结构到场景与对白。",
+  "description": "当用户要写电影或剧集剧本，需要定前提主题、搭故事结构、写场景与对白、设计人物冲突、做类型解剖、格式改编、情景喜剧或了解行业时使用。",
+  "author": "jtydhr88（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "编剧",
+    "剧本",
+    "结构",
+    "对白",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "screenwriting-core-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/sw-workflow/SKILL.md",
+    "workflows/sw-premise-theme/SKILL.md",
+    "workflows/sw-story-structure/SKILL.md",
+    "workflows/sw-scene-craft/SKILL.md",
+    "workflows/sw-dialogue/SKILL.md",
+    "workflows/sw-character-conflict/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出结构完整、可拍的剧本稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "剧本",
+      "type": "pack"
+    },
+    "tags": [
+      "编剧",
+      "剧本",
+      "结构",
+      "对白",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "搭结构",
+        "input": "把这个故事搭成三幕结构",
+        "output": "幕、序列、转折与页数分配"
+      },
+      {
+        "title": "写场景",
+        "input": "把这场戏写得有冲突和潜台词",
+        "output": "场景目标、障碍、转折与对白"
+      },
+      {
+        "title": "改对白",
+        "input": "让每个角色说话有区分度",
+        "output": "角色声音与对白改写"
+      }
+    ],
+    "notFor": [
+      "中文短剧",
+      "小说正文",
+      "自动生成分镜视频"
+    ],
+    "author": {
+      "name": "jtydhr88",
+      "url": "https://github.com/jtydhr88"
+    },
+    "source": {
+      "repo": "https://github.com/jtydhr88/screenwriting-skills",
+      "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "path": "plugins/screenwriting/skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "screenwriting.core",
+    "bundle": "screenwriting-core-pack",
+    "related": [
+      "screenwriting-series-pack",
+      "short-drama"
+    ]
+  }
+}

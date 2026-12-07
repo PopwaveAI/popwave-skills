@@ -1,0 +1,102 @@
+{
+  "id": "youtube-writing-pack",
+  "version": "0.1.0",
+  "displayName": "YouTube 写作包",
+  "summary": "从选题、脚本到标题与短视频。",
+  "description": "当用户要写 YouTube 视频脚本、标题/缩略图组合、章节、Shorts、SEO 描述、留存优化或做频道审计时使用。",
+  "author": "Jakeschincariol（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "YouTube",
+    "脚本",
+    "标题",
+    "Shorts",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "youtube-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出可拍可发的 YouTube 内容包。",
+    "category": {
+      "domain": "写作",
+      "stage": "社媒",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "YouTube"
+      ],
+      "artifact": "脚本",
+      "type": "pack"
+    },
+    "tags": [
+      "YouTube",
+      "脚本",
+      "标题",
+      "Shorts",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写脚本",
+        "input": "写一条 8 分钟 YouTube 视频脚本",
+        "output": "开头钩子、分段与结尾 CTA"
+      },
+      {
+        "title": "标题包装",
+        "input": "给这期视频出标题和缩略图组合",
+        "output": "标题、缩略图文案与配对理由"
+      },
+      {
+        "title": "Shorts",
+        "input": "把这段内容改成 3 条 Shorts",
+        "output": "逐条钩子、脚本与标题"
+      }
+    ],
+    "notFor": [
+      "自动上传",
+      "视频剪辑执行",
+      "中文短视频"
+    ],
+    "author": {
+      "name": "Jakeschincariol",
+      "url": "https://github.com/Jakeschincariol"
+    },
+    "source": {
+      "repo": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "social.youtube",
+    "bundle": "youtube-writing-pack",
+    "related": [
+      "instagram-writing-pack",
+      "linkedin-writing-pack"
+    ]
+  }
+}

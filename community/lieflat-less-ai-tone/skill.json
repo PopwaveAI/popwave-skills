@@ -1,0 +1,103 @@
+{
+  "id": "lieflat-less-ai-tone",
+  "version": "0.1.0",
+  "displayName": "去 AI 味（语料版）",
+  "summary": "按 520 万字语料统计改掉 AI 腔。",
+  "description": "当用户要把中文文章、公众号稿、工作邮件或通用文本改得不像 AI 写的，要求保留事实、按场景调整语气时使用。",
+  "author": "larashero3-dotcom（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "中文",
+    "语料",
+    "改写",
+    "公众号"
+  ],
+  "activation": {
+    "slashCommands": [
+      "lieflat-less-ai-tone"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按语料参数改出自然、可直接发布的中文。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "中文",
+      "语料",
+      "改写",
+      "公众号"
+    ],
+    "useCases": [
+      {
+        "title": "公众号改稿",
+        "input": "把这篇公众号稿改得像真人写的",
+        "output": "保留事实的逐段改写稿"
+      },
+      {
+        "title": "工作邮件",
+        "input": "把这封邮件改得自然、不模板化",
+        "output": "语气合适的邮件改写稿"
+      },
+      {
+        "title": "只做检测",
+        "input": "指出这段文字里的 AI 味指标",
+        "output": "带定位的检测报告"
+      }
+    ],
+    "notFor": [
+      "英文写作",
+      "学术论文格式",
+      "编造事实"
+    ],
+    "author": {
+      "name": "larashero3-dotcom",
+      "url": "https://github.com/larashero3-dotcom"
+    },
+    "source": {
+      "repo": "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
+      "commit": "fe77df00a27cf94428632ad449a4aecdcb83db41",
+      "path": "SKILL.md,DETECT.md,RESEARCH.md,references/,examples/agent-memory-case/README.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.lieflat",
+    "bundle": "lieflat-less-ai-tone",
+    "related": [
+      "human-pen",
+      "shuorenhua",
+      "mohen"
+    ]
+  }
+}

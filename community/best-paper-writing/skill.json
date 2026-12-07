@@ -1,0 +1,102 @@
+{
+  "id": "best-paper-writing",
+  "version": "0.1.0",
+  "displayName": "顶会论文写法",
+  "summary": "按 CVPR/NeurIPS 最佳论文写法写稿。",
+  "description": "当用户要按 CVPR、ICCV、NeurIPS 等顶会最佳论文的叙事与证据标准写摘要、引言、方法、实验、图表或做全文路由时使用。",
+  "author": "gulucaptain（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "学术",
+    "论文",
+    "CVPR",
+    "NeurIPS",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "best-paper-writing"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按最佳论文范式产出各节稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "学术",
+      "论文",
+      "CVPR",
+      "NeurIPS",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写引言",
+        "input": "按顶会最佳论文的写法写引言",
+        "output": "问题、缺口、贡献与证据完整的引言"
+      },
+      {
+        "title": "写方法",
+        "input": "把这套方法写成论文方法节",
+        "output": "模块、动机与实现细节清楚的方法节"
+      },
+      {
+        "title": "图表规划",
+        "input": "规划这篇论文的图表与实验",
+        "output": "图表清单、实验矩阵与叙事作用"
+      }
+    ],
+    "notFor": [
+      "实验代码实现",
+      "代写数据",
+      "非 AI/CV 领域论文"
+    ],
+    "author": {
+      "name": "gulucaptain",
+      "url": "https://github.com/gulucaptain"
+    },
+    "source": {
+      "repo": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
+      "commit": "f10ba78efb1f9b6c79799acd884e73ef4d4e1145",
+      "path": "skills/bestpaper-writing/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.academic.best-paper",
+    "bundle": "best-paper-writing",
+    "related": [
+      "academic-writing-pack",
+      "academic-paper-skills"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "screenwriting-heritage-pack",
+  "version": "0.1.0",
+  "displayName": "编剧传承包",
+  "summary": "契诃夫、小津、中国戏曲等技法。",
+  "description": "当用户要学习或应用契诃夫戏剧、小津安二郎风格、日本/韩国/法国编剧、中国戏曲板腔与曲牌、Truby 故事解剖时使用。",
+  "author": "jtydhr88（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "编剧",
+    "戏剧",
+    "戏曲",
+    "小津",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "screenwriting-heritage-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/sw-truby-anatomy/SKILL.md",
+    "workflows/chekhov-dramaturgy/SKILL.md",
+    "workflows/ozu-screenplay-style/SKILL.md",
+    "workflows/sw-japanese-screenwriting/SKILL.md",
+    "workflows/sw-korean-french-screenwriting/SKILL.md",
+    "workflows/sw-chinese-opera-banqiang/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出有传承依据的风格与结构方案。",
+    "category": {
+      "domain": "写作",
+      "stage": "风格",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "编剧",
+      "戏剧",
+      "戏曲",
+      "小津",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "学小津",
+        "input": "用小津的镜头与家庭戏写法改这场戏",
+        "output": "小津式场面调度与对白"
+      },
+      {
+        "title": "戏曲结构",
+        "input": "按中国戏曲板腔体搭一场戏",
+        "output": "板腔、曲牌与场次结构"
+      },
+      {
+        "title": "Truby 解剖",
+        "input": "用 Truby 的 22 步拆这个故事",
+        "output": "结构步骤与人物弧光"
+      }
+    ],
+    "notFor": [
+      "现代商业片快速起稿",
+      "中文短剧",
+      "自动生成视频"
+    ],
+    "author": {
+      "name": "jtydhr88",
+      "url": "https://github.com/jtydhr88"
+    },
+    "source": {
+      "repo": "https://github.com/jtydhr88/screenwriting-skills",
+      "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "path": "plugins/screenwriting/skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "screenwriting.heritage",
+    "bundle": "screenwriting-heritage-pack",
+    "related": [
+      "screenwriting-core-pack",
+      "screenwriting-series-pack"
+    ]
+  }
+}

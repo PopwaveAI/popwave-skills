@@ -1,0 +1,103 @@
+{
+  "id": "xhs-visual-director",
+  "version": "0.1.0",
+  "displayName": "小红书视觉导演",
+  "summary": "先定视觉风格，再出逐页图文方案。",
+  "description": "当用户要规划小红书图文、选择视觉风格、输出逐页结构、生图提示词、发布文案与自检清单时使用。",
+  "author": "ziguishian（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "小红书",
+    "视觉",
+    "图文",
+    "提示词",
+    "排版"
+  ],
+  "activation": {
+    "slashCommands": [
+      "xhs-visual-director"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出图文结构、逐页视觉与发布文案。",
+    "category": {
+      "domain": "写作",
+      "stage": "图文",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "小红书"
+      ],
+      "artifact": "图文",
+      "type": "单卡"
+    },
+    "tags": [
+      "小红书",
+      "视觉",
+      "图文",
+      "提示词",
+      "排版"
+    ],
+    "useCases": [
+      {
+        "title": "图文规划",
+        "input": "把这个主题做成 6 页小红书图文",
+        "output": "逐页内容、视觉与生图提示词"
+      },
+      {
+        "title": "选视觉风格",
+        "input": "这组内容适合什么视觉方向",
+        "output": "风格方案、参考与排版建议"
+      },
+      {
+        "title": "发布文案",
+        "input": "给这组图写标题和正文",
+        "output": "标题、正文、标签与自检"
+      }
+    ],
+    "notFor": [
+      "自动发布",
+      "纯文字笔记",
+      "电商主图"
+    ],
+    "author": {
+      "name": "ziguishian",
+      "url": "https://github.com/ziguishian"
+    },
+    "source": {
+      "repo": "https://github.com/ziguishian/xhs-visual-director-skill",
+      "commit": "5c730c688f2c7e64f798d611608997ffba43813d",
+      "path": "skill/SKILL.md,templates/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.xhs.visual-director",
+    "bundle": "xhs-visual-director",
+    "related": [
+      "xhs-collage-notes",
+      "xhs-ai-tools",
+      "sfumato-xhs"
+    ]
+  }
+}

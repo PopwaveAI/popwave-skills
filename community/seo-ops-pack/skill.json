@@ -1,0 +1,102 @@
+{
+  "id": "seo-ops-pack",
+  "version": "0.1.0",
+  "displayName": "SEO 实战包",
+  "summary": "审计、内链、外链与内容刷新。",
+  "description": "当用户要做 SEO 抓取审计、on-page 修复、内链、域名迁移、内容覆盖、博客刷新、标题优化、对比页、AI 搜索报告、外链、GSC 或目录提交时使用。",
+  "author": "Illyism（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "SEO",
+    "审计",
+    "内链",
+    "外链",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "seo-ops-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出可执行的 SEO 修复与增长动作。",
+    "category": {
+      "domain": "写作",
+      "stage": "增长",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "SEO",
+      "审计",
+      "内链",
+      "外链",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "SEO 审计",
+        "input": "给这个站做一次抓取与 on-page 审计",
+        "output": "问题、证据与修复优先级"
+      },
+      {
+        "title": "内链",
+        "input": "把这批高流量文章的内链重排",
+        "output": "内链清单与改法"
+      },
+      {
+        "title": "内容刷新",
+        "input": "把这篇旧博客刷新到能竞争",
+        "output": "审计、缺口与更新稿"
+      }
+    ],
+    "notFor": [
+      "黑帽外链",
+      "自动群发",
+      "中文公文"
+    ],
+    "author": {
+      "name": "Illyism",
+      "url": "https://github.com/Illyism"
+    },
+    "source": {
+      "repo": "https://github.com/Illyism/seo-skills",
+      "commit": "8611e46c9252823953d743c0ba5dc55e9d8c4649",
+      "path": "seo/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.seo.ops",
+    "bundle": "seo-ops-pack",
+    "related": [
+      "marketing-seo-pack",
+      "marketing-strategy-pack"
+    ]
+  }
+}

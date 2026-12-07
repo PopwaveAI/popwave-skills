@@ -1,0 +1,102 @@
+{
+  "id": "tech-doc-style-cn",
+  "version": "0.1.0",
+  "displayName": "中文技术文案规范",
+  "summary": "把中文技术文档和产品文案写准。",
+  "description": "当用户要写或改中文技术文档、API 状态文案、产品说明，要求统一术语、语气、标点与排版时使用。",
+  "author": "Fenng（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "技术写作",
+    "中文",
+    "术语",
+    "产品文案",
+    "文档"
+  ],
+  "activation": {
+    "slashCommands": [
+      "tech-doc-style-cn"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "术语稳、语气准、可交付的中文技术文案。",
+    "category": {
+      "domain": "写作",
+      "stage": "文案",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "单卡"
+    },
+    "tags": [
+      "技术写作",
+      "中文",
+      "术语",
+      "产品文案",
+      "文档"
+    ],
+    "useCases": [
+      {
+        "title": "技术文档",
+        "input": "按这份规范检查这篇文章的术语和语气",
+        "output": "问题清单与修改建议"
+      },
+      {
+        "title": "API 文案",
+        "input": "改写这些接口错误提示",
+        "output": "清楚、统一的中文错误文案"
+      },
+      {
+        "title": "产品说明",
+        "input": "把这段产品介绍写得更准确",
+        "output": "术语一致、不过度承诺的说明"
+      }
+    ],
+    "notFor": [
+      "英文技术写作",
+      "文学创作",
+      "公文写作"
+    ],
+    "author": {
+      "name": "Fenng",
+      "url": "https://github.com/Fenng"
+    },
+    "source": {
+      "repo": "https://github.com/Fenng/Tech-Doc-Style-Chinese",
+      "commit": "b119d01c9bb7cd132b3c62fafdff34227c4410d1",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.tech.doc-style",
+    "bundle": "tech-doc-style-cn",
+    "related": [
+      "tech-writing-cn",
+      "tech-article-flow"
+    ]
+  }
+}
