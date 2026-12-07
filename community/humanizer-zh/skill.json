@@ -1,0 +1,32 @@
+{
+  "id": "humanizer-zh",
+  "version": "0.1.0",
+  "displayName": "中文去 AI 味",
+  "summary": "把模板化中文改得自然，保留原意和事实。",
+  "description": "当用户要润色已有中文文本、去掉空话套话和模板化表达、让语气更自然时使用。只处理已有文本，不判断作者身份，也不保证通过 AI 检测器。",
+  "author": "op7418（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "中文写作",
+    "去AI味",
+    "润色",
+    "编辑"
+  ],
+  "activation": {
+    "slashCommands": [
+      "humanizer-zh"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  }
+}
