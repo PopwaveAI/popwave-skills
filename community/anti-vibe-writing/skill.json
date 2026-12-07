@@ -1,0 +1,101 @@
+{
+  "id": "anti-vibe-writing",
+  "version": "0.1.0",
+  "displayName": "反 AI 味写作",
+  "summary": "让英文和中文都像真人写的。",
+  "description": "当用户要把英文或中文文本去掉模板腔、顾问腔、AI 味，改得像真人写的，同时保留事实时使用。",
+  "author": "weijt606（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "中英",
+    "改写",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "anti-vibe-writing"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "中英文都能读起来像真人写的。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "中英",
+      "改写",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "英文去味",
+        "input": "把这段英文的 AI 腔去掉",
+        "output": "保留事实的英文改写"
+      },
+      {
+        "title": "中文去味",
+        "input": "把这段中文改得像人写的",
+        "output": "保留事实的中文改写"
+      },
+      {
+        "title": "场景适配",
+        "input": "按邮件/博客/社媒场景改这段",
+        "output": "符合场景语气的改写"
+      }
+    ],
+    "notFor": [
+      "学术论文格式",
+      "公文写作",
+      "编造事实"
+    ],
+    "author": {
+      "name": "weijt606",
+      "url": "https://github.com/weijt606"
+    },
+    "source": {
+      "repo": "https://github.com/weijt606/anti-vibe-writing",
+      "commit": "b54fa15ceceb8e8036d7bae0cad0c85785a339a8",
+      "path": "skills/anti-vibe-writing/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.anti-vibe",
+    "bundle": "anti-vibe-writing",
+    "related": [
+      "human-pen",
+      "humanizer-en",
+      "lieflat-less-ai-tone"
+    ]
+  }
+}

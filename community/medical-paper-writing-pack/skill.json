@@ -1,0 +1,117 @@
+{
+  "id": "medical-paper-writing-pack",
+  "version": "0.1.0",
+  "displayName": "医学论文写作包",
+  "summary": "按 IMRaD 写医学论文各节。",
+  "description": "当用户要写医学论文的摘要、引言、方法、结果、讨论、全文，做写作计划、审稿修回、去 AI 味或中英翻译时使用。",
+  "author": "duyunzhoudyz（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "医学",
+    "论文",
+    "IMRaD",
+    "写作",
+    "中文"
+  ],
+  "activation": {
+    "slashCommands": [
+      "medical-paper-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/dyz-med-abstract/SKILL.md",
+    "workflows/dyz-med-deai/SKILL.md",
+    "workflows/dyz-med-discussion/SKILL.md",
+    "workflows/dyz-med-introduction/SKILL.md",
+    "workflows/dyz-med-manuscript-diagnose/SKILL.md",
+    "workflows/dyz-med-methods/SKILL.md",
+    "workflows/dyz-med-results/SKILL.md",
+    "workflows/dyz-med-review/SKILL.md",
+    "workflows/dyz-med-revision/SKILL.md",
+    "workflows/dyz-med-translate/SKILL.md",
+    "workflows/dyz-med-write/SKILL.md",
+    "workflows/dyz-med-writing-plan/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出符合医学论文结构的各节稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "医学",
+      "论文",
+      "IMRaD",
+      "写作",
+      "中文"
+    ],
+    "useCases": [
+      {
+        "title": "写摘要",
+        "input": "按这批结果写医学论文摘要",
+        "output": "结构化的中英文摘要"
+      },
+      {
+        "title": "写讨论",
+        "input": "根据这些结果写讨论",
+        "output": "结论、机制、局限与意义"
+      },
+      {
+        "title": "修回",
+        "input": "按审稿意见改这篇医学论文",
+        "output": "逐条回应与修订稿"
+      }
+    ],
+    "notFor": [
+      "统计分析执行",
+      "代写数据",
+      "非医学论文"
+    ],
+    "author": {
+      "name": "duyunzhoudyz",
+      "url": "https://github.com/duyunzhoudyz"
+    },
+    "source": {
+      "repo": "https://github.com/duyunzhoudyz/dyz-med-paper-skills",
+      "commit": "e8cb6155163a531f064031df9200b0c5052a465e",
+      "path": "dyz-med-*"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "academic.medical.writing",
+    "bundle": "medical-paper-writing-pack",
+    "related": [
+      "medical-research-pack",
+      "academic-writing-pack"
+    ]
+  }
+}

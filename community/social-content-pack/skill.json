@@ -1,0 +1,126 @@
+{
+  "id": "social-content-pack",
+  "version": "0.1.0",
+  "displayName": "社媒内容写作包",
+  "summary": "写钩子、文案、脚本与跨平台复用。",
+  "description": "当用户要写社媒文案、钩子、轮播、线程、Reels/TikTok 脚本，做内容支柱、内容日历或跨平台复用，且不涉及自动发布时使用。",
+  "author": "social-media-skills（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "社媒",
+    "文案",
+    "钩子",
+    "脚本",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "social-content-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/caption-writer/SKILL.md",
+    "workflows/carousel-writer/SKILL.md",
+    "workflows/content-calendar/SKILL.md",
+    "workflows/content-pillars/SKILL.md",
+    "workflows/content-recycling/SKILL.md",
+    "workflows/contrarian-and-opinion/SKILL.md",
+    "workflows/cross-platform-repurposing/SKILL.md",
+    "workflows/educational-content-and-how-to/SKILL.md",
+    "workflows/hook-writer/SKILL.md",
+    "workflows/lead-magnets-and-funnels/SKILL.md",
+    "workflows/linkedin-post-writer/SKILL.md",
+    "workflows/listicle-and-roundup/SKILL.md",
+    "workflows/reels-script/SKILL.md",
+    "workflows/short-form-video-script/SKILL.md",
+    "workflows/story-writer/SKILL.md",
+    "workflows/storytelling-and-narrative/SKILL.md",
+    "workflows/text-post-and-microblog/SKILL.md",
+    "workflows/thread-writer/SKILL.md",
+    "workflows/tiktok-script/SKILL.md",
+    "workflows/writing-style-and-tone/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出可发的社媒文案与内容计划。",
+    "category": {
+      "domain": "写作",
+      "stage": "社媒",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "社媒",
+      "文案",
+      "钩子",
+      "脚本",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写钩子",
+        "input": "给这条视频写 10 个开头钩子",
+        "output": "按公式分成多个方向的钩子"
+      },
+      {
+        "title": "写轮播",
+        "input": "把这个主题写成 8 页轮播",
+        "output": "逐页文案与结构"
+      },
+      {
+        "title": "跨平台复用",
+        "input": "把这篇长文改成 3 条短帖",
+        "output": "各平台适配的短内容"
+      }
+    ],
+    "notFor": [
+      "自动发布",
+      "图片或视频生成",
+      "中文公文"
+    ],
+    "author": {
+      "name": "social-media-skills",
+      "url": "https://github.com/social-media-skills"
+    },
+    "source": {
+      "repo": "https://github.com/social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "social.content",
+    "bundle": "social-content-pack",
+    "related": [
+      "blacktwist-social-pack",
+      "linkedin-writing-pack",
+      "marketing-copy-pack"
+    ]
+  }
+}

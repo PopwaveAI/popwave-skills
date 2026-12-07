@@ -1,0 +1,103 @@
+{
+  "id": "writing-frameworks-pack",
+  "version": "0.1.0",
+  "displayName": "写作风格框架包",
+  "summary": "22 种公开写作规范与风格框架。",
+  "description": "当用户要按 Plain Language、GOV.UK、AP、Microsoft、STE100、Amazon PRFAQ、Orwell 规则或角色化风格改写时使用。",
+  "author": "surendranb（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "写作规范",
+    "风格",
+    "Plain Language",
+    "GOV.UK",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "writing-frameworks-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按指定规范或风格框架产出改写稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "风格",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "pack"
+    },
+    "tags": [
+      "写作规范",
+      "风格",
+      "Plain Language",
+      "GOV.UK",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "按规范改写",
+        "input": "把这篇文章改成 GOV.UK 风格",
+        "output": "符合 GOV.UK 规范的改写稿"
+      },
+      {
+        "title": "简化语言",
+        "input": "把这段改成 Plain Language",
+        "output": "短句、主动语态、清楚结构"
+      },
+      {
+        "title": "角色化改写",
+        "input": "用 Ted Lasso 的语气改这封邮件",
+        "output": "角色语气明显但信息不变的邮件"
+      }
+    ],
+    "notFor": [
+      "中文公文",
+      "学术论文格式",
+      "代写事实"
+    ],
+    "author": {
+      "name": "surendranb",
+      "url": "https://github.com/surendranb"
+    },
+    "source": {
+      "repo": "https://github.com/surendranb/writing-skills",
+      "commit": "03bd5bb33e0760cf44c32822d2d79d7e2c42c6a6",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.style.frameworks",
+    "bundle": "writing-frameworks-pack",
+    "related": [
+      "tech-doc-style-cn",
+      "ste80-humanizer",
+      "humanizer-en"
+    ]
+  }
+}

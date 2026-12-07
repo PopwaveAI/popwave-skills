@@ -1,0 +1,111 @@
+{
+  "id": "blacktwist-social-pack",
+  "version": "0.1.0",
+  "displayName": "社媒运营包",
+  "summary": "从策略、日历到发帖与复盘。",
+  "description": "当用户要做社媒策略、平台策略、内容日历、钩子、帖子、轮播、线程、内容复用、表现分析或优化建议时使用。",
+  "author": "blacktwist（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "社媒",
+    "运营",
+    "策略",
+    "复盘",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "blacktwist-social-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/content-strategy-sms/SKILL.md",
+    "workflows/post-writer-sms/SKILL.md",
+    "workflows/hook-writer-sms/SKILL.md",
+    "workflows/carousel-writer-sms/SKILL.md",
+    "workflows/content-calendar-sms/SKILL.md",
+    "workflows/performance-analyzer-sms/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出社媒策略、内容与复盘建议。",
+    "category": {
+      "domain": "写作",
+      "stage": "社媒",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "社媒",
+      "运营",
+      "策略",
+      "复盘",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "定策略",
+        "input": "给这个账号做一份 30 天社媒策略",
+        "output": "平台、支柱、节奏与指标"
+      },
+      {
+        "title": "写帖子",
+        "input": "按这个策略写一周帖子",
+        "output": "逐条钩子、正文与标签"
+      },
+      {
+        "title": "复盘",
+        "input": "分析这批帖子的表现",
+        "output": "数据解读与下一轮优化"
+      }
+    ],
+    "notFor": [
+      "自动发布",
+      "图片或视频生成",
+      "中文公文"
+    ],
+    "author": {
+      "name": "blacktwist",
+      "url": "https://github.com/blacktwist"
+    },
+    "source": {
+      "repo": "https://github.com/blacktwist/social-media-skills",
+      "commit": "4f85b07069983b3b0b9bbe6519fed7017edcce81",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "social.operations",
+    "bundle": "blacktwist-social-pack",
+    "related": [
+      "social-content-pack",
+      "linkedin-writing-pack"
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "medical-research-pack",
+  "version": "0.1.0",
+  "displayName": "医学研究流程包",
+  "summary": "从选题、检索到统计与选刊。",
+  "description": "当用户要做医学研究选题、文献检索、证据审核、数据充分性检查、统计分析、结果解读、图表、指南对照、选刊或投稿时使用。",
+  "author": "duyunzhoudyz（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "医学",
+    "研究",
+    "检索",
+    "统计",
+    "选刊"
+  ],
+  "activation": {
+    "slashCommands": [
+      "medical-research-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/dyz-med-analyze/SKILL.md",
+    "workflows/dyz-med-cnki/SKILL.md",
+    "workflows/dyz-med-data-adequacy/SKILL.md",
+    "workflows/dyz-med-evidence-audit/SKILL.md",
+    "workflows/dyz-med-figures-tables/SKILL.md",
+    "workflows/dyz-med-guideline/SKILL.md",
+    "workflows/dyz-med-ideate/SKILL.md",
+    "workflows/dyz-med-init/SKILL.md",
+    "workflows/dyz-med-interpret/SKILL.md",
+    "workflows/dyz-med-journal-finder/SKILL.md",
+    "workflows/dyz-med-key-literature/SKILL.md",
+    "workflows/dyz-med-orchestrator/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出一套可执行、可核查的医学研究方案。",
+    "category": {
+      "domain": "写作",
+      "stage": "研究",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "医学",
+      "研究",
+      "检索",
+      "统计",
+      "选刊"
+    ],
+    "useCases": [
+      {
+        "title": "选题",
+        "input": "帮我把这个临床问题变成研究选题",
+        "output": "研究问题、设计与可行性"
+      },
+      {
+        "title": "文献检索",
+        "input": "检索这个主题的关键文献",
+        "output": "检索式、纳入标准与证据表"
+      },
+      {
+        "title": "选刊",
+        "input": "这批结果适合投哪些期刊",
+        "output": "候选期刊、匹配理由与风险"
+      }
+    ],
+    "notFor": [
+      "替代统计软件执行",
+      "编造数据",
+      "非医学研究"
+    ],
+    "author": {
+      "name": "duyunzhoudyz",
+      "url": "https://github.com/duyunzhoudyz"
+    },
+    "source": {
+      "repo": "https://github.com/duyunzhoudyz/dyz-med-paper-skills",
+      "commit": "e8cb6155163a531f064031df9200b0c5052a465e",
+      "path": "dyz-med-*"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "academic.medical.research",
+    "bundle": "medical-research-pack",
+    "related": [
+      "medical-paper-writing-pack",
+      "academic-writing-pack"
+    ]
+  }
+}

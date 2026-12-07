@@ -1,0 +1,120 @@
+{
+  "id": "copy-that-sells",
+  "version": "0.1.0",
+  "displayName": "卖货文案",
+  "summary": "写平面、户外、标题与长文案。",
+  "description": "当用户要写平面广告、户外、标题、标语、落地页、长文案、邮件或品牌宣言，要求能卖货时使用。",
+  "author": "avectats7（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "文案",
+    "广告",
+    "销售",
+    "标题",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "copy-that-sells"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "cookbook/01-billboard-latam-fintech.md",
+    "cookbook/02-saas-pricing-page.md",
+    "cookbook/03-dtc-manifesto.md",
+    "cookbook/04-founder-cold-email.md",
+    "cookbook/05-app-store-listing.md",
+    "cookbook/README.md",
+    "references/anti-ai-rules.md",
+    "references/banned-patterns.txt",
+    "references/craft.md",
+    "references/diagnostics.md",
+    "references/examples.md",
+    "references/formats.md",
+    "references/frameworks.md",
+    "references/self-edit.md",
+    "references/swipe-file.md"
+  ],
+  "market": {
+    "outcome": "产出有策略、有钩子、能转化的文案。",
+    "category": {
+      "domain": "写作",
+      "stage": "文案",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "单卡"
+    },
+    "tags": [
+      "文案",
+      "广告",
+      "销售",
+      "标题",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "户外广告",
+        "input": "给这个品牌写一块户外广告牌",
+        "output": "一句主张、支撑与行动"
+      },
+      {
+        "title": "落地页",
+        "input": "写这版落地页的主文案",
+        "output": "标题、副标题、证据与 CTA"
+      },
+      {
+        "title": "长文案",
+        "input": "写一封能卖货的发布邮件",
+        "output": "开场、证明、报价与 CTA"
+      }
+    ],
+    "notFor": [
+      "纯品牌战略",
+      "中文公文",
+      "编造产品事实"
+    ],
+    "author": {
+      "name": "avectats7",
+      "url": "https://github.com/avectats7"
+    },
+    "source": {
+      "repo": "https://github.com/avectats7/copy-that-sells",
+      "commit": "7dbba8a47819780c5d8ed619bb584f95f75cbf3d",
+      "path": "skills/copy-that-sells/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.copy.sells",
+    "bundle": "copy-that-sells",
+    "related": [
+      "marketing-copy-pack",
+      "ai-copywriter"
+    ]
+  }
+}

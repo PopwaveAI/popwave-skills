@@ -1,0 +1,63 @@
+法言法语（refine-legal-chinese）v2.0 许可声明
+
+Copyright © 2026 Kate
+
+除另有明确标注的第三方材料外，本项目中由 Kate 享有版权的文字、指令、
+原创编辑规则、原创术语表、原创示例、质量检查表、参考文献摘要和索引结构，
+依据 Creative Commons Attribution-NonCommercial 4.0 International
+（CC BY-NC 4.0）许可提供。
+
+许可摘要：
+https://creativecommons.org/licenses/by-nc/4.0/
+
+正式法律文本：
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+在遵守 CC BY-NC 4.0 的前提下，使用者可以署名进行非商业使用、复制、修改和
+分享。商业使用不在本公共许可授权范围内，必须事先通过本项目的 GitHub Issues
+联系作者并取得明确书面许可或另行签署商业许可协议。提交申请、作者未回复或
+双方仅进行沟通，均不表示已经获得商业授权。
+
+建议署名：
+
+法言法语（refine-legal-chinese），作者 Kate，
+https://github.com/katejianglaw/refine-legal-chinese ，
+依据 CC BY-NC 4.0 使用；如有修改，请明确标注修改内容。
+
+本许可不适用于：
+
+1. 本项目引用、链接或另行标注的第三方作品、软件、商标及其他材料；
+2. 适用法律规定无需取得许可的使用；
+3. 未来另行标注为软件代码的文件。原创软件代码应使用其文件中标明的
+   软件许可证；第三方代码继续适用其原许可证。
+
+版本边界：v1.0.0 已经依 MIT License 获得的副本继续适用该副本附带的 MIT
+条款。本声明适用于 v2.0.0 及以后版本中由 Kate 有权许可的内容，不追溯撤回
+已经授予的旧版本许可。
+
+本项目按“现状”提供，不构成法律意见，也不对输出的准确性、完整性、适用性或
+特定目的适用性作出保证。在适用法律允许的最大范围内，作者不对因使用本项目
+产生的损失或责任负责。
+
+---
+
+English notice
+
+Except for separately identified third-party material, the text, instructions,
+original editorial rules, terminology tables, examples, checklists, source
+summaries, and index structure in version 2.0 and later are licensed by Kate
+under the Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0).
+
+Noncommercial use, copying, adaptation, and sharing are permitted subject to the
+license terms and attribution requirements. Commercial use requires Kate's prior
+express written permission or a separate commercial license requested through
+this repository's GitHub Issues. Filing a request, silence, or preliminary
+communications do not constitute permission.
+
+The canonical CC BY-NC 4.0 legal code governs:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Copies of version 1.0.0 already obtained under the MIT License remain governed by
+the MIT terms supplied with those copies. This notice does not purport to revoke
+permissions previously granted for those copies.

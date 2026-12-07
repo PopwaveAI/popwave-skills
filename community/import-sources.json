@@ -1140,6 +1140,271 @@
       ],
       "notes": "",
       "lastSync": "2026-12-08"
+    },
+    {
+      "id": "social-content-pack",
+      "status": "applied",
+      "repo": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "target": "social-content-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/social-skills/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "story-writing-pack",
+      "status": "applied",
+      "repo": "danjdewhurst/story-skills",
+      "commit": "5176568c8e49c3b6c83f21ee1e6983970f6023ad",
+      "target": "story-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/story-skills/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "story-advanced-pack",
+      "status": "applied",
+      "repo": "danjdewhurst/story-skills",
+      "commit": "5176568c8e49c3b6c83f21ee1e6983970f6023ad",
+      "target": "story-advanced-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/story-skills/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "medical-paper-writing-pack",
+      "status": "applied",
+      "repo": "duyunzhoudyz/dyz-med-paper-skills",
+      "commit": "e8cb6155163a531f064031df9200b0c5052a465e",
+      "target": "medical-paper-writing-pack",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/med-paper/LICENSE",
+      "paths": [
+        "dyz-med-*"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；未引入脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "medical-research-pack",
+      "status": "applied",
+      "repo": "duyunzhoudyz/dyz-med-paper-skills",
+      "commit": "e8cb6155163a531f064031df9200b0c5052a465e",
+      "target": "medical-research-pack",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/med-paper/LICENSE",
+      "paths": [
+        "dyz-med-*"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "writing-frameworks-pack",
+      "status": "applied",
+      "repo": "surendranb/writing-skills",
+      "commit": "03bd5bb33e0760cf44c32822d2d79d7e2c42c6a6",
+      "target": "writing-frameworks-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/writing-frameworks/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "scientific-writing-pack",
+      "status": "applied",
+      "repo": "dvdsosa/scientific-writing-skills",
+      "commit": "2eb42c9afb4c9edd4ad5c3a4ae9351e139bae0a0",
+      "target": "scientific-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/sci-writing/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "blacktwist-social-pack",
+      "status": "applied",
+      "repo": "blacktwist/social-media-skills",
+      "commit": "4f85b07069983b3b0b9bbe6519fed7017edcce81",
+      "target": "blacktwist-social-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/blacktwist-social/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "ux-writing",
+      "status": "applied",
+      "repo": "content-designer/ux-writing-skill",
+      "commit": "98cacde4ba2dd10ed28df43a8d53eef1e321c539",
+      "target": "ux-writing",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "",
+      "paths": [
+        "SKILL.md",
+        "references/",
+        "templates/"
+      ],
+      "notes": "上游仓库未放置 LICENSE 文件，但 GitHub 元数据标注 MIT；按 MIT 记录并保留来源。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "content-skills-pack",
+      "status": "applied",
+      "repo": "artemnovitckii/content-skills",
+      "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+      "target": "content-skills-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/content-skills/LICENSE",
+      "paths": [
+        "anti-ai-writing/",
+        "dumbify/",
+        "storytelling/",
+        "viral-hooks/",
+        "voice-dna/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "anti-vibe-writing",
+      "status": "applied",
+      "repo": "weijt606/anti-vibe-writing",
+      "commit": "b54fa15ceceb8e8036d7bae0cad0c85785a339a8",
+      "target": "anti-vibe-writing",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/anti-vibe/LICENSE",
+      "paths": [
+        "skills/anti-vibe-writing/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "en-zh-translation",
+      "status": "applied",
+      "repo": "HoraceLuBFA/en-zh-translation-polish",
+      "commit": "a626bbf02e83bb4a173715483be0e7054c210f92",
+      "target": "en-zh-translation",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/en-zh/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "reference/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "legal-chinese-pack",
+      "status": "applied",
+      "repo": "katejianglaw/refine-legal-chinese + XIaoyu7879/legal-writing-style",
+      "commit": "464c22b5425368e87733d6a271706fc86348fd0e + ca5a30cc0057e6964e8480873e40ef01ff1cc8ea",
+      "target": "legal-chinese-pack",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/legal-cn/LICENSE",
+      "paths": [
+        "refine-legal-chinese/",
+        "legal-writing-style/"
+      ],
+      "notes": "两个上游许可分别为 NOASSERTION 与 NO-LICENSE，按用户要求先上线并保留来源；收到反馈按 24 小时下架。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "legal-deslop",
+      "status": "applied",
+      "repo": "fayerman-source/deslop",
+      "commit": "0d5860229f7623a05b2c9544c41c3d18b8b9cfe1",
+      "target": "legal-deslop",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/legal-deslop/LICENSE",
+      "paths": [
+        "SKILL.md"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "copy-that-sells",
+      "status": "applied",
+      "repo": "avectats7/copy-that-sells",
+      "commit": "7dbba8a47819780c5d8ed619bb584f95f75cbf3d",
+      "target": "copy-that-sells",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/copy-sells/LICENSE",
+      "paths": [
+        "skills/copy-that-sells/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "cold-message-writer",
+      "status": "applied",
+      "repo": "felixleezd/cold-message-writer",
+      "commit": "6f04b22ca96de94ee3a88dd12a3888f1eec92326",
+      "target": "cold-message-writer",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/cold-message/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "grant-writing-cn",
+      "status": "applied",
+      "repo": "ganlin770/nsfc-nssfc-grant-writing",
+      "commit": "b591121d83a0cc675e0cc3a331a56e94a871ad39",
+      "target": "grant-writing-cn",
+      "version": "0.1.0",
+      "license": "NO-LICENSE",
+      "licenseFile": "",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "上游未声明许可证，按用户要求先上线并保留来源；收到授权反馈按 24 小时下架流程处理。",
+      "lastSync": "2026-12-08"
     }
   ]
 }

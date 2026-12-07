@@ -1,0 +1,100 @@
+{
+  "id": "en-zh-translation",
+  "version": "0.1.0",
+  "displayName": "英译中润色",
+  "summary": "英译中后按中文习惯润色。",
+  "description": "当用户要把英文翻译成中文、改善翻译腔、做中英对照润色或检查术语一致性时使用。",
+  "author": "HoraceLuBFA（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "翻译",
+    "英译中",
+    "润色",
+    "中文"
+  ],
+  "activation": {
+    "slashCommands": [
+      "en-zh-translation"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出自然、准确、术语一致的中文译稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "翻译",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "翻译",
+      "英译中",
+      "润色",
+      "中文"
+    ],
+    "useCases": [
+      {
+        "title": "英译中",
+        "input": "把这篇文章翻成自然中文",
+        "output": "准确、无翻译腔的译稿"
+      },
+      {
+        "title": "翻译腔",
+        "input": "把这段译稿改得像中文原创",
+        "output": "逐句改写与说明"
+      },
+      {
+        "title": "对照润色",
+        "input": "中英对照检查术语和语气",
+        "output": "问题清单与统一建议"
+      }
+    ],
+    "notFor": [
+      "中译英",
+      "文学翻译",
+      "编造原文"
+    ],
+    "author": {
+      "name": "HoraceLuBFA",
+      "url": "https://github.com/HoraceLuBFA"
+    },
+    "source": {
+      "repo": "https://github.com/HoraceLuBFA/en-zh-translation-polish",
+      "commit": "a626bbf02e83bb4a173715483be0e7054c210f92",
+      "path": "SKILL.md,reference/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "translation.en-zh",
+    "bundle": "en-zh-translation",
+    "related": [
+      "human-pen",
+      "tech-doc-style-cn"
+    ]
+  }
+}

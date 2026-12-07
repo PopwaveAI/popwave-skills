@@ -66,7 +66,11 @@
       "humanizer-zh",
       "great-writer",
       "academic-paper-skills",
-      "best-paper-writing"
+      "best-paper-writing",
+      "medical-paper-writing-pack",
+      "medical-research-pack",
+      "scientific-writing-pack",
+      "grant-writing-cn"
     ],
     "featured": 50
   },
@@ -85,7 +89,9 @@
       "ai-copywriter",
       "avoid-ai-writing",
       "ecommerce-visual-copy",
-      "seo-ops-pack"
+      "seo-ops-pack",
+      "copy-that-sells",
+      "cold-message-writer"
     ],
     "featured": 60
   },
@@ -130,7 +136,9 @@
       "sepia",
       "avoid-ai-writing",
       "tech-doc-style-cn",
-      "ste80-humanizer"
+      "ste80-humanizer",
+      "writing-frameworks-pack",
+      "ux-writing"
     ],
     "featured": 90
   },
@@ -153,7 +161,9 @@
     "skills": [
       "linkedin-writing-pack",
       "youtube-writing-pack",
-      "instagram-writing-pack"
+      "instagram-writing-pack",
+      "social-content-pack",
+      "blacktwist-social-pack"
     ],
     "featured": 92
   },
@@ -177,8 +187,56 @@
       "lieflat-less-ai-tone",
       "shuorenhua",
       "human-pen",
-      "sepia"
+      "sepia",
+      "anti-vibe-writing",
+      "writing-frameworks-pack"
     ],
     "featured": 94
+  },
+  {
+    "id": "story-writing",
+    "title": "我要写故事",
+    "description": "从故事初始化到章节、改编与出版，一套故事创作流程。",
+    "skills": [
+      "story-writing-pack",
+      "story-advanced-pack",
+      "chinese-novelist",
+      "webnovel-advanced-pack"
+    ],
+    "featured": 95
+  },
+  {
+    "id": "medical-writing",
+    "title": "我要写医学论文",
+    "description": "医学论文写作与医学研究流程，从选题到投稿。",
+    "skills": [
+      "medical-paper-writing-pack",
+      "medical-research-pack",
+      "academic-humanizer"
+    ],
+    "featured": 96
+  },
+  {
+    "id": "legal-writing",
+    "title": "我要写法律文书",
+    "description": "法律中文与法律英文的改写、润色与去冗余。",
+    "skills": [
+      "legal-chinese-pack",
+      "legal-deslop"
+    ],
+    "featured": 97
+  },
+  {
+    "id": "content-creation",
+    "title": "我要做内容创作",
+    "description": "去 AI 味、说简单、讲故事、写钩子和卖货文案。",
+    "skills": [
+      "content-skills-pack",
+      "anti-vibe-writing",
+      "copy-that-sells",
+      "cold-message-writer",
+      "social-content-pack"
+    ],
+    "featured": 98
   }
 ]

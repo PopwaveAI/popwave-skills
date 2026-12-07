@@ -1,0 +1,102 @@
+{
+  "id": "legal-chinese-pack",
+  "version": "0.1.0",
+  "displayName": "法律中文写作包",
+  "summary": "把口语或 AI 稿改成法律中文。",
+  "description": "当用户要写或改法律文书、合同、意见书、法律说明或法学论文，要求规范、准确、有学者语感时使用。",
+  "author": "katejianglaw / XIaoyu7879（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "法律",
+    "中文",
+    "写作",
+    "润色",
+    "学术"
+  ],
+  "activation": {
+    "slashCommands": [
+      "legal-chinese-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出规范、准确、可审阅的法律中文。",
+    "category": {
+      "domain": "写作",
+      "stage": "改写",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "法律",
+      "中文",
+      "写作",
+      "润色",
+      "学术"
+    ],
+    "useCases": [
+      {
+        "title": "法律文书",
+        "input": "把这段口语改成法律意见书",
+        "output": "规范的法律中文与结构"
+      },
+      {
+        "title": "合同条款",
+        "input": "把这条约定改清楚",
+        "output": "权责明确的条款"
+      },
+      {
+        "title": "法学论文",
+        "input": "把这段论文改成学者语感",
+        "output": "去 AI 腔的法学论文段落"
+      }
+    ],
+    "notFor": [
+      "替代律师意见",
+      "英文法律写作",
+      "编造法条"
+    ],
+    "author": {
+      "name": "katejianglaw / XIaoyu7879",
+      "url": "https://github.com/katejianglaw"
+    },
+    "source": {
+      "repo": "https://github.com/katejianglaw/refine-legal-chinese",
+      "commit": "464c22b5425368e87733d6a271706fc86348fd0e + ca5a30cc0057e6964e8480873e40ef01ff1cc8ea",
+      "path": "refine-legal-chinese/,legal-writing-style/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.legal.chinese",
+    "bundle": "legal-chinese-pack",
+    "related": [
+      "legal-deslop",
+      "official-document"
+    ]
+  }
+}

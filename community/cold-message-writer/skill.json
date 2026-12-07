@@ -1,0 +1,99 @@
+{
+  "id": "cold-message-writer",
+  "version": "0.1.0",
+  "displayName": "冷启动私信",
+  "summary": "写会回复的冷邮件与私信。",
+  "description": "当用户要写冷邮件、LinkedIn 私信或 X DM，要求短、具体、像人写、容易答应时使用。",
+  "author": "felixleezd（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "冷邮件",
+    "私信",
+    "外联",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "cold-message-writer"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出短、具体、可发的冷启动消息。",
+    "category": {
+      "domain": "写作",
+      "stage": "外联",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "单卡"
+    },
+    "tags": [
+      "冷邮件",
+      "私信",
+      "外联",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "冷邮件",
+        "input": "给这个潜在客户写一封冷邮件",
+        "output": "短、具体、有一个明确请求"
+      },
+      {
+        "title": "LinkedIn 私信",
+        "input": "写一条不尴尬的 LinkedIn 私信",
+        "output": "开场、理由与轻量请求"
+      },
+      {
+        "title": "跟进",
+        "input": "写两封不催命的跟进",
+        "output": "有新增信息的跟进序列"
+      }
+    ],
+    "notFor": [
+      "群发垃圾邮件",
+      "自动化外联",
+      "中文公文"
+    ],
+    "author": {
+      "name": "felixleezd",
+      "url": "https://github.com/felixleezd"
+    },
+    "source": {
+      "repo": "https://github.com/felixleezd/cold-message-writer",
+      "commit": "6f04b22ca96de94ee3a88dd12a3888f1eec92326",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.outreach.cold",
+    "bundle": "cold-message-writer",
+    "related": [
+      "marketing-email-pack"
+    ]
+  }
+}

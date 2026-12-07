@@ -1,0 +1,112 @@
+{
+  "id": "story-writing-pack",
+  "version": "0.1.0",
+  "displayName": "故事创作核心包",
+  "summary": "从故事初始化到章节与审校。",
+  "description": "当用户要写小说或故事，需要初始化项目、磨前提、搭结构、管人物、建世界、定主题、写场景与章节、调声音、做行编、连贯性检查或审稿时使用。",
+  "author": "danjdewhurst（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "故事",
+    "小说",
+    "结构",
+    "人物",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "story-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/story-init/SKILL.md",
+    "workflows/premise-workshop/SKILL.md",
+    "workflows/plot-structure/SKILL.md",
+    "workflows/character-management/SKILL.md",
+    "workflows/scene-craft/SKILL.md",
+    "workflows/chapter-writing/SKILL.md",
+    "workflows/editorial-review/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出可连载的故事结构、章节与审校记录。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "正文",
+      "type": "pack"
+    },
+    "tags": [
+      "故事",
+      "小说",
+      "结构",
+      "人物",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "开故事",
+        "input": "帮我从零开一个悬疑故事",
+        "output": "初始化、前提、结构、人物与第一章"
+      },
+      {
+        "title": "搭结构",
+        "input": "把这个点子搭成三幕结构",
+        "output": "幕、转折、人物弧光与章节分配"
+      },
+      {
+        "title": "章节审校",
+        "input": "审这一章并检查前后连贯",
+        "output": "问题清单与修改建议"
+      }
+    ],
+    "notFor": [
+      "中文网文平台扫榜",
+      "自动发布",
+      "短剧分镜"
+    ],
+    "author": {
+      "name": "danjdewhurst",
+      "url": "https://github.com/danjdewhurst"
+    },
+    "source": {
+      "repo": "https://github.com/danjdewhurst/story-skills",
+      "commit": "5176568c8e49c3b6c83f21ee1e6983970f6023ad",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "story.core",
+    "bundle": "story-writing-pack",
+    "related": [
+      "story-advanced-pack",
+      "chinese-novelist"
+    ]
+  }
+}

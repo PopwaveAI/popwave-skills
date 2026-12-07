@@ -1,0 +1,111 @@
+{
+  "id": "story-advanced-pack",
+  "version": "0.1.0",
+  "displayName": "故事创作进阶包",
+  "summary": "改编、类型、互动、出版与读者测试。",
+  "description": "当用户要做故事改编、类型技法、互动小说、出版投稿、读者测试、背景研究、系列连贯、项目维护或诗体写作时使用。",
+  "author": "danjdewhurst（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "故事",
+    "改编",
+    "类型",
+    "出版",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "story-advanced-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/adaptation/SKILL.md",
+    "workflows/genre-craft/SKILL.md",
+    "workflows/interactive-fiction/SKILL.md",
+    "workflows/publishing/SKILL.md",
+    "workflows/submission/SKILL.md",
+    "workflows/series-continuity/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出改编方案、类型稿、出版材料或读者反馈计划。",
+    "category": {
+      "domain": "写作",
+      "stage": "进阶",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "正文",
+      "type": "pack"
+    },
+    "tags": [
+      "故事",
+      "改编",
+      "类型",
+      "出版",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "改编",
+        "input": "把这个故事改成互动小说",
+        "output": "结构、分支与结局方案"
+      },
+      {
+        "title": "出版",
+        "input": "准备这本书的投稿包",
+        "output": "简介、卖点、投稿信与章节样本"
+      },
+      {
+        "title": "读者测试",
+        "input": "设计一轮读者测试",
+        "output": "问题、样本与反馈整理"
+      }
+    ],
+    "notFor": [
+      "从零开故事",
+      "中文网文平台扫榜",
+      "自动发布"
+    ],
+    "author": {
+      "name": "danjdewhurst",
+      "url": "https://github.com/danjdewhurst"
+    },
+    "source": {
+      "repo": "https://github.com/danjdewhurst/story-skills",
+      "commit": "5176568c8e49c3b6c83f21ee1e6983970f6023ad",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "story.advanced",
+    "bundle": "story-advanced-pack",
+    "related": [
+      "story-writing-pack",
+      "screenwriting-core-pack"
+    ]
+  }
+}

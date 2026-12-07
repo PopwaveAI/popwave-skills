@@ -1,0 +1,102 @@
+{
+  "id": "ux-writing",
+  "version": "0.1.0",
+  "displayName": "UX 文案",
+  "summary": "把界面文案写清楚、统一、可扩展。",
+  "description": "当用户要写按钮、错误提示、空态、引导、表单或设计系统文案，要求一致、可用、可扩展时使用。",
+  "author": "content-designer（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "UX",
+    "文案",
+    "界面",
+    "设计系统",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "ux-writing"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出清楚、统一、可落地的界面文案。",
+    "category": {
+      "domain": "写作",
+      "stage": "文案",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "单卡"
+    },
+    "tags": [
+      "UX",
+      "文案",
+      "界面",
+      "设计系统",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "错误提示",
+        "input": "把这几条报错改成用户能懂的文案",
+        "output": "原因、下一步与语气一致的提示"
+      },
+      {
+        "title": "空态",
+        "input": "给这个空页面写提示",
+        "output": "解释、行动与安抚"
+      },
+      {
+        "title": "设计系统",
+        "input": "整理这套产品的文案规范",
+        "output": "语气、术语、模式与示例"
+      }
+    ],
+    "notFor": [
+      "品牌全案",
+      "长文写作",
+      "中文公文"
+    ],
+    "author": {
+      "name": "content-designer",
+      "url": "https://github.com/content-designer"
+    },
+    "source": {
+      "repo": "https://github.com/content-designer/ux-writing-skill",
+      "commit": "98cacde4ba2dd10ed28df43a8d53eef1e321c539",
+      "path": "SKILL.md,references/,templates/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.ux",
+    "bundle": "ux-writing",
+    "related": [
+      "tech-doc-style-cn",
+      "copy-that-sells"
+    ]
+  }
+}

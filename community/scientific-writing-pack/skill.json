@@ -1,0 +1,111 @@
+{
+  "id": "scientific-writing-pack",
+  "version": "0.1.0",
+  "displayName": "科学写作包",
+  "summary": "从稿件、基金到投稿与传播。",
+  "description": "当用户要写科研论文、基金申请、投稿信、研究传播材料，或要做科学写作流程与散文打磨时使用。",
+  "author": "dvdsosa（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "学术",
+    "科学写作",
+    "基金",
+    "投稿",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "scientific-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/sciwrite-manuscript/SKILL.md",
+    "workflows/sciwrite-outreach/SKILL.md",
+    "workflows/sciwrite-process/SKILL.md",
+    "workflows/sciwrite-proposals/SKILL.md",
+    "workflows/sciwrite-prose/SKILL.md",
+    "workflows/sciwrite-publish/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出科研稿件、基金文本或传播材料。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "学术",
+      "科学写作",
+      "基金",
+      "投稿",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写论文",
+        "input": "按这批结果写论文草稿",
+        "output": "结构完整的科研稿件"
+      },
+      {
+        "title": "写基金",
+        "input": "把这份想法写成基金申请",
+        "output": "问题、方法、创新与可行性"
+      },
+      {
+        "title": "投稿",
+        "input": "写投稿信并选刊",
+        "output": "投稿信、期刊匹配与检查清单"
+      }
+    ],
+    "notFor": [
+      "统计分析执行",
+      "代写数据",
+      "非科研写作"
+    ],
+    "author": {
+      "name": "dvdsosa",
+      "url": "https://github.com/dvdsosa"
+    },
+    "source": {
+      "repo": "https://github.com/dvdsosa/scientific-writing-skills",
+      "commit": "2eb42c9afb4c9edd4ad5c3a4ae9351e139bae0a0",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "academic.scientific",
+    "bundle": "scientific-writing-pack",
+    "related": [
+      "academic-writing-pack",
+      "medical-paper-writing-pack"
+    ]
+  }
+}

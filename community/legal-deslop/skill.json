@@ -1,0 +1,102 @@
+{
+  "id": "legal-deslop",
+  "version": "0.1.0",
+  "displayName": "法律英语去冗余",
+  "summary": "把法律英文改成清楚的人话。",
+  "description": "当用户要把法律英文合同、条款或意见书去冗余、改成清楚的人话，同时保留法律效果时使用。",
+  "author": "fayerman-source（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "法律",
+    "英文",
+    "去冗余",
+    "改写",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "legal-deslop"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出清楚、短、仍然准确的法律英文。",
+    "category": {
+      "domain": "写作",
+      "stage": "改写",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "法律",
+      "英文",
+      "去冗余",
+      "改写",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "条款改写",
+        "input": "把这条合同条款改成清楚英文",
+        "output": "短句、主动语态、权责不变"
+      },
+      {
+        "title": "意见书",
+        "input": "把这段法律意见去冗余",
+        "output": "保留法律效果的简化稿"
+      },
+      {
+        "title": "检查",
+        "input": "找出这段法律英文的冗余和歧义",
+        "output": "问题清单与改法"
+      }
+    ],
+    "notFor": [
+      "中文法律写作",
+      "替代律师意见",
+      "编造法条"
+    ],
+    "author": {
+      "name": "fayerman-source",
+      "url": "https://github.com/fayerman-source"
+    },
+    "source": {
+      "repo": "https://github.com/fayerman-source/deslop",
+      "commit": "0d5860229f7623a05b2c9544c41c3d18b8b9cfe1",
+      "path": "SKILL.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.legal.english",
+    "bundle": "legal-deslop",
+    "related": [
+      "legal-chinese-pack",
+      "avoid-ai-writing"
+    ]
+  }
+}

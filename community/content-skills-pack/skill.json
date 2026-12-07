@@ -1,0 +1,102 @@
+{
+  "id": "content-skills-pack",
+  "version": "0.1.0",
+  "displayName": "内容创作四件套",
+  "summary": "去 AI 味、说简单、讲故事与钩子。",
+  "description": "当用户要做内容创作，需要去 AI 味、把复杂内容说简单、讲故事或写爆款钩子时使用。",
+  "author": "artemnovitckii（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "内容创作",
+    "去AI味",
+    "故事",
+    "钩子",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "content-skills-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出更像真人、更有钩子的内容。",
+    "category": {
+      "domain": "写作",
+      "stage": "内容",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "内容创作",
+      "去AI味",
+      "故事",
+      "钩子",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "去 AI 味",
+        "input": "把这篇稿改得像真人写的",
+        "output": "保留事实的改写稿"
+      },
+      {
+        "title": "说简单",
+        "input": "把这个复杂概念讲给小白",
+        "output": "类比、例子与短句"
+      },
+      {
+        "title": "写钩子",
+        "input": "给这条内容写 10 个开头",
+        "output": "多种钩子方向"
+      }
+    ],
+    "notFor": [
+      "中文公文",
+      "学术论文",
+      "自动发布"
+    ],
+    "author": {
+      "name": "artemnovitckii",
+      "url": "https://github.com/artemnovitckii"
+    },
+    "source": {
+      "repo": "https://github.com/artemnovitckii/content-skills",
+      "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+      "path": "anti-ai-writing/,dumbify/,storytelling/,viral-hooks/,voice-dna/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "content.essentials",
+    "bundle": "content-skills-pack",
+    "related": [
+      "human-pen",
+      "social-content-pack"
+    ]
+  }
+}
