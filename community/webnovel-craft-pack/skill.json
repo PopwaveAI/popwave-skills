@@ -1,0 +1,109 @@
+{
+  "id": "webnovel-craft-pack",
+  "version": "0.1.0",
+  "displayName": "网文文笔包",
+  "summary": "对话、情绪、人味、AI 味与节奏标注。",
+  "description": "当用户要改对话、把情绪演出来、给文字加人味、量化 AI 味或标注一章的钩子/爽点/节奏时使用。包含对话、情绪、人味、AI 味检测、节奏标注五个 workflow，一次只进一个。",
+  "author": "tance-mang（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "网文",
+    "对话",
+    "情绪",
+    "去AI味",
+    "节奏",
+    "文笔"
+  ],
+  "activation": {
+    "slashCommands": [
+      "webnovel-craft-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "改对话、演情绪、加人味、量化 AI 味与标节奏。",
+    "category": {
+      "domain": "写作",
+      "stage": "打磨",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "番茄",
+        "起点",
+        "晋江",
+        "七猫"
+      ],
+      "artifact": "改写",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "对话",
+      "情绪",
+      "去AI味",
+      "节奏",
+      "文笔"
+    ],
+    "useCases": [
+      {
+        "title": "对话生硬",
+        "input": "这段对话像念稿，帮我改得口语化、有潜台词",
+        "output": "符合人设声音的台词与原句对照"
+      },
+      {
+        "title": "情绪太直白",
+        "input": "把「他很愤怒」改成读者能感觉到的描写",
+        "output": "用神态、动作、生理反应演出来的情绪"
+      },
+      {
+        "title": "AI 味评分",
+        "input": "给这章打个 AI 味分，指出问题在第几句",
+        "output": "0–10 指数、八项指标与扣分定位清单"
+      }
+    ],
+    "notFor": [
+      "从零开新书或做大纲",
+      "审稿诊断与连贯性检查",
+      "替代平台审核"
+    ],
+    "author": {
+      "name": "tance-mang",
+      "url": "https://github.com/tance-mang"
+    },
+    "source": {
+      "repo": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "path": "skills/dialogue,emotion,human,aidetect,annotate"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "webnovel.craft",
+    "bundle": "webnovel-craft",
+    "related": [
+      "webnovel-polish-pack",
+      "webnovel-ideation-pack",
+      "humanizer-zh"
+    ]
+  }
+}

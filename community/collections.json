@@ -13,9 +13,10 @@
   {
     "id": "webnovel-retention",
     "title": "我在写正文，想提升追读",
-    "description": "审稿找掉读点，去 AI 味，再用六维评分确认改稿方向。",
+    "description": "审稿找掉读点，改对话与情绪，去 AI 味，再用六维评分确认改稿方向。",
     "skills": [
       "webnovel-polish-pack",
+      "webnovel-craft-pack",
       "novel-evaluator-pro",
       "humanizer-zh"
     ],
