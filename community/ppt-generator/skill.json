@@ -1,6 +1,6 @@
 {
   "id": "ppt-generator",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "displayName": "高质量 PPT",
   "summary": "把文档、图片或想法生成单文件 HTML 演示文稿。",
   "description": "当用户说「生成PPT/做演示文稿/把材料讲成一页页/要一个单文件deck」时用它，也在要把文档、图片、链接或一段需求做成可直接打开的演示稿时进。产出单文件 HTML 演示文稿。",
@@ -24,5 +24,65 @@
     "writeProjectFiles": true,
     "network": true,
     "shell": false
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "把文档、图片或想法变成单文件 HTML 演示。",
+    "category": {
+      "domain": "办公",
+      "stage": "包装",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "生成",
+      "type": "单卡"
+    },
+    "tags": [
+      "PPT",
+      "演示文稿",
+      "HTML 演示",
+      "版式"
+    ],
+    "useCases": [
+      {
+        "title": "文档转演示",
+        "input": "把这份 8 页文档讲成 12 页 deck",
+        "output": "可直接打开的单文件 HTML 演示"
+      },
+      {
+        "title": "图片做成演示",
+        "input": "把 20 张产品图排成发布会 deck",
+        "output": "带页序与版式的 HTML 幻灯片"
+      },
+      {
+        "title": "需求转大纲",
+        "input": "给新功能做 10 页介绍",
+        "output": "页序、每页要点与视觉建议"
+      }
+    ],
+    "notFor": [
+      "修改已有 PPTX 母版",
+      "替代真人演讲",
+      "生成视频"
+    ],
+    "author": {
+      "name": "TRAE"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": true,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "office.ppt.generate",
+    "related": [
+      "jingmei-ppt"
+    ]
   }
 }

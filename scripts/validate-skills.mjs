@@ -23,7 +23,12 @@ async function main() {
     fail("No skills found under skills/");
   }
 
-  for (const { manifest } of await communitySkills(root)) console.log(`ok community/${manifest.id}@${manifest.version}`);
+  for (const { manifest, checks } of await communitySkills(root)) {
+    if (checks.failures.length) {
+      fail(`community/${manifest.id} A 层检查未通过：${checks.failures.map(item => `${item.name}（${item.detail}）`).join('；')}`);
+    }
+    console.log(`ok community/${manifest.id}@${manifest.version} · A ${checks.passed}/${checks.total}`);
+  }
   const seen = new Set();
   for (const directory of directories) {
     const manifest = await validateSkill(directory);

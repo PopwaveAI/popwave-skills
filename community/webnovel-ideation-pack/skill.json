@@ -1,6 +1,6 @@
 {
   "id": "webnovel-ideation-pack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "网文构思包",
   "summary": "从灵感到开篇：选题、大纲、人物与钩子。",
   "description": "当用户要开新书、找选题、搭大纲、做人物设定、写开篇正文或设计钩子时使用。包含选题、大纲、人物、开篇、钩子五个 workflow，一次只进一个。",
@@ -30,5 +30,88 @@
   "loadPolicy": {
     "includeReferences": "on-demand",
     "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "开新书前，产出选题、大纲、人物与开篇钩子。",
+    "category": {
+      "domain": "写作",
+      "stage": "选题",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "番茄",
+        "起点",
+        "晋江",
+        "七猫"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "选题",
+      "大纲",
+      "人物设定",
+      "开篇",
+      "钩子"
+    ],
+    "useCases": [
+      {
+        "title": "开新书选题",
+        "input": "番茄男频都市异能，主角能力有代价",
+        "output": "3 个差异化选题、一句话卖点与前 10 章钩子"
+      },
+      {
+        "title": "搭三层大纲",
+        "input": "已选都市异能选题，目标是 100 万字",
+        "output": "总纲、第一卷卷纲与前 5 章细纲"
+      },
+      {
+        "title": "做人物关系",
+        "input": "主角陈默、对手赵启明，想写师徒反目",
+        "output": "人设卡、关系网与成长弧线"
+      },
+      {
+        "title": "写开篇正文",
+        "input": "按细纲写第一章 3000 字",
+        "output": "第一章正文与章末钩"
+      },
+      {
+        "title": "补章末钩子",
+        "input": "这一章结尾太平，追读会掉",
+        "output": "5 个钩子方案与钩点解析"
+      }
+    ],
+    "notFor": [
+      "审稿追读诊断",
+      "去 AI 味",
+      "错别字校对"
+    ],
+    "author": {
+      "name": "tance-mang",
+      "url": "https://github.com/tance-mang"
+    },
+    "source": {
+      "repo": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "path": "skills/idea,outline,character,expand,hook"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "webnovel.ideation",
+    "bundle": "webnovel-starter",
+    "related": [
+      "webnovel-polish-pack",
+      "whiteboard-design"
+    ]
   }
 }

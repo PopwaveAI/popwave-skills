@@ -1,6 +1,6 @@
 {
   "id": "webnovel-polish-pack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "网文打磨包",
   "summary": "审稿、去 AI 味、连贯性与错别字检查。",
   "description": "当用户要审稿、诊断追读、去 AI 味、查设定或时间线矛盾、投稿前校对敏感词时使用。包含审稿、去 AI 味、连贯性、校对四个 workflow，一次只进一个。",
@@ -30,5 +30,83 @@
   "loadPolicy": {
     "includeReferences": "on-demand",
     "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "审稿、去 AI 味、查连贯性与投稿前校对。",
+    "category": {
+      "domain": "写作",
+      "stage": "审稿",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "番茄",
+        "起点",
+        "晋江",
+        "七猫"
+      ],
+      "artifact": "改写",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "审稿",
+      "去AI味",
+      "连贯性",
+      "校对",
+      "敏感词"
+    ],
+    "useCases": [
+      {
+        "title": "审稿诊断",
+        "input": "前三章追读掉得厉害，想知道为什么",
+        "output": "六维诊断、证据与修改优先级"
+      },
+      {
+        "title": "去 AI 味",
+        "input": "这段太像 AI 写的，保留剧情改自然",
+        "output": "逐句原句→改后，人设与数字不变"
+      },
+      {
+        "title": "查连贯性",
+        "input": "查前 20 章有没有吃书、OOC、时间线冲突",
+        "output": "八项核对、证据与最小改法"
+      },
+      {
+        "title": "投稿前校对",
+        "input": "投稿前查错别字和敏感词",
+        "output": "原词→建议词与风险等级"
+      }
+    ],
+    "notFor": [
+      "从零开新书",
+      "直接续写正文",
+      "替代平台审核"
+    ],
+    "author": {
+      "name": "tance-mang",
+      "url": "https://github.com/tance-mang"
+    },
+    "source": {
+      "repo": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "path": "skills/review,deslop,continuity,proofread"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "webnovel.polish",
+    "bundle": "webnovel-polish",
+    "related": [
+      "humanizer-zh",
+      "novel-evaluator-pro"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "humanizer-zh",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "中文去 AI 味",
   "summary": "把模板化中文改得自然，保留原意和事实。",
   "description": "当用户要润色已有中文文本、去掉空话套话和模板化表达、让语气更自然时使用。只处理已有文本，不判断作者身份，也不保证通过 AI 检测器。",
@@ -28,5 +28,69 @@
   "loadPolicy": {
     "includeReferences": "on-demand",
     "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "把模板化中文改自然，保留原意与事实。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "中文写作",
+      "去AI味",
+      "润色",
+      "编辑"
+    ],
+    "useCases": [
+      {
+        "title": "改公文腔",
+        "input": "「为后续业务发展奠定坚实基础」这类套话",
+        "output": "保留事实，改成自然表达"
+      },
+      {
+        "title": "去模板句",
+        "input": "一段带「不仅…而且…」模板的产品介绍",
+        "output": "逐句改后，事实与数字不变"
+      },
+      {
+        "title": "保留语气",
+        "input": "一段口语化但啰嗦的稿子",
+        "output": "更紧的自然表达，保留原有语气"
+      }
+    ],
+    "notFor": [
+      "从零写新内容",
+      "判断文本是否 AI 生成",
+      "洗稿或降重"
+    ],
+    "author": {
+      "name": "op7418",
+      "url": "https://github.com/op7418"
+    },
+    "source": {
+      "repo": "https://github.com/op7418/Humanizer-zh"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "writing.humanize",
+    "bundle": "webnovel-polish",
+    "related": [
+      "webnovel-polish-pack"
+    ]
   }
 }

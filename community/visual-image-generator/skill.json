@@ -1,6 +1,6 @@
 {
   "id": "visual-image-generator",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "displayName": "视觉图像生成",
   "summary": "按场景生成海报、封面与信息图等视觉成品。",
   "description": "当用户说「生成一张图/做海报/做封面/做信息图」时用它，也在交付物本身就是一张图时进。覆盖海报、广告KV、电商主图、平台封面、小说封面、视频封面、品牌VI单页与知识信息图。",
@@ -24,5 +24,63 @@
     "writeProjectFiles": true,
     "network": true,
     "shell": false
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "按场景生成海报、封面与信息图等视觉成品。",
+    "category": {
+      "domain": "设计",
+      "stage": "包装",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "生成",
+      "type": "单卡"
+    },
+    "tags": [
+      "视觉",
+      "生图",
+      "海报",
+      "封面",
+      "信息图"
+    ],
+    "useCases": [
+      {
+        "title": "活动海报",
+        "input": "周末读书会，暖色、中文主标题",
+        "output": "一张活动海报图片"
+      },
+      {
+        "title": "平台封面",
+        "input": "小红书封面，标题「7 天拆完一本书」",
+        "output": "封面图与可读的标题排版"
+      },
+      {
+        "title": "知识信息图",
+        "input": "把 5 步流程做成一张信息图",
+        "output": "结构清晰的信息图"
+      }
+    ],
+    "notFor": [
+      "精修真人照片",
+      "生成视频",
+      "替代品牌 VI 全案"
+    ],
+    "author": {
+      "name": "TRAE"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": true,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "design.image.generate"
   }
 }

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "webnovel-starter",
+    "title": "我要开新书",
+    "description": "从选题、大纲到人物关系，先把开书方案定下来，再进正文。",
+    "skills": [
+      "webnovel-ideation-pack",
+      "whiteboard-design",
+      "plan-mode"
+    ],
+    "featured": 10
+  },
+  {
+    "id": "webnovel-retention",
+    "title": "我在写正文，想提升追读",
+    "description": "审稿找掉读点，去 AI 味，再用六维评分确认改稿方向。",
+    "skills": [
+      "webnovel-polish-pack",
+      "novel-evaluator-pro",
+      "humanizer-zh"
+    ],
+    "featured": 20
+  },
+  {
+    "id": "webnovel-submission",
+    "title": "我写完要投稿",
+    "description": "投稿前做连贯性与校对，把表达改自然，再补一张能用的封面。",
+    "skills": [
+      "webnovel-polish-pack",
+      "humanizer-zh",
+      "visual-image-generator"
+    ],
+    "featured": 30
+  }
+]

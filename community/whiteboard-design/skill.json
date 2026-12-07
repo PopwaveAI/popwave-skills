@@ -1,6 +1,6 @@
 {
   "id": "whiteboard-design",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "displayName": "画板",
   "summary": "生成可编辑的白板图、流程图与架构图。",
   "description": "当用户说「画关系图/架构图/流程图/思维导图」时用它，也在要把一堆关系摆清楚时进。产出可编辑的自包含白板 HTML，并保留可继续编辑的源文件。",
@@ -24,5 +24,68 @@
     "writeProjectFiles": true,
     "network": true,
     "shell": true
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "生成可编辑的白板图、流程图与架构图。",
+    "category": {
+      "domain": "设计",
+      "stage": "包装",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "生成",
+      "type": "单卡"
+    },
+    "tags": [
+      "画板",
+      "关系图",
+      "架构图",
+      "流程图",
+      "excalidraw"
+    ],
+    "useCases": [
+      {
+        "title": "人物关系图",
+        "input": "把 12 个角色和三条恩怨线画出来",
+        "output": "可编辑白板 HTML 与源文件"
+      },
+      {
+        "title": "系统架构图",
+        "input": "画技能市场的前后端链路",
+        "output": "分层架构图"
+      },
+      {
+        "title": "业务流程图",
+        "input": "把投稿流程画成泳道图",
+        "output": "可继续编辑的泳道流程图"
+      }
+    ],
+    "notFor": [
+      "生成位图插画",
+      "替代 Figma 做精细 UI",
+      "生成演示文稿"
+    ],
+    "author": {
+      "name": "TRAE"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": true,
+      "shell": true,
+      "dependencies": [
+        "Node.js"
+      ]
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "design.whiteboard",
+    "related": [
+      "webnovel-ideation-pack"
+    ]
   }
 }

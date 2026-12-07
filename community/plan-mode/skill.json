@@ -1,6 +1,6 @@
 {
   "id": "plan-mode",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "规划模式",
   "summary": "大改动前先摸现状、写施工方案，等确认再动手。",
   "description": "大改动前先摸现状、写一份施工方案、等确认再动手、做完汇报。当用户说先出个方案、别急着改、这个改动挺大、确认后再动、按方案来时使用。不写需求文档、不排任务队列、不做独立评审，也不产内容成品。",
@@ -23,5 +23,62 @@
     "writeProjectFiles": true,
     "network": false,
     "shell": false
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "大改动前先摸现状、出方案，确认后再动手。",
+    "category": {
+      "domain": "开发",
+      "stage": "规划",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "单卡"
+    },
+    "tags": [
+      "规划",
+      "方案",
+      "改动流程",
+      "确认制"
+    ],
+    "useCases": [
+      {
+        "title": "大改动前出方案",
+        "input": "要重构技能市场，先别动代码",
+        "output": "现状、方案、风险与验收清单"
+      },
+      {
+        "title": "确认后执行",
+        "input": "按方案开始，每步汇报",
+        "output": "按步骤施工并汇报结果"
+      },
+      {
+        "title": "控制改动范围",
+        "input": "这个需求只改桌面端",
+        "output": "范围边界与不做清单"
+      }
+    ],
+    "notFor": [
+      "写正式 PRD",
+      "独立代码评审",
+      "直接产出内容成品"
+    ],
+    "author": {
+      "name": "Popwave"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "dev.plan"
   }
 }

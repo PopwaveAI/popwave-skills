@@ -1,6 +1,6 @@
 {
   "id": "browser-skill",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "displayName": "浏览器操控（BrowserSkill）",
   "summary": "驱动已登录浏览器打开网页、填表点击并截图。",
   "description": "当用户要操作自己已登录的网站、或要整页长截图时用它，也在要把某个网页流程走完并抓下数据时进。驱动本机已登录的浏览器打开页面、填表点击、抓取数据并截图。",
@@ -23,5 +23,65 @@
     "writeProjectFiles": true,
     "network": true,
     "shell": true
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "让已登录浏览器按步骤完成网页操作并留下截图。",
+    "category": {
+      "domain": "开发",
+      "stage": "运营",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "自动化",
+      "type": "脚本型"
+    },
+    "tags": [
+      "浏览器",
+      "自动化",
+      "网页操作",
+      "长截图"
+    ],
+    "useCases": [
+      {
+        "title": "操作已登录站点",
+        "input": "在已登录的后台批量导出订单",
+        "output": "完成点击、填表并抓下数据"
+      },
+      {
+        "title": "整页长截图",
+        "input": "把这个商品详情页截成长图",
+        "output": "一张完整长截图文件"
+      },
+      {
+        "title": "重复网页流程",
+        "input": "每天把运营报表下载到项目里",
+        "output": "可重复执行的浏览器流程与产出文件"
+      }
+    ],
+    "notFor": [
+      "绕过登录或验证码",
+      "抓取未授权数据",
+      "替代稳定的 API 集成"
+    ],
+    "author": {
+      "name": "Popwave"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": true,
+      "shell": true,
+      "dependencies": [
+        "本机浏览器"
+      ]
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "dev.browser",
+    "related": []
   }
 }

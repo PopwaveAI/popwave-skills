@@ -1,6 +1,6 @@
 {
   "id": "jingmei-ppt",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "displayName": "精美 PPT",
   "summary": "为 PPT 选审美方向与视觉系统，给出可复用版式规范。",
   "description": "当用户说「做PPT/改PPT/选风格」时用它，也在要定一套可复用的演示视觉规范时进。先定审美方向与风格配方，再管层级、信息密度、字体、间距、构图与一致性。",
@@ -24,5 +24,66 @@
     "writeProjectFiles": true,
     "network": false,
     "shell": true
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "为 PPT 定审美方向与可复用版式规范。",
+    "category": {
+      "domain": "设计",
+      "stage": "包装",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "模板",
+      "type": "单卡"
+    },
+    "tags": [
+      "PPT",
+      "演示文稿",
+      "视觉设计",
+      "设计系统"
+    ],
+    "useCases": [
+      {
+        "title": "定演示视觉方向",
+        "input": "30 页季度经营汇报，正式但不沉闷",
+        "output": "审美方向、风格配方与版式规范"
+      },
+      {
+        "title": "改现有 PPT",
+        "input": "这份 PPT 层级乱、每页字太满",
+        "output": "层级、密度、字体、间距的调整方案"
+      },
+      {
+        "title": "做团队模板",
+        "input": "给团队做一套可复用的汇报模板",
+        "output": "母版规则与页面类型清单"
+      }
+    ],
+    "notFor": [
+      "直接生成完整 PPTX 文件",
+      "替用户写汇报正文"
+    ],
+    "author": {
+      "name": "精美 PPT"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": false,
+      "shell": true,
+      "dependencies": [
+        "Node.js"
+      ]
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "office.ppt.design",
+    "related": [
+      "ppt-generator"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "novel-evaluator-pro",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "displayName": "小说评分专家（Pro）",
   "summary": "按六维度给一部小说打分并输出结构化简评。",
   "description": "当用户说「给这本小说打分/评估质量/要专业反馈」时用它，也在要拿六维度量化一部小说时进。产出六维度评分与结构化简评。",
@@ -15,5 +15,64 @@
       "novel-evaluator-pro"
     ],
     "default": false
+  },
+  "license": "内部授权",
+  "market": {
+    "outcome": "按六维度给小说打分并给出可执行简评。",
+    "category": {
+      "domain": "写作",
+      "stage": "审稿",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "评分",
+      "type": "单卡"
+    },
+    "tags": [
+      "小说",
+      "作品评分",
+      "审稿"
+    ],
+    "useCases": [
+      {
+        "title": "投稿前评估",
+        "input": "一部 80 万字完本小说",
+        "output": "六维度评分与结构化简评"
+      },
+      {
+        "title": "对比两个版本",
+        "input": "旧版和新版前三章",
+        "output": "分维度对比与取舍建议"
+      },
+      {
+        "title": "定改稿顺序",
+        "input": "评分 62 分，想知道先改哪里",
+        "output": "短板排序与可执行改法"
+      }
+    ],
+    "notFor": [
+      "逐章细修",
+      "去 AI 味",
+      "替代人工终审"
+    ],
+    "author": {
+      "name": "WorkBuddy"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-07",
+    "capabilityKey": "writing.evaluate",
+    "related": [
+      "webnovel-polish-pack"
+    ]
   }
 }

@@ -1,9 +1,9 @@
 import { buildCommunityRegistry } from "./community-registry.mjs";
 import { createHash } from "node:crypto";
-import { spawn } from "node:child_process";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { readSkillManifest, validateSkillManifest } from "./skill-manifest.mjs";
+import { writeZipFile } from "./zip.mjs";
 
 const root = process.cwd();
 const skillsRoot = path.join(root, "skills");
@@ -27,20 +27,7 @@ function compareVersions(left, right) {
 
 async function zipDirectory(sourceDir, outputPath) {
   await mkdir(path.dirname(outputPath), { recursive: true });
-  return new Promise((resolve, reject) => {
-    const child = spawn("zip", ["-qr", outputPath, "."], {
-      cwd: sourceDir,
-      stdio: "inherit"
-    });
-    child.on("error", reject);
-    child.on("close", (code) => {
-      if (code === 0) {
-        resolve();
-      } else {
-        reject(new Error(`zip exited with code ${code}`));
-      }
-    });
-  });
+  await writeZipFile({ sourceDir, destination: outputPath });
 }
 
 async function sha256File(filePath) {
