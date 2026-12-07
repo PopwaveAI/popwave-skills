@@ -1,0 +1,100 @@
+{
+  "id": "ai-copywriter",
+  "version": "0.1.0",
+  "displayName": "转化文案与去 AI 味",
+  "summary": "写能转化的文案，同时去掉 AI 腔。",
+  "description": "当用户要写标题、短描述、UI 微文案、CTA、邮件标题、LinkedIn 帖子或战略博客，或要把营销文案改得像人写时使用。",
+  "author": "mikiarlo3（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "文案",
+    "转化",
+    "去AI味",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "ai-copywriter"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出有钩子、像人写的转化文案。",
+    "category": {
+      "domain": "写作",
+      "stage": "文案",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "单卡"
+    },
+    "tags": [
+      "文案",
+      "转化",
+      "去AI味",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "落地页标题",
+        "input": "给这个开发者工具写 5 个标题",
+        "output": "按读者感受与概念解释写的标题候选"
+      },
+      {
+        "title": "UI 微文案",
+        "input": "改这几条按钮和错误提示",
+        "output": "清楚、有人味、可上线的微文案"
+      },
+      {
+        "title": "LinkedIn 帖子",
+        "input": "把这个产品更新写成一条 LinkedIn 帖子",
+        "output": "有开场钩子与具体细节的帖子"
+      }
+    ],
+    "notFor": [
+      "长篇小说",
+      "公文写作",
+      "学术论文"
+    ],
+    "author": {
+      "name": "mikiarlo3",
+      "url": "https://github.com/mikiarlo3"
+    },
+    "source": {
+      "repo": "https://github.com/mikiarlo3/ai-copywriter",
+      "commit": "08b53b1ad39887cd94cbaab61cac3b6aae2d8518",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.copy.ai-copywriter",
+    "bundle": "ai-copywriter",
+    "related": [
+      "marketing-copy-pack",
+      "human-pen"
+    ]
+  }
+}

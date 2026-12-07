@@ -1,0 +1,118 @@
+{
+  "id": "humanities-writing",
+  "version": "0.1.0",
+  "displayName": "人文写作伙伴",
+  "summary": "从研究问题到章节修改的人文学科写作。",
+  "description": "当用户要写或改历史、哲学、文学等人文学科论文，需要磨研究问题、搭论证、改章节、保留作者声音、回复审稿或做 AI 使用声明时使用。",
+  "author": "tizzy916（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "人文",
+    "学术",
+    "论文",
+    "论证",
+    "审稿回复",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "humanities-writing"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "references/modes-prewriting.md",
+    "references/mode-c-drafting.md",
+    "references/mode-d-adversarial.md",
+    "references/mode-e-bottleneck.md",
+    "references/mode-f-revision.md",
+    "references/modes-submission.md",
+    "references/revision-workflow.md",
+    "references/critique-review.md",
+    "references/ai-trace-checklist.md",
+    "references/deep-style.md",
+    "references/disciplines.md"
+  ],
+  "market": {
+    "outcome": "产出论证清楚、作者声音保留的人文文稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "人文",
+      "学术",
+      "论文",
+      "论证",
+      "审稿回复",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "磨研究问题",
+        "input": "帮我把这个历史题目收紧成可研究的问题",
+        "output": "问题陈述、范围与可行性判断"
+      },
+      {
+        "title": "改章节",
+        "input": "按论证强度给这一章排问题优先级",
+        "output": "定位到段的问题清单与改法"
+      },
+      {
+        "title": "回复审稿",
+        "input": "把这几条审稿意见整理成修改计划",
+        "output": "逐条回应、修改位置与证据"
+      }
+    ],
+    "notFor": [
+      "实验科学论文",
+      "营销文案",
+      "独立文献检索流水线"
+    ],
+    "author": {
+      "name": "tizzy916",
+      "url": "https://github.com/tizzy916"
+    },
+    "source": {
+      "repo": "https://github.com/tizzy916/humanities-writing-companion",
+      "commit": "e097ff629f6575af1b2ec129afa7b23f30d2a39c",
+      "path": "SKILL.md,references/,scripts/README.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.academic.humanities",
+    "bundle": "humanities-writing",
+    "related": [
+      "academic-writing-pack",
+      "academic-humanizer"
+    ]
+  }
+}

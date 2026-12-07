@@ -1,0 +1,102 @@
+{
+  "id": "academic-humanizer",
+  "version": "0.1.0",
+  "displayName": "学术去 AI 味",
+  "summary": "改学术稿的 AI 腔，保住证据与数字。",
+  "description": "当用户要改论文、学位论文、审稿回复或基金标书里的 AI 腔，要求保留学术语气、数字、结果与引用时使用。",
+  "author": "AIScientists-Dev（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "学术",
+    "去AI味",
+    "论文",
+    "标书",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "academic-humanizer"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "去掉 AI 腔，同时保留学术证据与作者声音。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "学术",
+      "去AI味",
+      "论文",
+      "标书",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "论文段落",
+        "input": "把这段引言改得不像 AI 写的，数字和引用不要动",
+        "output": "保留证据与引用的改写稿和改动说明"
+      },
+      {
+        "title": "基金标书",
+        "input": "把这份 NSF 项目摘要改得更清楚、更有作者声音",
+        "output": "保留可行性论证的标书改写稿"
+      },
+      {
+        "title": "审稿回复",
+        "input": "把这段 response 改得专业但不模板化",
+        "output": "逐段改写与语气说明"
+      }
+    ],
+    "notFor": [
+      "博客或营销文案",
+      "编造数据或引用",
+      "规避 AI 使用声明"
+    ],
+    "author": {
+      "name": "AIScientists-Dev",
+      "url": "https://github.com/AIScientists-Dev"
+    },
+    "source": {
+      "repo": "https://github.com/AIScientists-Dev/academic-humanizer",
+      "commit": "94b88b23703bed7df507acae7d6d5876209a0cdf",
+      "path": "SKILL.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.academic.humanizer",
+    "bundle": "academic-humanizer",
+    "related": [
+      "academic-writing-pack",
+      "human-pen"
+    ]
+  }
+}

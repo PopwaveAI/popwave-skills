@@ -1,0 +1,103 @@
+{
+  "id": "gongwen-draft",
+  "version": "0.1.0",
+  "displayName": "公文起草实务",
+  "summary": "按文种、行文方向与事实台账起草公文。",
+  "description": "当用户要起草、修改、审校或导出中文公文与政务材料，需要文种判断、政策依据核查、事实台账、语言润色和格式检查时使用。",
+  "author": "Rimagination（NO-LICENSE）",
+  "license": "NO-LICENSE",
+  "entry": "SKILL.md",
+  "tags": [
+    "公文",
+    "机关文稿",
+    "政策依据",
+    "核稿",
+    "格式"
+  ],
+  "activation": {
+    "slashCommands": [
+      "gongwen-draft"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出有依据、可核对的机关文稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "公文",
+      "机关文稿",
+      "政策依据",
+      "核稿",
+      "格式"
+    ],
+    "useCases": [
+      {
+        "title": "起草请示",
+        "input": "写一份申请专项经费的请示",
+        "output": "含政策依据、事实与落款的请示"
+      },
+      {
+        "title": "核稿润色",
+        "input": "把这版公文改得克制、准确、有机关味",
+        "output": "逐段修改与问题清单"
+      },
+      {
+        "title": "政策依据",
+        "input": "这篇材料引用的政策需要核对",
+        "output": "来源、条款与待核实项"
+      }
+    ],
+    "notFor": [
+      "小说创作",
+      "英文公文",
+      "替代单位保密审查"
+    ],
+    "author": {
+      "name": "Rimagination",
+      "url": "https://github.com/Rimagination"
+    },
+    "source": {
+      "repo": "https://github.com/Rimagination/gongwen-draft",
+      "commit": "559d28a7961f33fa0f6987d41bb436b0fc781d9c",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.official-document.draft",
+    "bundle": "gongwen-draft",
+    "related": [
+      "official-document",
+      "gongwen-gb",
+      "gongwen-dyz-legal"
+    ]
+  }
+}

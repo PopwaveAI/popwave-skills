@@ -21,6 +21,7 @@
       "webnovel-polish-pack",
       "webnovel-craft-pack",
       "webnovel-advanced-pack",
+      "sepia",
       "novel-evaluator-pro",
       "humanizer-zh"
     ],
@@ -48,6 +49,7 @@
       "gongwen-dyz-legal",
       "gongwen-dyz-scenario",
       "lieflat-gongwen",
+      "gongwen-draft",
       "humanizer-zh"
     ],
     "featured": 40
@@ -58,6 +60,9 @@
     "description": "按摘要、引言、方法、实验、讨论逐节写论文，再按作者风格改稿、补图表说明和回复审稿。",
     "skills": [
       "academic-writing-pack",
+      "academic-humanizer",
+      "anti-defensive-writing",
+      "humanities-writing",
       "humanizer-zh",
       "great-writer"
     ],
@@ -75,6 +80,8 @@
       "marketing-strategy-pack",
       "marketing-seo-pack",
       "marketing-audit-pack",
+      "ai-copywriter",
+      "avoid-ai-writing",
       "ecommerce-visual-copy"
     ],
     "featured": 60
@@ -113,7 +120,9 @@
       "tech-writing-cn",
       "tech-article-flow",
       "great-writer",
-      "human-pen"
+      "human-pen",
+      "sepia",
+      "avoid-ai-writing"
     ],
     "featured": 90
   }

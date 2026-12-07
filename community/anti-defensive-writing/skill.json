@@ -1,0 +1,102 @@
+{
+  "id": "anti-defensive-writing",
+  "version": "0.1.0",
+  "displayName": "论文反防御写作",
+  "summary": "别把论文写成实验日志和自我审查。",
+  "description": "当用户要写或改论文的摘要、引言、结论、实验组织或 rebuttal，要求围绕工作优势重构叙事、停止防御性写作时使用。",
+  "author": "Adkid-Zephyr（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "学术",
+    "论文",
+    "叙事",
+    "rebuttal",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "anti-defensive-writing"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "把论文改成围绕优势的学术发布叙事。",
+    "category": {
+      "domain": "写作",
+      "stage": "打磨",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "pack"
+    },
+    "tags": [
+      "学术",
+      "论文",
+      "叙事",
+      "rebuttal",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "重构引言",
+        "input": "这篇论文的引言像工作汇报，帮我重新组织",
+        "output": "围绕问题、缺口、解法与证据的引言"
+      },
+      {
+        "title": "压缩论文",
+        "input": "把这篇论文压到页数限制内，别削弱贡献",
+        "output": "删减水份后的完整论证"
+      },
+      {
+        "title": "回复审稿",
+        "input": "按这几条意见写 rebuttal，不要心虚",
+        "output": "逐条回应与叙事调整建议"
+      }
+    ],
+    "notFor": [
+      "实验数据分析",
+      "代写数据或结论",
+      "非学术文案"
+    ],
+    "author": {
+      "name": "Adkid-Zephyr",
+      "url": "https://github.com/Adkid-Zephyr"
+    },
+    "source": {
+      "repo": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill",
+      "commit": "e65bd9d8bf8ed8b9af809e5aff8237d76370876d",
+      "path": "skills/anti-defensive-writing,skills/anti-defensive-writing-en"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.academic.anti-defensive",
+    "bundle": "anti-defensive-writing",
+    "related": [
+      "academic-writing-pack",
+      "academic-humanizer"
+    ]
+  }
+}

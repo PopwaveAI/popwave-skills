@@ -748,6 +748,117 @@
       ],
       "notes": "与已上线的网文构思包、打磨包、文笔包按技能去重，本包只收剩余未覆盖技能。",
       "lastSync": "2026-12-08"
+    },
+    {
+      "id": "academic-humanizer",
+      "status": "applied",
+      "repo": "AIScientists-Dev/academic-humanizer",
+      "commit": "94b88b23703bed7df507acae7d6d5876209a0cdf",
+      "target": "academic-humanizer",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/academic-humanizer/LICENSE",
+      "paths": [
+        "SKILL.md"
+      ],
+      "notes": "上游 SKILL.md 标注 MIT，仓库 LICENSE 为自定义文本；按 GitHub API 记录 NOASSERTION，保留 LICENSE 原文。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "anti-defensive-writing",
+      "status": "applied",
+      "repo": "Adkid-Zephyr/anti-defensive-writing-Skill",
+      "commit": "e65bd9d8bf8ed8b9af809e5aff8237d76370876d",
+      "target": "anti-defensive-writing",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/anti-defensive/LICENSE",
+      "paths": [
+        "skills/anti-defensive-writing",
+        "skills/anti-defensive-writing-en"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "ai-copywriter",
+      "status": "applied",
+      "repo": "mikiarlo3/ai-copywriter",
+      "commit": "08b53b1ad39887cd94cbaab61cac3b6aae2d8518",
+      "target": "ai-copywriter",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/ai-copywriter/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "gongwen-draft",
+      "status": "applied",
+      "repo": "Rimagination/gongwen-draft",
+      "commit": "559d28a7961f33fa0f6987d41bb436b0fc781d9c",
+      "target": "gongwen-draft",
+      "version": "0.1.0",
+      "license": "NO-LICENSE",
+      "licenseFile": "",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "上游未声明许可证，按用户要求先上线并保留来源；收到授权反馈按 24 小时下架流程处理。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "humanities-writing",
+      "status": "applied",
+      "repo": "tizzy916/humanities-writing-companion",
+      "commit": "e097ff629f6575af1b2ec129afa7b23f30d2a39c",
+      "target": "humanities-writing",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "repos/humanities/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/",
+        "scripts/README.md"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留 LICENSE；未引入脚本，只保留脚本说明与提示词。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "sepia",
+      "status": "applied",
+      "repo": "Nanako0129/sepia",
+      "commit": "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+      "target": "sepia",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/sepia/LICENSE",
+      "paths": [
+        "skills/sepia/"
+      ],
+      "notes": "只保留提示词与参考，未引入脚本；研究目录与多语言 README 未引入。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "avoid-ai-writing",
+      "status": "applied",
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "commit": "76f901c5eb8be037b7c2701c81bd210c5bd33945",
+      "target": "avoid-ai-writing",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/avoid-ai/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/patterns.md"
+      ],
+      "notes": "上游含检测脚本与评测资料，本包只保留提示词与模式库；模式库 162KB，Web 端用 webInclude 只收 SKILL.md。",
+      "lastSync": "2026-12-08"
     }
   ]
 }

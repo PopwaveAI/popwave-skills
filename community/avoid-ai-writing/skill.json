@@ -1,0 +1,104 @@
+{
+  "id": "avoid-ai-writing",
+  "version": "0.1.0",
+  "displayName": "Avoid AI Writing",
+  "summary": "审计并改写 AI 写作痕迹，保留原意。",
+  "description": "当用户要审计或改写英文文本里的 AI 腔，覆盖邮件、博客、文档、营销与日常写作，要求保留原意与事实时使用。",
+  "author": "conorbronsdon（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "审计",
+    "改写",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "avoid-ai-writing"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md"
+  ],
+  "market": {
+    "outcome": "给出 AI 痕迹清单与逐句改写。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "审计",
+      "改写",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "审计 AI 痕迹",
+        "input": "指出这篇文章里哪些句子像 AI 写的",
+        "output": "带引用的 AI 痕迹清单与改法"
+      },
+      {
+        "title": "改写段落",
+        "input": "把这段改得像人写的，别加新事实",
+        "output": "保留信息的改写稿"
+      },
+      {
+        "title": "发布前检查",
+        "input": "按 AI 写作痕迹清单检查这篇稿",
+        "output": "问题清单与通过项"
+      }
+    ],
+    "notFor": [
+      "中文学术论文",
+      "从零写小说",
+      "规避 AI 检测"
+    ],
+    "author": {
+      "name": "conorbronsdon",
+      "url": "https://github.com/conorbronsdon"
+    },
+    "source": {
+      "repo": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "commit": "76f901c5eb8be037b7c2701c81bd210c5bd33945",
+      "path": "SKILL.md,references/patterns.md"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.avoid-ai",
+    "bundle": "avoid-ai-writing",
+    "related": [
+      "humanizer-en",
+      "ai-copywriter",
+      "sepia"
+    ]
+  }
+}

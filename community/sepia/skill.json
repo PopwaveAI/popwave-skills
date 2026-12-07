@@ -1,0 +1,119 @@
+{
+  "id": "sepia",
+  "version": "0.1.0",
+  "displayName": "Sepia 去 AI 味",
+  "summary": "小说与专业文本的去 AI 味与结构修复。",
+  "description": "当用户要给小说、故事、个人叙事，或 release notes、PR 回复、事故复盘、技术文章、新闻等专业文本去 AI 味，需要诊断、最小改写或重写时使用。",
+  "author": "Nanako0129（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "小说",
+    "专业写作",
+    "诊断",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "sepia"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "references/narrative-pass.md",
+    "references/discourse-pass.md",
+    "references/style-pass.md",
+    "references/professional-pass.md",
+    "references/rubric.md",
+    "references/model-fingerprints.md",
+    "references/languages/zh.md",
+    "references/domains/tech-articles.md",
+    "references/domains/release-notes.md",
+    "references/domains/dev-replies.md",
+    "references/domains/postmortems.md",
+    "references/domains/tickets.md",
+    "references/domains/journalism.md"
+  ],
+  "market": {
+    "outcome": "按文体路由做诊断、最小改写或重写。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "小说",
+      "专业写作",
+      "诊断",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "小说去 AI 味",
+        "input": "把这章小说改得不像 AI 写的，别改剧情",
+        "output": "结构层诊断与最小改写稿"
+      },
+      {
+        "title": "技术文章改稿",
+        "input": "把这篇 release note 改成真人写的",
+        "output": "按专业文体规则改写的稿子"
+      },
+      {
+        "title": "只做诊断",
+        "input": "指出这段文字里的 AI 痕迹，先别改",
+        "output": "带引用的缺陷清单"
+      }
+    ],
+    "notFor": [
+      "规避 AI 检测",
+      "中文学术论文",
+      "公文写作"
+    ],
+    "author": {
+      "name": "Nanako0129",
+      "url": "https://github.com/Nanako0129"
+    },
+    "source": {
+      "repo": "https://github.com/Nanako0129/sepia",
+      "commit": "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+      "path": "skills/sepia/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.sepia",
+    "bundle": "sepia",
+    "related": [
+      "human-pen",
+      "humanizer-en",
+      "humanizer-zh"
+    ]
+  }
+}
