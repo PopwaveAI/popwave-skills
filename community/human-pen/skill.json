@@ -1,0 +1,108 @@
+{
+  "id": "human-pen",
+  "version": "0.1.0",
+  "displayName": "零 AI 痕迹写作",
+  "summary": "把 AI 稿改成有立场的人话。",
+  "description": "当用户要把公众号、知乎、小红书、微博的 AI 稿改成有真人感、有立场、能过人工审查的文字，或要按平台检查 AI 高频词与结构时使用。",
+  "author": "ymstar（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "去AI味",
+    "人味",
+    "公众号",
+    "知乎",
+    "小红书",
+    "微博"
+  ],
+  "activation": {
+    "slashCommands": [
+      "human-pen"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按四层改写法把 AI 稿改成真人稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "去AI味",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "公众号",
+        "知乎",
+        "小红书",
+        "微博"
+      ],
+      "artifact": "改写",
+      "type": "单卡"
+    },
+    "tags": [
+      "去AI味",
+      "人味",
+      "公众号",
+      "知乎",
+      "小红书",
+      "微博"
+    ],
+    "useCases": [
+      {
+        "title": "公众号改稿",
+        "input": "把这篇 AI 稿改成有个人经历的公众号文章",
+        "output": "结构、例子、语气、删减四层改写稿"
+      },
+      {
+        "title": "词表替换",
+        "input": "把文中的 AI 高频词换成口语",
+        "output": "逐词替换表与改写稿"
+      },
+      {
+        "title": "平台检查",
+        "input": "按知乎的 AI 检测偏好检查这篇稿",
+        "output": "风险句、改法与发布建议"
+      }
+    ],
+    "notFor": [
+      "学术论文",
+      "公文写作",
+      "英文写作"
+    ],
+    "author": {
+      "name": "ymstar",
+      "url": "https://github.com/ymstar"
+    },
+    "source": {
+      "repo": "https://github.com/ymstar/human-pen.skill",
+      "commit": "d395a8c7286bca21373d926a289a361e8826f8ca",
+      "path": "skill.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.humanize.human-pen",
+    "bundle": "human-pen",
+    "related": [
+      "humanizer-zh",
+      "humanizer-en",
+      "mohen"
+    ]
+  }
+}

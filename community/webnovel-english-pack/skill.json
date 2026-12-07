@@ -1,0 +1,114 @@
+{
+  "id": "webnovel-english-pack",
+  "version": "0.1.0",
+  "displayName": "网文出海包",
+  "summary": "中文网文的英文改编与母语编辑。",
+  "description": "当用户要把中文小说改编成英文、做中英混合设定、翻译并本地化，或要对英文稿做母语编辑与类型风格校准时使用。",
+  "author": "tance-mang（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "网文",
+    "英文内容",
+    "翻译",
+    "改编",
+    "母语编辑",
+    "出海"
+  ],
+  "activation": {
+    "slashCommands": [
+      "webnovel-english-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/english/SKILL.md",
+    "workflows/globalize/SKILL.md",
+    "workflows/native-edit/SKILL.md",
+    "workflows/genre-style/SKILL.md",
+    "workflows/grok-write/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出英文正文、译稿或母语化编辑稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "出海",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "Webnovel",
+        "通用"
+      ],
+      "artifact": "正文",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "英文内容",
+      "翻译",
+      "改编",
+      "母语编辑",
+      "出海"
+    ],
+    "useCases": [
+      {
+        "title": "英文原创",
+        "input": "用中文告诉我创意，交付英文第一章",
+        "output": "英文正文与投稿材料"
+      },
+      {
+        "title": "出海改编",
+        "input": "把这篇中文小说改成英文背景",
+        "output": "保留因果与人设的英文改编稿"
+      },
+      {
+        "title": "母语编辑",
+        "input": "把这版英文稿改成母语读者读得顺的版本",
+        "output": "翻译腔、语域与节奏的逐段修改"
+      }
+    ],
+    "notFor": [
+      "中文正文写作",
+      "中文审稿",
+      "平台扫榜"
+    ],
+    "author": {
+      "name": "tance-mang",
+      "url": "https://github.com/tance-mang"
+    },
+    "source": {
+      "repo": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "path": "skills/english,globalize,native-edit,genre-style,grok-write"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "webnovel.english",
+    "bundle": "webnovel-english-pack",
+    "related": [
+      "humanizer-en",
+      "webnovel-craft-pack"
+    ]
+  }
+}

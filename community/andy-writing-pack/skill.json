@@ -1,0 +1,138 @@
+{
+  "id": "andy-writing-pack",
+  "version": "0.1.0",
+  "displayName": "多平台写作包",
+  "summary": "公众号、小红书、X、Threads 一稿多投。",
+  "description": "当用户要按平台写公众号长文、公众号商单、小红书、X/Threads 短帖、口播脚本、邮件、提案、白皮书，或要按卡兹克风格起稿并用 human-writing 二审时使用。",
+  "author": "AIPMAndy（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "多平台",
+    "公众号",
+    "小红书",
+    "X",
+    "Threads",
+    "口播",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "andy-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "skills/wechat.md",
+    "skills/xiaohongshu.md",
+    "skills/x-longform.md",
+    "skills/x-short.md",
+    "skills/threads.md",
+    "skills/video-script.md",
+    "skills/email.md",
+    "skills/proposal.md",
+    "skills/docs.md",
+    "skills/marketing.md",
+    "skills/seo-geo.md",
+    "skills/whitepaper.md",
+    "skills/editing.md",
+    "skills/general.md",
+    "skills/compliance.md",
+    "skills/strategy.md",
+    "references/quality.md",
+    "references/andy-voice.md",
+    "references/wechat-standard.md",
+    "vendor/khazix-writer/SKILL.md",
+    "vendor/khazix-writer/references/content_methodology.md",
+    "vendor/khazix-writer/references/quality-check.md",
+    "vendor/human-writing/SKILL.md",
+    "vendor/human-writing/references/reality.md",
+    "vendor/human-writing/references/revision.md"
+  ],
+  "market": {
+    "outcome": "按平台路由到对应写法，产出可交付稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "流程",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "公众号",
+        "小红书",
+        "X",
+        "Threads"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "多平台",
+      "公众号",
+      "小红书",
+      "X",
+      "Threads",
+      "口播",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "公众号长文",
+        "input": "按卡兹克风格写一篇公众号长文",
+        "output": "结构、节奏、事实核对与成稿"
+      },
+      {
+        "title": "小红书短帖",
+        "input": "把这个项目写成一篇小红书笔记",
+        "output": "标题、正文、标签与配图建议"
+      },
+      {
+        "title": "口播脚本",
+        "input": "把这篇稿改成 3 分钟口播脚本",
+        "output": "开场、分段、停顿与结尾"
+      }
+    ],
+    "notFor": [
+      "公文写作",
+      "学术论文",
+      "自动发布"
+    ],
+    "author": {
+      "name": "AIPMAndy",
+      "url": "https://github.com/AIPMAndy"
+    },
+    "source": {
+      "repo": "https://github.com/AIPMAndy/Andy-Writing-Skill",
+      "commit": "5a7b37d9b8c5abf8e6ad1816c29d228529496092",
+      "path": "SKILL.md,skills/,references/,vendor/,agent-skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.multiplatform.andy",
+    "bundle": "andy-writing-pack",
+    "related": [
+      "article-skill-wechat",
+      "human-pen",
+      "mohen"
+    ]
+  }
+}

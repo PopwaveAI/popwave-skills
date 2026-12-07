@@ -1,0 +1,104 @@
+{
+  "id": "academic-writing-pack",
+  "version": "0.1.0",
+  "displayName": "学术论文写作包",
+  "summary": "按章节写论文，按作者风格改稿。",
+  "description": "当用户要写或改论文的摘要、引言、方法、实验、结果、讨论、结论、相关工作，或要按作者风格与审稿意见调整论证、图表说明和回复信时使用。",
+  "author": "Master-cai / zLanqing（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "学术",
+    "论文",
+    "引言",
+    "方法",
+    "审稿回复",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "academic-writing-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出章节完整、论证可追溯的论文稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "学术",
+      "论文",
+      "引言",
+      "方法",
+      "审稿回复",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "写引言",
+        "input": "根据这三条贡献写论文引言",
+        "output": "背景、缺口、方法、贡献齐全的引言初稿"
+      },
+      {
+        "title": "改方法章节",
+        "input": "把这段方法改得更具体、可复现",
+        "output": "补全假设、变量与实现细节的方法节"
+      },
+      {
+        "title": "回复审稿",
+        "input": "按这几条审稿意见写 response",
+        "output": "逐条回应与修改位置说明"
+      }
+    ],
+    "notFor": [
+      "实验数据分析",
+      "参考文献格式批量整理",
+      "代写数据或结论"
+    ],
+    "author": {
+      "name": "Master-cai / zLanqing",
+      "url": "https://github.com/Master-cai/Research-Paper-Writing-Skills"
+    },
+    "source": {
+      "repo": "https://github.com/Master-cai/Research-Paper-Writing-Skills",
+      "commit": "77e7c2c1ba06f7d71844873147665437a03aac1b + 7ed6377f0efb6a38951b48ef03b19d996e454b1f",
+      "path": "research-paper-writing/,research-writing-skill/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.academic.paper",
+    "bundle": "academic-writing-pack",
+    "related": [
+      "research-paper-cn",
+      "tech-writing-cn"
+    ]
+  }
+}

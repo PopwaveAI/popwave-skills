@@ -1,0 +1,105 @@
+{
+  "id": "gongwen-gb",
+  "version": "0.1.0",
+  "displayName": "公文写作（国标规范）",
+  "summary": "按国标写公文、套模板、查格式。",
+  "description": "当用户要起草通知、请示、报告、函、纪要、总结等党政机关公文，或要按 GB/T 9704 检查格式、套用模板、核对质量清单时使用。",
+  "author": "KaguraNanaga（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "公文",
+    "国标",
+    "通知",
+    "请示",
+    "报告",
+    "格式检查"
+  ],
+  "activation": {
+    "slashCommands": [
+      "gongwen-gb"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按 GB/T 9704 产出可交付公文并自查格式。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "公文",
+      "国标",
+      "通知",
+      "请示",
+      "报告",
+      "格式检查"
+    ],
+    "useCases": [
+      {
+        "title": "起草通知",
+        "input": "写一份关于开展安全生产检查的通知",
+        "output": "含标题、主送、正文、落款的完整通知"
+      },
+      {
+        "title": "核对格式",
+        "input": "按 GB/T 9704 检查这份请示的版式",
+        "output": "逐项列出不符合项与改法"
+      },
+      {
+        "title": "套用模板",
+        "input": "给我一份会议纪要模板并填好骨架",
+        "output": "可直接填写的纪要模板"
+      }
+    ],
+    "notFor": [
+      "纯文学写作",
+      "公众号或小红书文案",
+      "替代单位保密审查"
+    ],
+    "author": {
+      "name": "KaguraNanaga",
+      "url": "https://github.com/KaguraNanaga"
+    },
+    "source": {
+      "repo": "https://github.com/KaguraNanaga/official-document-writing-skill",
+      "commit": "e76a6f585bf392f81cb65926db58811ae53e144d",
+      "path": "SKILL.md,references/,checklists/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.official-document.gb",
+    "bundle": "gongwen-gb",
+    "related": [
+      "official-document",
+      "gongwen-dyz-legal",
+      "gongwen-lieflat"
+    ]
+  }
+}

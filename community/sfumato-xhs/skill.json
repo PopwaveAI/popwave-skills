@@ -1,0 +1,102 @@
+{
+  "id": "sfumato-xhs",
+  "version": "0.1.0",
+  "displayName": "小红书知识图解",
+  "summary": "把长文或链接变成知识图解。",
+  "description": "当用户要把文章、链接、文件、截图或混合素材做成 AI 小白能看懂的小红书知识卡，需要选题、事实核验、逐页脚本、配图与发布文案时使用。",
+  "author": "sunshine-lang（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "小红书",
+    "知识图解",
+    "图文",
+    "调研",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "sfumato-xhs"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出有来源、逐页可画的知识图解。",
+    "category": {
+      "domain": "写作",
+      "stage": "图文",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "小红书"
+      ],
+      "artifact": "图文",
+      "type": "单卡"
+    },
+    "tags": [
+      "小红书",
+      "知识图解",
+      "图文",
+      "调研",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "长文转图文",
+        "input": "把这篇 AI 文章做成 6 页知识图解",
+        "output": "逐页脚本、配图说明、来源与标题"
+      },
+      {
+        "title": "概念解释",
+        "input": "把 RAG 讲给完全不懂的人",
+        "output": "从熟悉场景切入的图解脚本"
+      },
+      {
+        "title": "发布文案",
+        "input": "给这组图写 200 字以内正文和标签",
+        "output": "标题、正文、话题与质检结果"
+      }
+    ],
+    "notFor": [
+      "纯文字笔记",
+      "自动发布",
+      "美妆穿搭"
+    ],
+    "author": {
+      "name": "sunshine-lang",
+      "url": "https://github.com/sunshine-lang"
+    },
+    "source": {
+      "repo": "https://github.com/sunshine-lang/sfumatoAI-writing-skill",
+      "commit": "d406b6f378221939e229942921dde205751678bc",
+      "path": "skills/sfumatoai-writing-skill/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.xhs.knowledge-carousel",
+    "bundle": "sfumato-xhs",
+    "related": [
+      "xhs-collage-notes",
+      "xhs-ai-tools"
+    ]
+  }
+}

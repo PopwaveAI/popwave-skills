@@ -1,0 +1,104 @@
+{
+  "id": "ecommerce-visual-copy",
+  "version": "0.1.0",
+  "displayName": "电商视觉文案",
+  "summary": "给商品图配能卖货的中文文案。",
+  "description": "当用户要写淘宝、天猫、京东、抖音电商的主图、详情页、卖点、活动文案，或要按平台规则检查文案合规与输出契约时使用。",
+  "author": "feichanggege（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "电商",
+    "文案",
+    "主图",
+    "详情页",
+    "卖点"
+  ],
+  "activation": {
+    "slashCommands": [
+      "ecommerce-visual-copy"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出可贴到商品页的文案与合规检查。",
+    "category": {
+      "domain": "写作",
+      "stage": "文案",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "淘宝",
+        "天猫",
+        "京东",
+        "抖音"
+      ],
+      "artifact": "文案",
+      "type": "单卡"
+    },
+    "tags": [
+      "电商",
+      "文案",
+      "主图",
+      "详情页",
+      "卖点"
+    ],
+    "useCases": [
+      {
+        "title": "主图卖点",
+        "input": "给这款保温杯写 5 条主图卖点",
+        "output": "短、具体、可放主图的中文卖点"
+      },
+      {
+        "title": "详情页结构",
+        "input": "按这个商品写详情页文案骨架",
+        "output": "按痛点到证明的详情页文案"
+      },
+      {
+        "title": "合规检查",
+        "input": "检查这版文案有没有绝对化用语",
+        "output": "问题词与替换建议"
+      }
+    ],
+    "notFor": [
+      "品牌战略全案",
+      "小红书笔记",
+      "图片生成"
+    ],
+    "author": {
+      "name": "feichanggege",
+      "url": "https://github.com/feichanggege"
+    },
+    "source": {
+      "repo": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
+      "commit": "7fd4abaa5a280dddf414ccc1372d886bef702cba",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.ecommerce.visual-copy",
+    "bundle": "ecommerce-visual-copy",
+    "related": [
+      "marketing-copy-pack"
+    ]
+  }
+}

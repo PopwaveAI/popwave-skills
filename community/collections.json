@@ -2,9 +2,12 @@
   {
     "id": "webnovel-starter",
     "title": "我要开新书",
-    "description": "从选题、大纲到人物关系，先把开书方案定下来，再进正文。",
+    "description": "从选题、大纲到人物关系，先把开书方案定下来，再进正文；需要设定与上架时再补世界观、书名和封面。",
     "skills": [
       "webnovel-ideation-pack",
+      "webnovel-growth-pack",
+      "chinese-novelist",
+      "webnovel-launch-pack",
       "whiteboard-design",
       "plan-mode"
     ],
@@ -17,6 +20,7 @@
     "skills": [
       "webnovel-polish-pack",
       "webnovel-craft-pack",
+      "webnovel-advanced-pack",
       "novel-evaluator-pro",
       "humanizer-zh"
     ],
@@ -28,6 +32,7 @@
     "description": "投稿前做连贯性与校对，把表达改自然，再补一张能用的封面。",
     "skills": [
       "webnovel-polish-pack",
+      "webnovel-growth-pack",
       "humanizer-zh",
       "visual-image-generator"
     ],
@@ -36,11 +41,80 @@
   {
     "id": "official-writing",
     "title": "我要写公文/材料",
-    "description": "按公文类型起草通知、报告、请示与讲话稿，再用去 AI 味把表达改自然。",
+    "description": "按法定文种、单位场景与语料参数起草通知、报告、请示、讲话与党建材料，再用去 AI 味把表达改自然。",
     "skills": [
       "official-document",
+      "gongwen-gb",
+      "gongwen-dyz-legal",
+      "gongwen-dyz-scenario",
+      "lieflat-gongwen",
       "humanizer-zh"
     ],
     "featured": 40
+  },
+  {
+    "id": "academic-writing",
+    "title": "我要写论文",
+    "description": "按摘要、引言、方法、实验、讨论逐节写论文，再按作者风格改稿、补图表说明和回复审稿。",
+    "skills": [
+      "academic-writing-pack",
+      "humanizer-zh",
+      "great-writer"
+    ],
+    "featured": 50
+  },
+  {
+    "id": "marketing-copy",
+    "title": "我要写营销文案",
+    "description": "从价值主张、落地页、邮件到广告与 SEO，按营销环节取用；英文技能配中文卡面。",
+    "skills": [
+      "marketing-copy-pack",
+      "marketing-content-pack",
+      "marketing-email-pack",
+      "marketing-ads-pack",
+      "marketing-strategy-pack",
+      "marketing-seo-pack",
+      "marketing-audit-pack",
+      "ecommerce-visual-copy"
+    ],
+    "featured": 60
+  },
+  {
+    "id": "wechat-writing",
+    "title": "我要写公众号",
+    "description": "从选题、爆款结构、标题到去 AI 化和多平台改写，按公众号写作环节取用。",
+    "skills": [
+      "article-skill-wechat",
+      "wechat-mp-post",
+      "andy-writing-pack",
+      "mohen",
+      "human-pen"
+    ],
+    "featured": 70
+  },
+  {
+    "id": "xiaohongshu-writing",
+    "title": "我要写小红书",
+    "description": "写 AI 工具测评、知识图解与拼贴图文，再做去 AI 味与多平台适配。",
+    "skills": [
+      "xhs-ai-tools",
+      "xhs-collage-notes",
+      "sfumato-xhs",
+      "human-pen",
+      "mohen"
+    ],
+    "featured": 80
+  },
+  {
+    "id": "tech-writing",
+    "title": "我要写技术文章",
+    "description": "从素材调研、结构、初稿到审校，写技术博客、公众号长文与项目复盘。",
+    "skills": [
+      "tech-writing-cn",
+      "tech-article-flow",
+      "great-writer",
+      "human-pen"
+    ],
+    "featured": 90
   }
 ]

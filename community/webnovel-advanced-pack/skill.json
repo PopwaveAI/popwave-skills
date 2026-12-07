@@ -1,0 +1,120 @@
+{
+  "id": "webnovel-advanced-pack",
+  "version": "0.1.0",
+  "displayName": "网文进阶创作包",
+  "summary": "共写、短剧、同人与进阶题材。",
+  "description": "当用户要跟 AI 共写、写短剧剧本、同人文、亲密戏、温暖现实向，或要记录创作档案、用网络热梗、做 Word 草稿时使用。",
+  "author": "tance-mang（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "网文",
+    "共写",
+    "短剧",
+    "同人",
+    "亲密戏",
+    "创作档案"
+  ],
+  "activation": {
+    "slashCommands": [
+      "webnovel-advanced-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/coach/SKILL.md",
+    "workflows/cowrite/SKILL.md",
+    "workflows/draft/SKILL.md",
+    "workflows/fanfic/SKILL.md",
+    "workflows/intimacy/SKILL.md",
+    "workflows/warmth/SKILL.md",
+    "workflows/slang/SKILL.md",
+    "workflows/memory/SKILL.md",
+    "workflows/script/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出进阶场景稿、剧本或创作档案。",
+    "category": {
+      "domain": "写作",
+      "stage": "写作",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "番茄",
+        "起点",
+        "晋江",
+        "七猫"
+      ],
+      "artifact": "正文",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "共写",
+      "短剧",
+      "同人",
+      "亲密戏",
+      "创作档案"
+    ],
+    "useCases": [
+      {
+        "title": "共写",
+        "input": "我写一句你接一句，给我三个方向",
+        "output": "三个可选续写方向与推荐版"
+      },
+      {
+        "title": "短剧剧本",
+        "input": "把这个故事改成竖屏短剧第一集",
+        "output": "按剧本格式写的分集剧本"
+      },
+      {
+        "title": "同人",
+        "input": "写一篇这部动漫的同人，先查版权风险",
+        "output": "同人方案与合规提醒"
+      }
+    ],
+    "notFor": [
+      "开书选题",
+      "平台趋势调研",
+      "审稿诊断"
+    ],
+    "author": {
+      "name": "tance-mang",
+      "url": "https://github.com/tance-mang"
+    },
+    "source": {
+      "repo": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "path": "skills/coach,cowrite,draft,fanfic,intimacy,warmth,slang,memory,script"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "webnovel.advanced",
+    "bundle": "webnovel-advanced-pack",
+    "related": [
+      "webnovel-craft-pack",
+      "webnovel-polish-pack"
+    ]
+  }
+}

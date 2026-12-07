@@ -246,6 +246,508 @@
       },
       "notes": "中文公文单卡；上游 SKILL.md 自带完整方法与文种清单。",
       "lastSync": "2026-12-08"
+    },
+    {
+      "id": "gongwen-gb",
+      "status": "applied",
+      "repo": "KaguraNanaga/official-document-writing-skill",
+      "commit": "e76a6f585bf392f81cb65926db58811ae53e144d",
+      "target": "gongwen-gb",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/gongwen-kagura/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/",
+        "checklists/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "academic-writing-pack",
+      "status": "applied",
+      "repo": "Master-cai/Research-Paper-Writing-Skills + zLanqing/codex-claude-academic-skills",
+      "commit": "77e7c2c1ba06f7d71844873147665437a03aac1b + 7ed6377f0efb6a38951b48ef03b19d996e454b1f",
+      "target": "academic-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/research-paper/LICENSE",
+      "paths": [
+        "research-paper-writing/",
+        "research-writing-skill/"
+      ],
+      "notes": "合并两个 MIT 仓库：Master-cai 提供逐节写作方法，zLanqing 提供作者风格、论证动作与审稿回复参考；未引入科学计算脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "tech-writing-cn",
+      "status": "applied",
+      "repo": "Gracker/gracker-writing",
+      "commit": "9f80eaee06ed8c0ca9ad2b6aff077b3dfe36b836",
+      "target": "tech-writing-cn",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/gracker/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "tech-article-flow",
+      "status": "applied",
+      "repo": "guage1029/guage-write-flow",
+      "commit": "501ee83024caa4460807d291373c5fc9f2acdeb6",
+      "target": "tech-article-flow",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/guage/LICENSE",
+      "paths": [
+        "skill/SKILL.md",
+        "skill/references/"
+      ],
+      "notes": "上游部分调研与校验步骤依赖 Python 脚本；本包保留方法与参考，脚本步骤需由当前宿主自行完成。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "ecommerce-visual-copy",
+      "status": "applied",
+      "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+      "commit": "7fd4abaa5a280dddf414ccc1372d886bef702cba",
+      "target": "ecommerce-visual-copy",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/ecommerce-copy/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "xhs-collage-notes",
+      "status": "applied",
+      "repo": "kiki-lgtm-dot/light-retro-collage-xiaohongshu-skill",
+      "commit": "1a9ce95463eb97a9878294a7de38ae38d42624dc",
+      "target": "xhs-collage-notes",
+      "version": "0.1.0",
+      "license": "Apache-2.0",
+      "licenseFile": "api/kiki/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/"
+      ],
+      "notes": "上游含图片渲染脚本与大体积素材，本包只保留提示词与契约文件。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "xhs-ai-tools",
+      "status": "applied",
+      "repo": "mini20201314-crypto/xhs-ai-tools-writer",
+      "commit": "8f905b5b9ca627b46e255205a74f34c3b63ba3a4",
+      "target": "xhs-ai-tools",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/xhs-ai-tools/LICENSE",
+      "paths": [
+        "skills/xhs-ai-tools-writer/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "human-pen",
+      "status": "applied",
+      "repo": "ymstar/human-pen.skill",
+      "commit": "d395a8c7286bca21373d926a289a361e8826f8ca",
+      "target": "human-pen",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/human-pen/LICENSE",
+      "paths": [
+        "skill.md",
+        "references/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "sfumato-xhs",
+      "status": "applied",
+      "repo": "sunshine-lang/sfumatoAI-writing-skill",
+      "commit": "d406b6f378221939e229942921dde205751678bc",
+      "target": "sfumato-xhs",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/sfumato/LICENSE",
+      "paths": [
+        "skills/sfumatoai-writing-skill/"
+      ],
+      "notes": "上游带品牌人物素材，默认不加载；本包只保留提示词与契约文件。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "chinese-novelist",
+      "status": "applied",
+      "repo": "PenglongHuang/chinese-novelist-skill",
+      "commit": "15b6100ceb38b0cda3c0b8fc8934fa68da520cc7",
+      "target": "chinese-novelist",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/chinese-novelist/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "references/flows/",
+        "references/guides/"
+      ],
+      "notes": "上游含书房可视化脚本，本包只保留提示词与流程文档；脚本步骤可跳过。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "lieflat-gongwen",
+      "status": "applied",
+      "repo": "larashero3-dotcom/lieflat-gongwen",
+      "commit": "c17e885c557930a7d1b1e34c0dc1bada47af2dad",
+      "target": "lieflat-gongwen",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "api/lieflat/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "参数卡.md",
+        "标题技法库.md",
+        "句子对照库.md",
+        "公文语料/",
+        "党建语料/",
+        "参考/"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；收到授权反馈按 24 小时下架流程处理。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "webnovel-launch-pack",
+      "status": "applied",
+      "repo": "zenstory-ai/oh-story-claudecode",
+      "commit": "305561ae8650007a51c39936c8a0fcd731111504",
+      "target": "webnovel-launch-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/zenstory/LICENSE",
+      "paths": [
+        "skills/story-cover/",
+        "skills/story-publish/"
+      ],
+      "notes": "只引入封面与上架两个纯提示词技能；未引入写作、扫榜、审稿等依赖项目结构与脚本的技能。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "article-skill-wechat",
+      "status": "applied",
+      "repo": "TanShilongMario/ArticleSkill",
+      "commit": "9c1de25f62d859f365d24dc28dac276f386b2ec1",
+      "target": "article-skill-wechat",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "api/article-skill/LICENSE",
+      "paths": [
+        "skills/"
+      ],
+      "notes": "",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "mohen",
+      "status": "applied",
+      "repo": "cxzxx783/mohen",
+      "commit": "561f0b44f4a929db60cd34fb9f74e8527906da45",
+      "target": "mohen",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "api/mohen/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "lib/"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；收到授权反馈按 24 小时下架流程处理。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "great-writer",
+      "status": "applied",
+      "repo": "d-wwei/great-writer",
+      "commit": "266bfd6ec26e5dedd23cd4b569e034b50b58d463",
+      "target": "great-writer",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/great-writer/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "core/",
+        "modes/"
+      ],
+      "notes": "未引入 GitHub README 模式（27KB）与 bundled 合并文件，保留 8 种文体与 10 个核心模块。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "andy-writing-pack",
+      "status": "applied",
+      "repo": "AIPMAndy/Andy-Writing-Skill",
+      "commit": "5a7b37d9b8c5abf8e6ad1816c29d228529496092",
+      "target": "andy-writing-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/andy-writing/LICENSE",
+      "paths": [
+        "SKILL.md",
+        "skills/",
+        "references/",
+        "vendor/",
+        "agent-skills/"
+      ],
+      "notes": "未引入 forum-prose（23KB）与上游 README；保留公众号、商单与多平台场景及两份 vendor 写作引擎。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "gongwen-dyz-legal",
+      "status": "applied",
+      "repo": "duyunzhoudyz/dyz-gongwen-skills",
+      "commit": "635ea7215f192476ae871bb5bf90962d460c391e",
+      "target": "gongwen-dyz-legal",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "",
+      "paths": [
+        "dist/prompts-lite/"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；使用 dist/prompts-lite 纯提示词版本，未引入脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "gongwen-dyz-scenario",
+      "status": "applied",
+      "repo": "duyunzhoudyz/dyz-gongwen-skills",
+      "commit": "635ea7215f192476ae871bb5bf90962d460c391e",
+      "target": "gongwen-dyz-scenario",
+      "version": "0.1.0",
+      "license": "NOASSERTION",
+      "licenseFile": "",
+      "paths": [
+        "dist/prompts-lite/"
+      ],
+      "notes": "上游许可为 NOASSERTION，按用户要求先上线并保留来源；使用 dist/prompts-lite 纯提示词版本，未引入脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-copy-pack",
+      "status": "applied",
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "target": "marketing-copy-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/marketingskills/LICENSE",
+      "paths": [
+        "skills/copywriting",
+        "skills/copy-editing",
+        "skills/content-strategy",
+        "skills/marketing-psychology",
+        "skills/social",
+        "skills/launch"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。只引入 Markdown 参考，未引入脚本与大体积资产。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-ads-pack",
+      "status": "applied",
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "target": "marketing-ads-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/marketingskills/LICENSE",
+      "paths": [
+        "skills/ads",
+        "skills/ad-creative",
+        "skills/image",
+        "skills/video",
+        "skills/ab-testing"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。只引入 Markdown 参考，未引入脚本与大体积资产。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-email-pack",
+      "status": "applied",
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "target": "marketing-email-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/marketingskills/LICENSE",
+      "paths": [
+        "skills/emails",
+        "skills/cold-email",
+        "skills/sms",
+        "skills/popups",
+        "skills/lead-magnets",
+        "skills/churn-prevention"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。只引入 Markdown 参考，未引入脚本与大体积资产。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-strategy-pack",
+      "status": "applied",
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "target": "marketing-strategy-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/marketingskills/LICENSE",
+      "paths": [
+        "skills/marketing-plan",
+        "skills/customer-research",
+        "skills/pricing",
+        "skills/offers",
+        "skills/product-marketing",
+        "skills/competitor-profiling",
+        "skills/competitors",
+        "skills/public-relations"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。只引入 Markdown 参考，未引入脚本与大体积资产。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-seo-pack",
+      "status": "applied",
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "target": "marketing-seo-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/marketingskills/LICENSE",
+      "paths": [
+        "skills/ai-seo",
+        "skills/seo-audit",
+        "skills/link-building",
+        "skills/programmatic-seo",
+        "skills/schema",
+        "skills/site-architecture"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。只引入 Markdown 参考，未引入脚本与大体积资产。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-audit-pack",
+      "status": "applied",
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "commit": "e5aa0ea4c5f30d8bc08771e8ea932463e76d3356",
+      "target": "marketing-audit-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/ai-marketing/LICENSE",
+      "paths": [
+        "skills/market-audit",
+        "skills/market-funnel",
+        "skills/market-competitors",
+        "skills/market-landing",
+        "skills/market-brand",
+        "skills/market-seo"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。未引入安装脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "marketing-content-pack",
+      "status": "applied",
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "commit": "e5aa0ea4c5f30d8bc08771e8ea932463e76d3356",
+      "target": "marketing-content-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/ai-marketing/LICENSE",
+      "paths": [
+        "skills/market-copy",
+        "skills/market-emails",
+        "skills/market-social",
+        "skills/market-ads",
+        "skills/market-launch",
+        "skills/market-proposal",
+        "skills/market-report"
+      ],
+      "notes": "英文营销技能；卡面与详情为中文，正文保留英文。未引入安装脚本。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "webnovel-growth-pack",
+      "status": "applied",
+      "repo": "tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "target": "webnovel-growth-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/tance-mang/LICENSE",
+      "paths": [
+        "skills/start",
+        "spark",
+        "trends",
+        "world",
+        "goldfinger",
+        "name",
+        "title",
+        "shuangdian",
+        "deconstruct",
+        "submission"
+      ],
+      "notes": "与已上线的网文构思包、打磨包、文笔包按技能去重，本包只收剩余未覆盖技能。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "webnovel-advanced-pack",
+      "status": "applied",
+      "repo": "tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "target": "webnovel-advanced-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/tance-mang/LICENSE",
+      "paths": [
+        "skills/coach",
+        "cowrite",
+        "draft",
+        "fanfic",
+        "intimacy",
+        "warmth",
+        "slang",
+        "memory",
+        "script"
+      ],
+      "notes": "与已上线的网文构思包、打磨包、文笔包按技能去重，本包只收剩余未覆盖技能。",
+      "lastSync": "2026-12-08"
+    },
+    {
+      "id": "webnovel-english-pack",
+      "status": "applied",
+      "repo": "tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "target": "webnovel-english-pack",
+      "version": "0.1.0",
+      "license": "MIT",
+      "licenseFile": "repos/tance-mang/LICENSE",
+      "paths": [
+        "skills/english",
+        "globalize",
+        "native-edit",
+        "genre-style",
+        "grok-write"
+      ],
+      "notes": "与已上线的网文构思包、打磨包、文笔包按技能去重，本包只收剩余未覆盖技能。",
+      "lastSync": "2026-12-08"
     }
   ]
 }

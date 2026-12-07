@@ -1,0 +1,121 @@
+{
+  "id": "webnovel-growth-pack",
+  "version": "0.1.0",
+  "displayName": "网文开书成长包",
+  "summary": "开书、设定、拆书与投稿一站补齐。",
+  "description": "当用户要开新书、找灵感、看平台趋势、搭世界观、设计金手指、起角色名或书名、设计爽点、拆解爆款或准备投稿时使用。",
+  "author": "tance-mang（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "网文",
+    "开书",
+    "世界观",
+    "金手指",
+    "书名",
+    "拆书"
+  ],
+  "activation": {
+    "slashCommands": [
+      "webnovel-growth-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/start/SKILL.md",
+    "workflows/spark/SKILL.md",
+    "workflows/trends/SKILL.md",
+    "workflows/world/SKILL.md",
+    "workflows/goldfinger/SKILL.md",
+    "workflows/name/SKILL.md",
+    "workflows/title/SKILL.md",
+    "workflows/shuangdian/SKILL.md",
+    "workflows/deconstruct/SKILL.md",
+    "workflows/submission/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出开书方案、设定卡、书名与投稿体检。",
+    "category": {
+      "domain": "写作",
+      "stage": "构思",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "番茄",
+        "起点",
+        "晋江",
+        "七猫"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "开书",
+      "世界观",
+      "金手指",
+      "书名",
+      "拆书"
+    ],
+    "useCases": [
+      {
+        "title": "开新书",
+        "input": "我想写一本都市系统流，从哪开始",
+        "output": "四步入口、选题与开书方案"
+      },
+      {
+        "title": "世界观",
+        "input": "帮我把这个玄幻世界的规则搭起来",
+        "output": "世界规则、势力、地理与状态追踪"
+      },
+      {
+        "title": "拆书",
+        "input": "拆一下这本爆款的开篇和爽点",
+        "output": "可复用的结构模板与避抄提醒"
+      }
+    ],
+    "notFor": [
+      "正文润色",
+      "对话与情绪改写",
+      "审稿诊断"
+    ],
+    "author": {
+      "name": "tance-mang",
+      "url": "https://github.com/tance-mang"
+    },
+    "source": {
+      "repo": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "commit": "7e797ec9d4fcdd240db1039da8bea77beb86b5df",
+      "path": "skills/start,spark,trends,world,goldfinger,name,title,shuangdian,deconstruct,submission"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "webnovel.growth",
+    "bundle": "webnovel-growth-pack",
+    "related": [
+      "webnovel-ideation-pack",
+      "webnovel-launch-pack"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "webnovel-launch-pack",
+  "version": "0.1.0",
+  "displayName": "网文上架与封面包",
+  "summary": "备齐建书资料，再出一版封面提示词。",
+  "description": "当作品准备上架番茄等平台，要填书名、笔名、分类、标签、简介，或要生成小说封面提示词与封面方案时使用。",
+  "author": "zenstory-ai（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "网文",
+    "上架",
+    "封面",
+    "书名",
+    "简介",
+    "标签"
+  ],
+  "activation": {
+    "slashCommands": [
+      "webnovel-launch-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出平台建书资料与可用封面提示词。",
+    "category": {
+      "domain": "写作",
+      "stage": "上架",
+      "genres": [
+        "男频",
+        "女频"
+      ],
+      "platforms": [
+        "番茄",
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "网文",
+      "上架",
+      "封面",
+      "书名",
+      "简介",
+      "标签"
+    ],
+    "useCases": [
+      {
+        "title": "填建书资料",
+        "input": "按番茄长篇给我一套书名、简介和标签",
+        "output": "带确认状态的发布资料文件"
+      },
+      {
+        "title": "封面提示词",
+        "input": "给这本都市男频书出 3 版封面提示词",
+        "output": "含书名笔名的完整生图提示词"
+      },
+      {
+        "title": "平台核对",
+        "input": "检查这套资料是否符合番茄字段限制",
+        "output": "逐字段核对与待确认项"
+      }
+    ],
+    "notFor": [
+      "正文写作",
+      "审稿诊断",
+      "代替作者登录后台发布"
+    ],
+    "author": {
+      "name": "zenstory-ai",
+      "url": "https://github.com/zenstory-ai"
+    },
+    "source": {
+      "repo": "https://github.com/zenstory-ai/oh-story-claudecode",
+      "commit": "305561ae8650007a51c39936c8a0fcd731111504",
+      "path": "skills/story-cover/,skills/story-publish/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "webnovel.launch",
+    "bundle": "webnovel-launch-pack",
+    "related": [
+      "webnovel-ideation-pack",
+      "webnovel-polish-pack"
+    ]
+  }
+}

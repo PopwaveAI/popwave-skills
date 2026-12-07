@@ -1,0 +1,102 @@
+{
+  "id": "xhs-ai-tools",
+  "version": "0.1.0",
+  "displayName": "小红书 AI 工具测评",
+  "summary": "写 AI 工具测评与场景干货笔记。",
+  "description": "当用户要写 ChatGPT、Claude、Cursor、Midjourney、效率插件等 AI 工具的小红书测评、对比、教程、避坑或使用记录时使用。",
+  "author": "mini20201314-crypto（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "小红书",
+    "AI工具",
+    "测评",
+    "教程",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "xhs-ai-tools"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出可直接粘贴的标题、正文、标签与自检。",
+    "category": {
+      "domain": "写作",
+      "stage": "笔记",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "小红书"
+      ],
+      "artifact": "笔记",
+      "type": "单卡"
+    },
+    "tags": [
+      "小红书",
+      "AI工具",
+      "测评",
+      "教程",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "单工具测评",
+        "input": "写一篇 Cursor 一周使用记录",
+        "output": "标题、正文、标签与自检报告"
+      },
+      {
+        "title": "工具对比",
+        "input": "对比 Claude 和 ChatGPT 写代码",
+        "output": "对比结构、真实体验与结论"
+      },
+      {
+        "title": "教程笔记",
+        "input": "把这条 AI 工作流写成小红书教程",
+        "output": "步骤清楚、可照做的教程笔记"
+      }
+    ],
+    "notFor": [
+      "美妆穿搭母婴内容",
+      "账号登录代发",
+      "编造数据"
+    ],
+    "author": {
+      "name": "mini20201314-crypto",
+      "url": "https://github.com/mini20201314-crypto"
+    },
+    "source": {
+      "repo": "https://github.com/mini20201314-crypto/xhs-ai-tools-writer",
+      "commit": "8f905b5b9ca627b46e255205a74f34c3b63ba3a4",
+      "path": "skills/xhs-ai-tools-writer/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.xhs.ai-tools",
+    "bundle": "xhs-ai-tools",
+    "related": [
+      "xhs-collage-notes",
+      "sfumato-xhs"
+    ]
+  }
+}

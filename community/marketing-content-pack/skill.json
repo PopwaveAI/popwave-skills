@@ -1,0 +1,104 @@
+{
+  "id": "marketing-content-pack",
+  "version": "0.1.0",
+  "displayName": "营销内容包",
+  "summary": "写落地页、邮件、社媒与广告文案。",
+  "description": "当用户要写营销页面文案、邮件序列、社媒内容、广告、发布方案、客户提案或营销报告时使用。",
+  "author": "zubair-trabzada（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "营销",
+    "内容",
+    "文案",
+    "邮件",
+    "社媒",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "marketing-content-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出整套营销内容与交付文档。",
+    "category": {
+      "domain": "写作",
+      "stage": "内容",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "营销",
+      "内容",
+      "文案",
+      "邮件",
+      "社媒",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "落地页文案",
+        "input": "给这个产品写一版落地页",
+        "output": "标题、卖点、证据与 CTA"
+      },
+      {
+        "title": "邮件序列",
+        "input": "写一套新用户培育邮件",
+        "output": "每封主题、正文与发送时机"
+      },
+      {
+        "title": "客户提案",
+        "input": "给这个客户写一份营销提案",
+        "output": "目标、方案、报价与交付计划"
+      }
+    ],
+    "notFor": [
+      "营销审计",
+      "SEO 审计",
+      "中文公文"
+    ],
+    "author": {
+      "name": "zubair-trabzada",
+      "url": "https://github.com/zubair-trabzada"
+    },
+    "source": {
+      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "commit": "e5aa0ea4c5f30d8bc08771e8ea932463e76d3356",
+      "path": "skills/market-copy,skills/market-emails,skills/market-social,skills/market-ads,skills/market-launch,skills/market-proposal,skills/market-report"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.content",
+    "bundle": "marketing-content-pack",
+    "related": [
+      "marketing-audit-pack",
+      "marketing-copy-pack"
+    ]
+  }
+}

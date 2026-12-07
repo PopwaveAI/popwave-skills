@@ -1,0 +1,105 @@
+{
+  "id": "great-writer",
+  "version": "0.1.0",
+  "displayName": "通用写作包",
+  "summary": "九种文体，一套调研到审校流程。",
+  "description": "当用户要写技术文章、营销文案、研究报告、小红书笔记、技术文档、创意写作，或要改写润色、编辑审稿、学习作者风格时使用。",
+  "author": "d-wwei（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "通用写作",
+    "技术文章",
+    "营销文案",
+    "研究报告",
+    "小红书",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "great-writer"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按文体路由到对应写法，走完调研到审校。",
+    "category": {
+      "domain": "写作",
+      "stage": "流程",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "通用写作",
+      "技术文章",
+      "营销文案",
+      "研究报告",
+      "小红书",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "技术文章",
+        "input": "写一篇讲数据库索引的技术文章",
+        "output": "有调研、结构、示例与审校的成稿"
+      },
+      {
+        "title": "营销文案",
+        "input": "给这个 SaaS 写一版落地页文案",
+        "output": "价值主张、标题与行动号召"
+      },
+      {
+        "title": "编辑审稿",
+        "input": "按编辑视角审这篇稿并给修改方向",
+        "output": "问题清单与修订建议"
+      }
+    ],
+    "notFor": [
+      "公文写作",
+      "中文学术论文格式",
+      "自动发布"
+    ],
+    "author": {
+      "name": "d-wwei",
+      "url": "https://github.com/d-wwei"
+    },
+    "source": {
+      "repo": "https://github.com/d-wwei/great-writer",
+      "commit": "266bfd6ec26e5dedd23cd4b569e034b50b58d463",
+      "path": "SKILL.md,core/,modes/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.general.great-writer",
+    "bundle": "great-writer",
+    "related": [
+      "tech-writing-cn",
+      "ecommerce-visual-copy",
+      "xhs-ai-tools"
+    ]
+  }
+}

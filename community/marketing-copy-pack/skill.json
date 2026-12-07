@@ -1,0 +1,114 @@
+{
+  "id": "marketing-copy-pack",
+  "version": "0.1.0",
+  "displayName": "营销文案包",
+  "summary": "从价值主张到落地页的营销文案。",
+  "description": "当用户要写或改首页、落地页、定价页、功能页文案，做内容策略、社媒内容、发布计划或检查文案说服力时使用。",
+  "author": "coreyhaines31（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "营销",
+    "文案",
+    "内容策略",
+    "社媒",
+    "发布",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "marketing-copy-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/copywriting/SKILL.md",
+    "workflows/copy-editing/SKILL.md",
+    "workflows/content-strategy/SKILL.md",
+    "workflows/marketing-psychology/SKILL.md",
+    "workflows/social/SKILL.md",
+    "workflows/launch/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出可上线的营销文案与内容计划。",
+    "category": {
+      "domain": "写作",
+      "stage": "文案",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "营销",
+      "文案",
+      "内容策略",
+      "社媒",
+      "发布",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "落地页文案",
+        "input": "给这个 SaaS 写一版首页文案",
+        "output": "标题、价值主张、证据与行动号召"
+      },
+      {
+        "title": "内容策略",
+        "input": "规划下季度的内容选题",
+        "output": "主题簇、优先级与分发计划"
+      },
+      {
+        "title": "社媒内容",
+        "input": "排一周的 LinkedIn 内容",
+        "output": "按目标与格式排好的内容日历"
+      }
+    ],
+    "notFor": [
+      "广告投放执行",
+      "邮件自动化",
+      "中文公文"
+    ],
+    "author": {
+      "name": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31"
+    },
+    "source": {
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "path": "skills/copywriting,skills/copy-editing,skills/content-strategy,skills/marketing-psychology,skills/social,skills/launch"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.copy",
+    "bundle": "marketing-copy-pack",
+    "related": [
+      "marketing-content-pack",
+      "ecommerce-visual-copy",
+      "andy-writing-pack"
+    ]
+  }
+}

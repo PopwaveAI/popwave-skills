@@ -1,0 +1,113 @@
+{
+  "id": "marketing-seo-pack",
+  "version": "0.1.0",
+  "displayName": "SEO 增长包",
+  "summary": "做 SEO 审计、AI 引用与站点结构。",
+  "description": "当用户要做 SEO 审计、AI 搜索引用优化、外链、程序化 SEO、结构化数据或站点信息架构时使用。",
+  "author": "coreyhaines31（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "营销",
+    "SEO",
+    "AI搜索",
+    "外链",
+    "站点结构",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "marketing-seo-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/ai-seo/SKILL.md",
+    "workflows/seo-audit/SKILL.md",
+    "workflows/link-building/SKILL.md",
+    "workflows/programmatic-seo/SKILL.md",
+    "workflows/schema/SKILL.md",
+    "workflows/site-architecture/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出可执行的 SEO 诊断与增长方案。",
+    "category": {
+      "domain": "写作",
+      "stage": "增长",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "营销",
+      "SEO",
+      "AI搜索",
+      "外链",
+      "站点结构",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "SEO 审计",
+        "input": "检查这个站的 SEO 问题",
+        "output": "按优先级排的审计清单与修法"
+      },
+      {
+        "title": "AI 引用",
+        "input": "为什么 AI 引用竞品不引用我",
+        "output": "引用差距、内容缺口与改法"
+      },
+      {
+        "title": "站点结构",
+        "input": "规划这个站的页面层级与内链",
+        "output": "页面清单、URL 与内链方案"
+      }
+    ],
+    "notFor": [
+      "广告投放",
+      "邮件营销",
+      "中文公文"
+    ],
+    "author": {
+      "name": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31"
+    },
+    "source": {
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "path": "skills/ai-seo,skills/seo-audit,skills/link-building,skills/programmatic-seo,skills/schema,skills/site-architecture"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.seo",
+    "bundle": "marketing-seo-pack",
+    "related": [
+      "marketing-content-pack",
+      "marketing-strategy-pack"
+    ]
+  }
+}

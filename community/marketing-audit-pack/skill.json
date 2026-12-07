@@ -1,0 +1,104 @@
+{
+  "id": "marketing-audit-pack",
+  "version": "0.1.0",
+  "displayName": "营销诊断包",
+  "summary": "从网站审计到漏斗与品牌诊断。",
+  "description": "当用户要给网站或产品做营销审计、漏斗分析、竞品分析、落地页转化诊断、品牌声音或 SEO 诊断时使用。",
+  "author": "zubair-trabzada（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "营销",
+    "审计",
+    "漏斗",
+    "竞品",
+    "品牌",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "marketing-audit-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出评分、问题清单与改进优先级。",
+    "category": {
+      "domain": "写作",
+      "stage": "诊断",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "营销",
+      "审计",
+      "漏斗",
+      "竞品",
+      "品牌",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "网站审计",
+        "input": "给这个网站做一次完整营销审计",
+        "output": "六维评分、问题清单与优先级"
+      },
+      {
+        "title": "漏斗诊断",
+        "input": "为什么注册后不付费",
+        "output": "漏斗断点、证据与改法"
+      },
+      {
+        "title": "品牌声音",
+        "input": "整理这个品牌的语气规范",
+        "output": "品牌声音指南与示例"
+      }
+    ],
+    "notFor": [
+      "从零写文案",
+      "邮件序列",
+      "中文公文"
+    ],
+    "author": {
+      "name": "zubair-trabzada",
+      "url": "https://github.com/zubair-trabzada"
+    },
+    "source": {
+      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "commit": "e5aa0ea4c5f30d8bc08771e8ea932463e76d3356",
+      "path": "skills/market-audit,skills/market-funnel,skills/market-competitors,skills/market-landing,skills/market-brand,skills/market-seo"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.audit",
+    "bundle": "marketing-audit-pack",
+    "related": [
+      "marketing-strategy-pack",
+      "marketing-content-pack"
+    ]
+  }
+}

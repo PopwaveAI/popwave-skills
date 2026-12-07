@@ -1,0 +1,105 @@
+{
+  "id": "gongwen-dyz-scenario",
+  "version": "0.1.0",
+  "displayName": "公文写作（单位场景）",
+  "summary": "按机关、医院、国企、学校场景写材料。",
+  "description": "当用户要写党建、医院、国企、高校、中小学、基层社区、落实整改等场景材料，或要做单位画像、数据材料与专项汇报时使用。",
+  "author": "duyunzhoudyz（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "公文",
+    "党建",
+    "医院",
+    "国企",
+    "高校",
+    "基层"
+  ],
+  "activation": {
+    "slashCommands": [
+      "gongwen-dyz-scenario"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按单位类型与场景产出对口材料。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "公文",
+      "党建",
+      "医院",
+      "国企",
+      "高校",
+      "基层"
+    ],
+    "useCases": [
+      {
+        "title": "党建材料",
+        "input": "写一篇社区党建经验材料",
+        "output": "有做法、成效与提炼的党建材料"
+      },
+      {
+        "title": "医院材料",
+        "input": "写一份公立医院质量月报",
+        "output": "按医院语境组织的月报"
+      },
+      {
+        "title": "整改方案",
+        "input": "把上级来文拆成整改任务清单",
+        "output": "任务、责任、时限与自查方案"
+      }
+    ],
+    "notFor": [
+      "法定公文文种判断",
+      "小说创作",
+      "英文写作"
+    ],
+    "author": {
+      "name": "duyunzhoudyz",
+      "url": "https://github.com/duyunzhoudyz"
+    },
+    "source": {
+      "repo": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+      "commit": "635ea7215f192476ae871bb5bf90962d460c391e",
+      "path": "dist/prompts-lite/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.official-document.dyz-scenario",
+    "bundle": "gongwen-dyz-scenario",
+    "related": [
+      "gongwen-dyz-legal",
+      "gongwen-gb",
+      "official-document"
+    ]
+  }
+}

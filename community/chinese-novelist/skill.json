@@ -1,0 +1,102 @@
+{
+  "id": "chinese-novelist",
+  "version": "0.1.0",
+  "displayName": "中文小说创作",
+  "summary": "从设定到大纲到分章写完一本小说。",
+  "description": "当用户要从零写 10-50 章中文小说、续写未完成项目、做三层问答定设定、生成大纲与人物档案、逐章写作并按字数与质量校验时使用。",
+  "author": "PenglongHuang（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "小说",
+    "长篇",
+    "大纲",
+    "连载",
+    "续写"
+  ],
+  "activation": {
+    "slashCommands": [
+      "chinese-novelist"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出设定、大纲、人物档案与完整章节正文。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "正文",
+      "type": "单卡"
+    },
+    "tags": [
+      "小说",
+      "长篇",
+      "大纲",
+      "连载",
+      "续写"
+    ],
+    "useCases": [
+      {
+        "title": "开新书",
+        "input": "写一本 20 章的悬疑小说，每章 3000 字",
+        "output": "设定、大纲、人物档案与章节正文"
+      },
+      {
+        "title": "续写",
+        "input": "从第 8 章接着写下去",
+        "output": "衔接前文的后续章节"
+      },
+      {
+        "title": "校验",
+        "input": "检查这本书的章节字数和完成度",
+        "output": "章节状态表与待修项"
+      }
+    ],
+    "notFor": [
+      "短篇爆款拆解",
+      "剧本格式",
+      "英文小说"
+    ],
+    "author": {
+      "name": "PenglongHuang",
+      "url": "https://github.com/PenglongHuang"
+    },
+    "source": {
+      "repo": "https://github.com/PenglongHuang/chinese-novelist-skill",
+      "commit": "15b6100ceb38b0cda3c0b8fc8934fa68da520cc7",
+      "path": "SKILL.md,references/flows/,references/guides/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.novel.chinese-novelist",
+    "bundle": "chinese-novelist",
+    "related": [
+      "webnovel-ideation-pack",
+      "webnovel-craft-pack"
+    ]
+  }
+}

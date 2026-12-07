@@ -1,0 +1,113 @@
+{
+  "id": "marketing-email-pack",
+  "version": "0.1.0",
+  "displayName": "邮件营销包",
+  "summary": "写欢迎、培育、挽回邮件与弹窗。",
+  "description": "当用户要写自动邮件序列、冷邮件、短信或 WhatsApp、弹窗、线索磁铁或流失挽回流程时使用。",
+  "author": "coreyhaines31（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "营销",
+    "邮件",
+    "短信",
+    "弹窗",
+    "留存",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "marketing-email-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/emails/SKILL.md",
+    "workflows/cold-email/SKILL.md",
+    "workflows/sms/SKILL.md",
+    "workflows/popups/SKILL.md",
+    "workflows/lead-magnets/SKILL.md",
+    "workflows/churn-prevention/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出可配置的邮件与留存流程。",
+    "category": {
+      "domain": "写作",
+      "stage": "邮件",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "文案",
+      "type": "pack"
+    },
+    "tags": [
+      "营销",
+      "邮件",
+      "短信",
+      "弹窗",
+      "留存",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "欢迎序列",
+        "input": "写一套 5 封的新用户欢迎邮件",
+        "output": "主题、正文、发送间隔与目标"
+      },
+      {
+        "title": "冷邮件",
+        "input": "给这批线索写 3 封跟进邮件",
+        "output": "开场、价值、跟进与回复处理"
+      },
+      {
+        "title": "流失挽回",
+        "input": "设计一个取消前的挽留流程",
+        "output": "取消问卷、挽留 offer 与挽回邮件"
+      }
+    ],
+    "notFor": [
+      "广告投放",
+      "社媒内容",
+      "中文公文"
+    ],
+    "author": {
+      "name": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31"
+    },
+    "source": {
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "path": "skills/emails,skills/cold-email,skills/sms,skills/popups,skills/lead-magnets,skills/churn-prevention"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.email",
+    "bundle": "marketing-email-pack",
+    "related": [
+      "marketing-copy-pack",
+      "marketing-content-pack"
+    ]
+  }
+}

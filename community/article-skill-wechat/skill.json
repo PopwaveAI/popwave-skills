@@ -1,0 +1,105 @@
+{
+  "id": "article-skill-wechat",
+  "version": "0.1.0",
+  "displayName": "公众号爆款写作",
+  "summary": "从选题到成稿的公众号爆款流程。",
+  "description": "当用户要写公众号爆款长文、做选题与热点分析、起标题、搭结构、去 AI 化、按作者配置调风格，或要一套从选题到发布的完整写作流程时使用。",
+  "author": "TanShilongMario（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "公众号",
+    "爆款",
+    "选题",
+    "标题",
+    "去AI味",
+    "工作流"
+  ],
+  "activation": {
+    "slashCommands": [
+      "article-skill-wechat"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出有选题、结构、标题与改稿记录的公众号稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "公众号"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "公众号",
+      "爆款",
+      "选题",
+      "标题",
+      "去AI味",
+      "工作流"
+    ],
+    "useCases": [
+      {
+        "title": "爆款长文",
+        "input": "按这个选题写一篇公众号爆款文章",
+        "output": "选题角度、结构、标题与完整正文"
+      },
+      {
+        "title": "热点分析",
+        "input": "这个热点适合从什么角度写",
+        "output": "切入角度、读者痛点与标题候选"
+      },
+      {
+        "title": "去 AI 化",
+        "input": "把这篇公众号稿改得更像真人写的",
+        "output": "逐段改写与替换说明"
+      }
+    ],
+    "notFor": [
+      "小红书笔记",
+      "公文写作",
+      "英文写作"
+    ],
+    "author": {
+      "name": "TanShilongMario",
+      "url": "https://github.com/TanShilongMario"
+    },
+    "source": {
+      "repo": "https://github.com/TanShilongMario/ArticleSkill",
+      "commit": "9c1de25f62d859f365d24dc28dac276f386b2ec1",
+      "path": "skills/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.wechat.viral",
+    "bundle": "article-skill-wechat",
+    "related": [
+      "wechat-mp-post",
+      "mohen",
+      "human-pen"
+    ]
+  }
+}

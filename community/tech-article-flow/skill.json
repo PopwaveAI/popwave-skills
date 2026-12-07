@@ -1,0 +1,103 @@
+{
+  "id": "tech-article-flow",
+  "version": "0.1.0",
+  "displayName": "技术长文工作流",
+  "summary": "从素材调研到审校交付的技术长文流程。",
+  "description": "当用户要按完整流程写中文技术文章或公众号长文，需要素材盘点、调研、结构、初稿、审校、事实核验和 Markdown 交付时使用。",
+  "author": "guage1029（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "技术写作",
+    "工作流",
+    "调研",
+    "审校",
+    "公众号"
+  ],
+  "activation": {
+    "slashCommands": [
+      "tech-article-flow"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按六步流程交付可发布的技术长文。",
+    "category": {
+      "domain": "写作",
+      "stage": "流程",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "公众号",
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "技术写作",
+      "工作流",
+      "调研",
+      "审校",
+      "公众号"
+    ],
+    "useCases": [
+      {
+        "title": "从素材起稿",
+        "input": "用这几份笔记写一篇技术长文",
+        "output": "含素材清单、结构、初稿与审校记录"
+      },
+      {
+        "title": "只做审校",
+        "input": "把这篇技术文降 AI 味并逐段修改",
+        "output": "审校报告与修订全文"
+      },
+      {
+        "title": "检查事实",
+        "input": "核验文中的版本号、价格和性能数据",
+        "output": "待核验事实清单与来源建议"
+      }
+    ],
+    "notFor": [
+      "配图生成",
+      "公文写作",
+      "小说创作"
+    ],
+    "author": {
+      "name": "guage1029",
+      "url": "https://github.com/guage1029"
+    },
+    "source": {
+      "repo": "https://github.com/guage1029/guage-write-flow",
+      "commit": "501ee83024caa4460807d291373c5fc9f2acdeb6",
+      "path": "skill/SKILL.md,skill/references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.tech.workflow",
+    "bundle": "tech-article-flow",
+    "related": [
+      "tech-writing-cn",
+      "human-pen"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "mohen",
+  "version": "0.1.0",
+  "displayName": "墨痕·人味写作",
+  "summary": "自媒体多平台写作与去 AI 味全流程。",
+  "description": "当用户要写公众号、头条、百家号、小红书等平台的长文、攻略或笔记，或要做写前调研、标题生成、平台适配、质控评分、改稿投稿时使用。",
+  "author": "cxzxx783（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "自媒体",
+    "去AI味",
+    "公众号",
+    "小红书",
+    "头条",
+    "工作流"
+  ],
+  "activation": {
+    "slashCommands": [
+      "mohen"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按七步流程产出有真人感、可发布的自媒体稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "流程",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "公众号",
+        "小红书",
+        "头条",
+        "百家号"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "自媒体",
+      "去AI味",
+      "公众号",
+      "小红书",
+      "头条",
+      "工作流"
+    ],
+    "useCases": [
+      {
+        "title": "多平台长文",
+        "input": "写一篇公众号长文，主题是自由职业者的时间管理",
+        "output": "含调研、标题、正文、质检的完整稿"
+      },
+      {
+        "title": "去 AI 味改稿",
+        "input": "把这篇小红书笔记改得更像真人写的",
+        "output": "按库 5 改稿并过质控"
+      },
+      {
+        "title": "写前调研",
+        "input": "查一下这个赛道在小红书能不能写",
+        "output": "平台规则、同赛道数据与选题判断"
+      }
+    ],
+    "notFor": [
+      "公文写作",
+      "学术论文",
+      "自动发布"
+    ],
+    "author": {
+      "name": "cxzxx783",
+      "url": "https://github.com/cxzxx783"
+    },
+    "source": {
+      "repo": "https://github.com/cxzxx783/mohen",
+      "commit": "561f0b44f4a929db60cd34fb9f74e8527906da45",
+      "path": "SKILL.md,lib/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.multi.mohen",
+    "bundle": "mohen",
+    "related": [
+      "human-pen",
+      "article-skill-wechat",
+      "xhs-ai-tools"
+    ]
+  }
+}

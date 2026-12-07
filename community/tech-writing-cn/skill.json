@@ -1,0 +1,103 @@
+{
+  "id": "tech-writing-cn",
+  "version": "0.1.0",
+  "displayName": "技术文章写作",
+  "summary": "把技术方案写成读者能读懂的稿。",
+  "description": "当用户要写技术博客、公众号技术长文、项目复盘、工具评测或文档，或要检查技术文的事实、结构、术语、AI 味和发布口径时使用。",
+  "author": "Gracker（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "技术写作",
+    "博客",
+    "公众号",
+    "事实核查",
+    "去AI味"
+  ],
+  "activation": {
+    "slashCommands": [
+      "tech-writing-cn"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出事实清楚、结构顺、术语稳的技术稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "公众号",
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "技术写作",
+      "博客",
+      "公众号",
+      "事实核查",
+      "去AI味"
+    ],
+    "useCases": [
+      {
+        "title": "写技术长文",
+        "input": "把这个方案写成一篇公众号技术文章",
+        "output": "含开场、拆解、示例与结论的长文"
+      },
+      {
+        "title": "改 AI 腔",
+        "input": "把这段技术稿改得更像人写的",
+        "output": "保留事实的逐段改写"
+      },
+      {
+        "title": "发布前检查",
+        "input": "按这份清单检查文章的事实与口径",
+        "output": "问题清单与修改建议"
+      }
+    ],
+    "notFor": [
+      "纯文学创作",
+      "公文写作",
+      "替代代码运行验证"
+    ],
+    "author": {
+      "name": "Gracker",
+      "url": "https://github.com/Gracker"
+    },
+    "source": {
+      "repo": "https://github.com/Gracker/gracker-writing",
+      "commit": "9f80eaee06ed8c0ca9ad2b6aff077b3dfe36b836",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.tech.longform",
+    "bundle": "tech-writing-cn",
+    "related": [
+      "tech-article-flow",
+      "human-pen"
+    ]
+  }
+}

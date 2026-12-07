@@ -1,0 +1,102 @@
+{
+  "id": "xhs-collage-notes",
+  "version": "0.1.0",
+  "displayName": "小红书拼贴图文",
+  "summary": "把知识主题做成轻复古拼贴图文。",
+  "description": "当用户要做 3:4 小红书知识卡、轻复古拼贴封面、多页图文，或改写已发布笔记的事实、版式与图片说明时使用。",
+  "author": "kiki-lgtm-dot（Apache-2.0）",
+  "license": "Apache-2.0",
+  "entry": "SKILL.md",
+  "tags": [
+    "小红书",
+    "拼贴",
+    "知识卡",
+    "图文",
+    "封面"
+  ],
+  "activation": {
+    "slashCommands": [
+      "xhs-collage-notes"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "产出有来源、可排版的拼贴图文脚本。",
+    "category": {
+      "domain": "写作",
+      "stage": "图文",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "小红书"
+      ],
+      "artifact": "图文",
+      "type": "单卡"
+    },
+    "tags": [
+      "小红书",
+      "拼贴",
+      "知识卡",
+      "图文",
+      "封面"
+    ],
+    "useCases": [
+      {
+        "title": "知识卡",
+        "input": "把这篇长文做成 6 页小红书知识卡",
+        "output": "逐页任务、标题、正文与来源"
+      },
+      {
+        "title": "拼贴封面",
+        "input": "给这个主题设计一版轻复古拼贴封面",
+        "output": "封面文案、构图与配色说明"
+      },
+      {
+        "title": "笔记改写",
+        "input": "检查这篇笔记的事实和版式问题",
+        "output": "逐条问题与改法"
+      }
+    ],
+    "notFor": [
+      "账号代运营",
+      "自动发布",
+      "纯文字笔记"
+    ],
+    "author": {
+      "name": "kiki-lgtm-dot",
+      "url": "https://github.com/kiki-lgtm-dot"
+    },
+    "source": {
+      "repo": "https://github.com/kiki-lgtm-dot/light-retro-collage-xiaohongshu-skill",
+      "commit": "1a9ce95463eb97a9878294a7de38ae38d42624dc",
+      "path": "SKILL.md,references/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.xhs.collage",
+    "bundle": "xhs-collage-notes",
+    "related": [
+      "xhs-ai-tools",
+      "sfumato-xhs"
+    ]
+  }
+}

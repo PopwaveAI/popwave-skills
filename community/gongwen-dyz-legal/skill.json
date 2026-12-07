@@ -1,0 +1,105 @@
+{
+  "id": "gongwen-dyz-legal",
+  "version": "0.1.0",
+  "displayName": "公文写作（法定文种）",
+  "summary": "通知请示报告函等法定公文起草。",
+  "description": "当用户要起草通知、请示、报告、函、批复、纪要、讲话、信息，或要做核稿润色、标题提纲、数据图表与法定文种判断时使用。",
+  "author": "duyunzhoudyz（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "公文",
+    "法定文种",
+    "通知",
+    "请示",
+    "报告",
+    "核稿"
+  ],
+  "activation": {
+    "slashCommands": [
+      "gongwen-dyz-legal"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "market": {
+    "outcome": "按法定文种与机关语境产出公文稿。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "pack"
+    },
+    "tags": [
+      "公文",
+      "法定文种",
+      "通知",
+      "请示",
+      "报告",
+      "核稿"
+    ],
+    "useCases": [
+      {
+        "title": "写请示",
+        "input": "写一份申请专项经费的请示",
+        "output": "一文一事、主送明确的请示"
+      },
+      {
+        "title": "写通知",
+        "input": "写一份开展年度考核的通知",
+        "output": "含主送、事项、时间与落款的通知"
+      },
+      {
+        "title": "核稿润色",
+        "input": "把这版公文压到两页并去掉 AI 腔",
+        "output": "核稿意见与修订稿"
+      }
+    ],
+    "notFor": [
+      "党建经验材料",
+      "小说创作",
+      "英文公文"
+    ],
+    "author": {
+      "name": "duyunzhoudyz",
+      "url": "https://github.com/duyunzhoudyz"
+    },
+    "source": {
+      "repo": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+      "commit": "635ea7215f192476ae871bb5bf90962d460c391e",
+      "path": "dist/prompts-lite/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.official-document.dyz-legal",
+    "bundle": "gongwen-dyz-legal",
+    "related": [
+      "official-document",
+      "gongwen-gb",
+      "gongwen-lieflat"
+    ]
+  }
+}

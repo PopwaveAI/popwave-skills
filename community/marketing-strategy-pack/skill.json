@@ -1,0 +1,115 @@
+{
+  "id": "marketing-strategy-pack",
+  "version": "0.1.0",
+  "displayName": "营销策略包",
+  "summary": "做营销计划、定价、竞品与公关。",
+  "description": "当用户要做整体营销计划、客户调研、定价与报价、竞品分析、产品营销或媒体公关时使用。",
+  "author": "coreyhaines31（MIT）",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "tags": [
+    "营销",
+    "策略",
+    "定价",
+    "竞品",
+    "公关",
+    "英文内容"
+  ],
+  "activation": {
+    "slashCommands": [
+      "marketing-strategy-pack"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "workflows/marketing-plan/SKILL.md",
+    "workflows/customer-research/SKILL.md",
+    "workflows/pricing/SKILL.md",
+    "workflows/offers/SKILL.md",
+    "workflows/product-marketing/SKILL.md",
+    "workflows/competitor-profiling/SKILL.md",
+    "workflows/competitors/SKILL.md",
+    "workflows/public-relations/SKILL.md"
+  ],
+  "market": {
+    "outcome": "产出可执行的营销策略与竞争分析。",
+    "category": {
+      "domain": "写作",
+      "stage": "策略",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "方案",
+      "type": "pack"
+    },
+    "tags": [
+      "营销",
+      "策略",
+      "定价",
+      "竞品",
+      "公关",
+      "英文内容"
+    ],
+    "useCases": [
+      {
+        "title": "营销计划",
+        "input": "给这个新产品做一份 90 天营销计划",
+        "output": "目标、渠道、预算、节奏与指标"
+      },
+      {
+        "title": "定价",
+        "input": "这三档定价怎么定",
+        "output": "价值指标、档位与迁移策略"
+      },
+      {
+        "title": "竞品分析",
+        "input": "把这个竞品的定价和卖点整理成档案",
+        "output": "带日期的竞品档案与差异点"
+      }
+    ],
+    "notFor": [
+      "单条文案",
+      "广告投放",
+      "中文公文"
+    ],
+    "author": {
+      "name": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31"
+    },
+    "source": {
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "path": "skills/marketing-plan,skills/customer-research,skills/pricing,skills/offers,skills/product-marketing,skills/competitor-profiling,skills/competitors,skills/public-relations"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "marketing.strategy",
+    "bundle": "marketing-strategy-pack",
+    "related": [
+      "marketing-audit-pack",
+      "marketing-copy-pack"
+    ]
+  }
+}

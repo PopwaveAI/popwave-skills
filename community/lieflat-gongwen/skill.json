@@ -1,0 +1,119 @@
+{
+  "id": "lieflat-gongwen",
+  "version": "0.1.0",
+  "displayName": "公文写作 DNA",
+  "summary": "用真实语料参数校准公文写法。",
+  "description": "当用户要写调研报告、领导讲话、工作意见、经验材料、工作方案、党建材料，或要用参数卡检查句长、标题层级、力度词和公文味时使用。",
+  "author": "larashero3-dotcom（许可未声明）",
+  "license": "NOASSERTION",
+  "entry": "SKILL.md",
+  "tags": [
+    "公文",
+    "语料",
+    "参数",
+    "调研报告",
+    "讲话稿",
+    "党建"
+  ],
+  "activation": {
+    "slashCommands": [
+      "lieflat-gongwen"
+    ],
+    "default": false
+  },
+  "permissions": {
+    "readProjectFiles": true,
+    "writeProjectFiles": true,
+    "network": false,
+    "shell": false
+  },
+  "loadPolicy": {
+    "includeReferences": "on-demand",
+    "maxPromptChars": 50000
+  },
+  "webInclude": [
+    "SKILL.md",
+    "参数卡.md",
+    "标题技法库.md",
+    "句子对照库.md",
+    "公文语料/语言DNA.md",
+    "公文语料/结构全量统计.md",
+    "公文语料/文章结构模板.md",
+    "公文语料/写作视角与认知框架.md",
+    "党建语料/党建DNA.md",
+    "党建语料/文章结构模板.md",
+    "党建语料/写作视角与认知框架.md",
+    "参考/法定公文样例/README.md"
+  ],
+  "market": {
+    "outcome": "按语料参数写出可验收的公文材料。",
+    "category": {
+      "domain": "写作",
+      "stage": "起草",
+      "genres": [
+        "通用"
+      ],
+      "platforms": [
+        "通用"
+      ],
+      "artifact": "成稿",
+      "type": "单卡"
+    },
+    "tags": [
+      "公文",
+      "语料",
+      "参数",
+      "调研报告",
+      "讲话稿",
+      "党建"
+    ],
+    "useCases": [
+      {
+        "title": "调研报告",
+        "input": "写一篇 3000 字的基层治理调研报告",
+        "output": "按语料参数校准的调研报告"
+      },
+      {
+        "title": "领导讲话",
+        "input": "写一篇全市安全生产会议讲话",
+        "output": "有部署、有要求、有节奏的讲话稿"
+      },
+      {
+        "title": "材料自检",
+        "input": "检查这篇经验材料的句长和标题层级",
+        "output": "参数对比与修改建议"
+      }
+    ],
+    "notFor": [
+      "法定公文格式排版",
+      "纯文学写作",
+      "英文写作"
+    ],
+    "author": {
+      "name": "larashero3-dotcom",
+      "url": "https://github.com/larashero3-dotcom"
+    },
+    "source": {
+      "repo": "https://github.com/larashero3-dotcom/lieflat-gongwen",
+      "commit": "c17e885c557930a7d1b1e34c0dc1bada47af2dad",
+      "path": "SKILL.md,参数卡.md,标题技法库.md,句子对照库.md,公文语料/,党建语料/,参考/"
+    },
+    "compatibility": {
+      "hosts": [
+        "desktop",
+        "web"
+      ],
+      "network": false,
+      "shell": false,
+      "dependencies": []
+    },
+    "updatedAt": "2026-12-08",
+    "capabilityKey": "writing.official-document.lieflat",
+    "bundle": "lieflat-gongwen",
+    "related": [
+      "official-document",
+      "gongwen-gb",
+      "gongwen-dyz-legal"
+    ]
+  }
+}
