@@ -1,6 +1,6 @@
 ---
 name: whiteboard-design
-version: "0.2.2"
+version: "0.2.4"
 author: "TRAE"
 license: "原包声明 UNLICENSED，第三方组件另见同目录 THIRD_PARTY_NOTICES.md。本包取自 Trae 官方插件 whiteboard v0.2.0 的 Skill 部分。"
 description: Plan, create, edit, validate, and export editable visual whiteboards as self-contained Whiteboard HTML by default, with .excalidraw retained as the editable source. Use for information architecture, visual hierarchy, relationship maps, editable diagrams, scene import/export, theme enforcement, and browser-free delivery through the bundled controlled workbench.
@@ -10,6 +10,8 @@ summary: 生成可编辑的白板图、流程图与架构图。
 # Whiteboard Design Skill
 
 > **Path convention**: this skill's root is the directory containing this SKILL.md. Replace `<skill-root>` below with that absolute path; do not search the disk for scripts or references.
+
+> **Web environment**: if `scripts/` or `assets/` are not present (for example the Web workspace), generate the self-contained whiteboard HTML directly from the references; do not try to run the missing scripts.
 
 ## Use the controlled workbench
 

@@ -2,7 +2,7 @@
 name: ppt-generator
 description: Create single-file HTML slide decks from user-provided documents, images, links, or written briefs.
 summary: 把文档、图片或想法生成单文件 HTML 演示文稿。
-version: "1.0.2"
+version: "1.0.4"
 author: "TRAE"
 license: "原包未声明许可。本包取自 Trae 官方插件 ppt-generator v1.0.0 的 Skill 部分。"
 ---
@@ -116,7 +116,7 @@ After assigning layouts, finalize the plan as:
 
 ### Step 4 · Match a Visual Style
 
-Select a design style from `styles/` only after the story and layouts are established:
+Select a design style from `styles/` only after the story and layouts are established. Some environments (for example the Web workspace) ship only a subset of style files; if a style file is not present, use the closest available style instead of stopping.
 
 - If the user specifies a style, use its corresponding style file.
 - If the user provides a reference URL or screenshot, analyze its visual characteristics and select the closest style file. If none fits, derive new visual tokens from the reference.
