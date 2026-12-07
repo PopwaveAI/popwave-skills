@@ -93,6 +93,6 @@ description: >-
 
 ## 配套资源
 
-- [全文一致性清单](templates/final-coherence-checklist.md)
+- 全文一致性清单
 - 虚构一致性检查示例
 - 规范参考

@@ -130,7 +130,7 @@ source 的 human/actor_id/statement/reference/locator；结合当前请求与授
 
 ## 配套资源
 
-- [模拟审稿记录模板](templates/mock-review-record.md)
+- 模拟审稿记录模板
 - 虚构汇总示例
 - 补充审稿提示模板
 - [参考规范](references/references.md)

@@ -92,7 +92,7 @@ description: >-
 
 ## 配套资源
 
-- [方法部分骨架](templates/methods-section-skeleton.md)
+- 方法部分骨架
 - 常见统计报告参考
 - 虚构队列示例
 - 规范参考

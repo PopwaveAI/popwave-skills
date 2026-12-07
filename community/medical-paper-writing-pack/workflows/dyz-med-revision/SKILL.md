@@ -134,6 +134,6 @@ source（human、actor_id、statement、reference、locator）及实际授权权
 
 - `scripts/blind_rereview_pack.py`：隐藏回复信盲审打包（`pack`）与回复表冲突拦截（`reconcile`）脚本。
 - [盲审自检与原生修订交付协议](references/blind-rereview-protocol.md)
-- [审稿意见回应表](templates/reviewer-response-table-template.md)
+- 审稿意见回应表
 - 虚构修回示例
 - [参考规范](references/references.md)

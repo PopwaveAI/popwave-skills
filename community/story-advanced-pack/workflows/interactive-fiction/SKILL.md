@@ -163,7 +163,7 @@ Use `revision-continuity` for the passes, plus these checks:
 - **Path continuity:** run `story continuity .` and read the branching
   findings in `references/path-continuity.md`. Then do the hand checks
   there for what the checker reads by chapter number. Branching books in
-  [`../story-maintenance/references/continuity-checks.md`](../story-maintenance/references/continuity-checks.md#branching-books)
+  `../story-maintenance/references/continuity-checks.md`
   says which `continuity`, `knowledge`, `context`, `timeline`, and `grid`
   results follow the paths and which go by chapter number.
 - **Renumbering:** `story move chapter`, `story split`, and `story merge`

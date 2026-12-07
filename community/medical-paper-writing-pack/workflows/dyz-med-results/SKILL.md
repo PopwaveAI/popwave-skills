@@ -39,9 +39,9 @@ description: >-
 用稳定工件ID `analysis-results` 映射实际 `path/version/sha256`，兼容既有
 `analysis-results.json`、`analysis-results.yaml`、`structured_results.yaml`等名称，不改名、不凭文件名猜身份。
 接受有效可追溯的外部统计输出，不要求先运行 `dyz-med-analyze`。缺来源或未执行的结果保留为`unverified`。
-最小结果字段及有定位的报告清单见[结构化对账输入合同](templates/results-section-skeleton.md#结构化对账输入合同)。
+最小结果字段及有定位的报告清单见结构化对账输入合同。
 
-对关键结果概括使用[关键结论反查](templates/results-self-check-checklist.md#h-关键结论反查)，把拟写句
+对关键结果概括使用关键结论反查，把拟写句
 关联到上述来源表或已有论断证据矩阵中的同一条记录；按实际效应、区间、结局层级、设计及可信阈值复核，
 不只复制上游分类标签。缺少信息保留待核，不新增事实库或执行分析。
 
@@ -114,7 +114,7 @@ python -B "<本技能目录>/scripts/check_result_consistency.py" paper/data/sta
 
 ## 配套资源
 
-- [结果部分骨架](templates/results-section-skeleton.md)
-- [结果自查清单](templates/results-self-check-checklist.md)
+- 结果部分骨架
+- 结果自查清单
 - 虚构示例
 - [报告规范参考](references/citation-list.md)

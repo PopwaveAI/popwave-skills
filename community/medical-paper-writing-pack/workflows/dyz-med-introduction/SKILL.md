@@ -80,6 +80,6 @@ description: >-
 
 ## 配套资源
 
-- [漏斗式引言骨架](templates/funnel-introduction-skeleton.md)
+- 漏斗式引言骨架
 - 知识缺口虚构示例
 - [报告规范参考](references/introduction-reporting-references.md)

@@ -50,7 +50,7 @@ description: >-
 - 结论：直接回答目的，并与设计和正文边界一致；
 - 注册、资助等信息按研究类型和期刊要求加入。
 
-标题、结果概括及结论逐句执行[关键结论反查](../dyz-med-results/templates/results-self-check-checklist.md#h-关键结论反查)，
+标题、结果概括及结论逐句执行关键结论反查，
 复用已有结果来源表或论断证据矩阵的ID与定位，核对实际效应与CI、结局角色、研究设计及可信临床阈值。
 正文或上游分类自身有冲突时不照搬；阈值未知为 `indeterminate`，诊断证据缺失为 `unverified`，在稿外
 记录缺项并收窄措辞，不补造结果，也不把缺资料判成模型无效。
@@ -92,8 +92,8 @@ description: >-
 
 ## 配套资源
 
-- [通用结构化摘要骨架](templates/abstract-structure-skeleton.md)
+- 通用结构化摘要骨架
 - 离线期刊配置目录
 - 中文术语候选骨架
 - 虚构裁剪示例
-- [规范参考](references/abstract-reporting-references.md)
+- 规范参考
