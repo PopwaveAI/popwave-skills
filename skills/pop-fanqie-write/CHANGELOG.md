@@ -35,3 +35,9 @@
 - 对应项目总控 Phase 2：网页端项目若有 `.popwave/metrics/library.json`，先读正式层（`pages.characters.roles`、`pages.settings.rules`、`pages.plot.volumes`）核对人物名单、世界规则与卷/章结构；`pending` 文档仍按草稿读。
 - 正式层只用于名单与结构，不替代草稿正文；冲突以正式层为准并记「正式层覆盖」；没有正式层或对应页为空时完全回退现有草稿路径。
 - Step 0 定批次、Step 3.5 实体核对改为优先取正式层；红线新增第 9 条。
+
+## 2.3.1 | 2026-12-09
+
+- 无 `立项/故事.md` 时回 idea，而不是回同样依赖故事核心的 plot。
+- 正文与日志统一 `chNNN.md` 三位补零章号。
+- 重写旧稿移存 `.popwave/backups/chapters/`，`正文/` 只保留当前稿；历史同章多稿先确认当前版本，不自行猜测。
