@@ -1,7 +1,7 @@
 # pop-qimao-recap
 
 > 剧情 review 环节（七猫）：从已落盘正文提取事件、新事实、人物状态、伏笔与下一章钩子。
-> 当前版本 2.0.0。
+> 当前版本 2.0.1。
 
 ## 负责什么
 
@@ -9,8 +9,7 @@
 
 输出：
 
-- `.popwave/metrics/recap.json`：每章一条事件 + 一份当前状态，覆盖更新。
-- `.popwave/metrics/characters.json`：人物索引的结构化镜像（状态、关系阶段、来源章节）。
+- `.popwave/metrics/recap.json`：每章一条事件 + 一份当前状态，覆盖更新；保留带证据的富结构，供本地排查与后续读取。
 - `剧情日志/全书日志.md` 增量：本章事件与新事实，追加，不改旧行。
 
 不调写作工具：本环节由主 agent 按模板提取，避免正文与摘要混在同一产出里。
@@ -19,8 +18,8 @@
 
 ### Step 1 读料
 
-- `正文/ch{NNN}.md` 全文。
-- `章纲/ch{NNN}.md`：核对章纲声明的事件是否都有落点。
+- `正文/chNNN.md` 全文（`NNN` 为三位补零章号，如 `ch001`）。
+- `章纲/chNNN.md`：核对章纲声明的事件是否都有落点。
 - 用 `popwave_project_site_read` 读 `/pages/characters` 与 `/pages/plot`：只核对本章出场人物、未解决伏笔。
 - 读 `/pages/snapshots/plot` 与最近两条 `/pages/snapshots/chapters`。
 - 数据结构见 `templates/recap.schema.json`。
@@ -41,6 +40,11 @@
 1. 用 `popwave_project_site_update` 写 `pages.snapshots`：
    - `plot`：本章结束时的当前局面（summary 150–400 字、chapterId、openThreads ≤5）；
    - `chapters`：追加本章（chapterId／title／summary 60–160 字／openThreads）。
+
+**总控快照投影（本地 recap 与提交结构分开）**：不能把本地 schema 整份提交。`chapterId` 用 `chNNN`，`title` 必须非空（没有章名用 `第NNN章`），`summary` 是 60–160 字字符串；`characters` 用实际出场人名字符串数组；`newFacts` 转成「事实；证据：原文短语」字符串数组写入 `facts`；`openThreads` 取各对象的 `note`（没有 note 才用 id）组成字符串数组；`nextHooks[].hook` 转成 `hooks` 字符串数组；`conflicts` 对象只取 `detail` 组成字符串数组；`characterStates` 转成 `{name,state,goal}`，其中 `state` 合并位置、处境、伤损等现有变化，`goal` 取目标变化（没有则留空），不要提交 `{name,changes}` 对象。`events`、完整证据、首末章和计划章号仍保留在本地 `recap.json`。人物档案 `currentState` 继续按角色字段单独 merge，不使用快照的扁平 `state/goal` 替代。
+
+提交后回读刚写的章节快照，确认 `facts`、`openThreads`、`characterStates` 没有因类型不符变空；被过滤时按上述映射修正，不把“调用成功”当成完整保存。
+
 2. 同步人物状态到 `pages.characters.roles`（只写变化项；不确定的不写）。
 3. `recap.json`：保留最近章节条目，作为工具/排查用的本地镜像。
 4. `剧情日志/全书日志.md`：追加本章事件与新事实；旧行不改。
@@ -48,7 +52,7 @@
 ### Step 4 门禁
 
 1. 章纲声明的每个事件在 `events` 里都有落点，没有就记 `conflicts`。
-2. 正文出现的每个名字，在 `characters.json` 里有对应条目或有别名映射。
+2. 正文出现的每个名字，在 `人物/人物索引.md` 或总控 `characters.roles` 中有对应条目或别名映射。
 3. 新事实带证据短语；没有证据的写「待核」。
 4. 伏笔状态不倒退：`resolved` 不被改回 `open`。
 

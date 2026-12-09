@@ -1,13 +1,21 @@
 {
   "id": "pop-qimao-plot",
   "name": "pop-qimao-plot",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "displayName": "剧情大纲·七猫",
   "description": "七猫写作剧情大纲环节：一次一排一卷或一次补 10 章，产出卷纲与五栏章纲。不写正文，不改设定。",
   "entry": "SKILL.md",
-  "tags": ["七猫网文", "大纲", "章纲"],
+  "tags": [
+    "七猫网文",
+    "大纲",
+    "章纲"
+  ],
   "activation": {
-    "slashCommands": ["pop-qimao-plot", "大纲", "章纲"]
+    "slashCommands": [
+      "pop-qimao-plot",
+      "大纲",
+      "章纲"
+    ]
   },
   "permissions": {
     "readProjectFiles": true,
