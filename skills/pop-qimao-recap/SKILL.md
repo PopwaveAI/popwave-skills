@@ -1,7 +1,7 @@
 # pop-qimao-recap
 
 > 剧情 review 环节（七猫）：从已落盘正文提取事件、新事实、人物状态、伏笔与下一章钩子。
-> 当前版本 2.0.1。
+> 当前版本 2.0.2。
 
 ## 负责什么
 
@@ -43,7 +43,23 @@
 
 **总控快照投影（本地 recap 与提交结构分开）**：不能把本地 schema 整份提交。`chapterId` 用 `chNNN`，`title` 必须非空（没有章名用 `第NNN章`），`summary` 是 60–160 字字符串；`characters` 用实际出场人名字符串数组；`newFacts` 转成「事实；证据：原文短语」字符串数组写入 `facts`；`openThreads` 取各对象的 `note`（没有 note 才用 id）组成字符串数组；`nextHooks[].hook` 转成 `hooks` 字符串数组；`conflicts` 对象只取 `detail` 组成字符串数组；`characterStates` 转成 `{name,state,goal}`，其中 `state` 合并位置、处境、伤损等现有变化，`goal` 取目标变化（没有则留空），不要提交 `{name,changes}` 对象。`events`、完整证据、首末章和计划章号仍保留在本地 `recap.json`。人物档案 `currentState` 继续按角色字段单独 merge，不使用快照的扁平 `state/goal` 替代。
 
-提交后回读刚写的章节快照，确认 `facts`、`openThreads`、`characterStates` 没有因类型不符变空；被过滤时按上述映射修正，不把“调用成功”当成完整保存。
+`chapterId` 与 `plot.chapterId` 都必须是带 `ch` 前缀的三位章号（如 `ch003`），不能写 `003`。提交 JSON 至少按下面形状构造（内容替换为本章真实信息，不能照抄示例事实）：
+
+```json
+{
+  "chapterId": "ch003",
+  "title": "本章标题",
+  "summary": "60–160 字的本章结果与局面变化",
+  "characters": ["王彦"],
+  "characterStates": [{"name": "王彦", "state": "位置、处境与伤损", "goal": "当前目标"}],
+  "facts": ["新事实；证据：本章原文短语"],
+  "hooks": ["本章留下的具体悬念"],
+  "conflicts": [],
+  "openThreads": ["尚未结束的承诺或威胁"]
+}
+```
+
+只有本轮实际挂载了 `popwave_project_site_read` 时，才在提交后回读刚写的章节快照，确认 `chapterId`、`facts`、`openThreads`、`characterStates` 没有因类型不符变空；被过滤时按上述映射修正。没有 read 工具时，只允许报告“update 已回执，未回读”，由 CLI/API 侧用 overview 验收，禁止声称已经回读。也不要因为无法回读就反复提交同一章快照。
 
 2. 同步人物状态到 `pages.characters.roles`（只写变化项；不确定的不写）。
 3. `recap.json`：保留最近章节条目，作为工具/排查用的本地镜像。
