@@ -1,9 +1,9 @@
 {
   "id": "pop-qidian-recap",
   "name": "pop-qidian-recap",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "displayName": "剧情review·起点",
-  "description": "起点写作剧情 review 环节：从已落盘正文提取事件、新事实、人物状态、伏笔与下一章钩子，写入 recap.json、characters.json 与全书日志。",
+  "description": "起点写作剧情 review 环节：从已落盘正文提取事件、新事实、人物状态、伏笔与下一章钩子，写入 recap.json、总控快照与全书日志。",
   "entry": "SKILL.md",
   "tags": ["起点网文", "剧情复盘", "状态"],
   "activation": {
