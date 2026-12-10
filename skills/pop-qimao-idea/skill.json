@@ -1,7 +1,7 @@
 {
   "id": "pop-qimao-idea",
   "name": "pop-qimao-idea",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "displayName": "创意与故事核心·七猫",
   "description": "七猫世界驱动开书：先锁创作承诺、生成世界候选，再读取已确认世界与主角入口写故事核心。含100本案例与灵异镇关定位参考，不先排卷纲。",
   "entry": "SKILL.md",
@@ -26,6 +26,7 @@
     "references/题材弹药/00-索引.md",
     "references/题材弹药/悬疑灵异.md",
     "references/lingyi-zhenguan/00-定位与创意候选.md",
+    "references/understanding/我的诡异人生-理解.md",
     "references/novel-cases/README.md",
     "references/novel-cases/genres/01-都市悬疑.md",
     "references/novel-cases/cases/我的诡异人生.md",
