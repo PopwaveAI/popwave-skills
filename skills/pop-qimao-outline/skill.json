@@ -1,9 +1,9 @@
 {
   "id": "pop-qimao-outline",
   "name": "pop-qimao-outline",
-  "version": "1.0.3",
-  "displayName": "全书大纲·七猫",
-  "description": "当用户说「立项/开书/开始新书/我有个想法/想写本书」时用它（七猫平台）。先做需求访谈与题材弹药选择，产出五节立项融合稿、快线设定摘要与人物卡、卷 1 卷纲和前 10 章章纲，再写第 0 章样张；之后直接交给正文技能。",
+  "version": "1.2.0",
+  "displayName": "世界驱动开书总流程·七猫",
+  "description": "七猫开书总入口：创作承诺→世界画像/法则/格局→主角入口→故事核心→人物关系→全书方向与首卷闭环→前十章章纲。适合新书、重构立项或旧稿补缺口。",
   "entry": "SKILL.md",
   "tags": [
     "七猫网文",
@@ -23,5 +23,14 @@
   },
   "author": "popwave",
   "license": "UNLICENSED",
-  "summary": "先访谈选题，产出全书大纲与前10章章纲。"
+  "summary": "先立世界与主角入口，再产出全书方向、首卷和前10章章纲。",
+  "webInclude": [
+    "SKILL.md",
+    "templates/立项融合稿.tpl.md",
+    "templates/章纲.tpl.md",
+    "references/访谈问题库.md",
+    "references/标签库.md",
+    "references/题材弹药/00-索引.md",
+    "references/题材弹药/悬疑灵异.md"
+  ]
 }

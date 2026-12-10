@@ -1,13 +1,13 @@
 {
   "id": "pop-qimao-setting",
   "name": "pop-qimao-setting",
-  "version": "2.0.0",
-  "displayName": "设定·七猫",
-  "description": "七猫写作设定环节：金手指限制、世界底线、权力阶梯、经济锚点与项目级写作规则。不写人物卡、大纲或正文。",
+  "version": "2.2.0",
+  "displayName": "世界生成与设定·七猫",
+  "description": "七猫世界驱动设定：世界画像、稀缺资源与法则、势力棋盘、地图历史、正文摘要及写作规则；灵异镇关含异常图鉴、七阶代价与三层防务。",
   "entry": "SKILL.md",
-  "tags": ["七猫网文", "设定", "世界观"],
+  "tags": ["七猫网文", "设定", "世界观", "势力", "地图"],
   "activation": {
-    "slashCommands": ["pop-qimao-setting", "设定", "世界观"]
+    "slashCommands": ["pop-qimao-setting", "设定", "世界观", "世界格局"]
   },
   "permissions": {
     "readProjectFiles": true,
@@ -15,5 +15,23 @@
   },
   "author": "popwave",
   "license": "UNLICENSED",
-  "summary": "生成世界.md 与写作规则.md。"
+  "summary": "生成世界画像、法则、格局、地图历史、世界摘要与写作规则。",
+  "webInclude": [
+    "SKILL.md",
+    "references/世界门禁.md",
+    "references/弱世界观变体.md",
+    "references/lingyi-zhenguan/01-复苏阶段与异常图鉴.md",
+    "references/lingyi-zhenguan/02-力量代价与成长.md",
+    "references/lingyi-zhenguan/03-镇关防务与势力.md",
+    "templates/世界.tpl.md",
+    "templates/世界画像.tpl.md",
+    "templates/世界法则.tpl.md",
+    "templates/世界格局.tpl.md",
+    "templates/世界地图.tpl.md",
+    "templates/世界历史.tpl.md",
+    "templates/写作规则.tpl.md",
+    "templates/灵异镇关/力量与代价.tpl.md",
+    "templates/灵异镇关/异常图鉴.tpl.md",
+    "templates/灵异镇关/镇关防务.tpl.md"
+  ]
 }

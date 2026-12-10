@@ -1,21 +1,13 @@
 {
   "id": "pop-qimao-character",
   "name": "pop-qimao-character",
-  "version": "2.0.1",
-  "displayName": "人物设计·七猫",
-  "description": "七猫写作人物设计环节：主角、核心配角、对手阶梯，以及正文每章都要读的人物索引（正式名/别名/称呼/性别/关系阶段）。",
+  "version": "2.2.0",
+  "displayName": "主角入口与人物·七猫",
+  "description": "七猫人物设计：先比较世界入口，再生成人物、关系与索引；灵异镇关支持小队职能、组织权限和可持续反噬状态。",
   "entry": "SKILL.md",
-  "tags": [
-    "七猫网文",
-    "人物",
-    "人设"
-  ],
+  "tags": ["七猫网文", "人物", "人设", "主角定位"],
   "activation": {
-    "slashCommands": [
-      "pop-qimao-character",
-      "人物",
-      "人设"
-    ]
+    "slashCommands": ["pop-qimao-character", "人物", "人设", "主角入口"]
   },
   "permissions": {
     "readProjectFiles": true,
@@ -23,5 +15,12 @@
   },
   "author": "popwave",
   "license": "UNLICENSED",
-  "summary": "生成人物卡.md 与人物索引.md。"
+  "summary": "主角入口 → 人物卡、关系网与人物索引。",
+  "webInclude": [
+    "SKILL.md",
+    "references/lingyi-zhenguan/04-角色功能与反噬.md",
+    "templates/主角定位.tpl.md",
+    "templates/人物卡.tpl.md",
+    "templates/人物索引.tpl.md"
+  ]
 }

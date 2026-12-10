@@ -11,7 +11,7 @@
 | 番茄网文专家 | `pop-fanqie-*` 六包 | 已绑定 |
 | 起点网文专家 | `pop-qidian-*` 五个占位包 + 旧 outline/write | 占位 |
 | 晋江网文专家 | `pop-jinjiang-*` 五个占位包 + 旧 outline/write | 占位 |
-| 七猫网文专家 | `pop-qimao-*` 五个占位包 + 旧 outline/write | 占位 |
+| 七猫网文专家 | `pop-qimao-*` 六包 + outline 总入口 | 2026-12-10 世界驱动流程＋灵异镇关专项：承诺→世界→主角入口→故事核心→人物→全书方向/首卷→前十章；含 100 本案例、异常/力量/防务模板、60–70 章容量与战斗审查门禁 |
 | 知乎短篇专家 | `short-zhihu-outline` / `short-zhihu-write` | 未重构 |
 
 ## 一、五大专家 → Skill 对应
