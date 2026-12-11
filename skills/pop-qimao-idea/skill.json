@@ -1,9 +1,9 @@
 {
   "id": "pop-qimao-idea",
   "name": "pop-qimao-idea",
-  "version": "2.4.1",
+  "version": "2.6.0",
   "displayName": "创意与故事核心·七猫",
-  "description": "七猫开书：创作承诺、完整故事种子、选定种子后的故事核心初稿，以及世界与人物校准后的修订。含案例与灵异民俗参考，不先排卷纲。",
+  "description": "七猫开书：创作承诺、世界与人物驱动的完整故事种子、选定种子后的故事核心定稿，以及世界校准修订。含案例与灵异民俗参考，不先排卷纲。",
   "entry": "SKILL.md",
   "tags": ["七猫网文", "创意", "立项", "世界观", "故事核心"],
   "activation": {
@@ -21,6 +21,7 @@
     "templates/创作承诺.tpl.md",
     "templates/故事核心.tpl.md",
     "references/世界候选评估.md",
+    "references/创意生成方法.md",
     "references/访谈问题库.md",
     "references/七猫标签库.md",
     "references/题材弹药/00-索引.md",
