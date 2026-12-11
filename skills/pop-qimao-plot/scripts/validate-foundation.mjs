@@ -72,11 +72,17 @@ if (enabled('character')) {
 if (enabled('idea')) {
   const story = await requireFile('立项/故事.md', '回 pop-qimao-idea 的故事核心模式');
   if (story) {
-    requireSections(story, ['一句话梗概', '一段话梗概', '主线设计', '支线设计', '剧情循环'], '立项/故事.md', '回 idea 补齐故事核心五段');
-    const one = story.match(/#{2,3}\s*(?:\d+[.、]\s*)?一句话梗概[^\n]*\n+([\s\S]*?)(?=\n#{2,3}\s|\n##\s|$)/)?.[1]?.replace(/[#*\s]/g, '') || '';
-    const synopsis = story.match(/#{2,3}\s*(?:\d+[.、]\s*)?一段话梗概[^\n]*\n+([\s\S]*?)(?=\n#{2,3}\s|\n##\s|$)/)?.[1]?.replace(/\s/g, '') || '';
-    check(one.length > 0 && one.length <= 60, '立项/故事.md', `一句话 ${one.length} 字`, '压缩到 60 字内');
-    check(synopsis.length >= 300 && synopsis.length <= 500, '立项/故事.md', `一段话 ${synopsis.length} 字`, '调整到 300–500 字');
+    const fullStory = story.match(/^##\s+完整故事\s*$/m)?.index;
+    const summaryStart = story.search(/^##\s+(?:一句话定位|待定|状态)\s*$/m);
+    const narrativeEnd = summaryStart > (fullStory ?? -1) ? summaryStart : story.length;
+    const narrative = fullStory >= 0
+      ? story.slice(story.indexOf('\n', fullStory) + 1, narrativeEnd)
+      : story;
+    const compact = narrative.replace(/[#*>\-\s]/g, '');
+    check(compact.length >= 800, '立项/故事.md', `完整故事约 ${compact.length} 字`, '回 idea 按起因、经过、转折、最终冲突与结局补完整故事，而非只填五段字段');
+    check(!/^###\s+(?:主线设计|支线设计|剧情循环)\s*$/m.test(story), '立项/故事.md', '未把旧五节栏目当成完整故事', '回 idea 将字段资料改写为连续因果叙事；旧稿先归档');
+    const one = story.match(/#{2,3}\s*(?:\d+[.、]\s*)?一句话(?:梗概|定位)[^\n]*\n+([\s\S]*?)(?=\n#{2,3}\s|\n##\s|$)/)?.[1]?.replace(/[#*\s]/g, '') || '';
+    if (one) check(one.length <= 60, '立项/故事.md', `一句话定位 ${one.length} 字`, '压缩到 60 字内，或删除可选的一句话定位');
   }
 }
 

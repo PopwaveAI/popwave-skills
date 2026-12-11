@@ -1,7 +1,7 @@
 {
   "id": "pop-qimao-plot",
   "name": "pop-qimao-plot",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "displayName": "全书方向与剧情大纲·七猫",
   "description": "七猫世界驱动剧情：全书 draft、首卷闭环、前10章章纲；灵异镇关增加60–70章容量、灾难尺度、升级节点、战斗审查与专项门禁。",
   "entry": "SKILL.md",

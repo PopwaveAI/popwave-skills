@@ -1,9 +1,9 @@
 {
   "id": "pop-qimao-outline",
   "name": "pop-qimao-outline",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "displayName": "世界驱动开书总流程·七猫",
-  "description": "七猫开书总入口：创作承诺→世界画像/法则/格局→主角入口→故事核心→人物关系→全书方向与首卷闭环→前十章章纲。适合新书、重构立项或旧稿补缺口。",
+  "description": "七猫开书总入口：创作承诺→完整故事种子→世界画像/法则/格局→主角入口→故事核心校准→人物关系→全书方向与首卷闭环→前十章章纲。适合新书、重构立项或旧稿补缺口。",
   "entry": "SKILL.md",
   "tags": [
     "七猫网文",
@@ -23,7 +23,7 @@
   },
   "author": "popwave",
   "license": "UNLICENSED",
-  "summary": "先立世界与主角入口，再产出全书方向、首卷和前10章章纲。",
+  "summary": "完整故事种子 → 世界与主角 → 故事校准 → 全书方向、首卷和前10章章纲。",
   "webInclude": [
     "SKILL.md",
     "templates/立项融合稿.tpl.md",
